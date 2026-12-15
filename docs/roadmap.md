@@ -20,9 +20,13 @@ Six selected entries are now available in the [chapter guide](search-and-privacy
 
 Six entries cover selected force limits, arrest notice, private arrest, Charter remedies, evidence exclusion and damages. See [chapter](accountability.md) and [batch record](batches/004.md).
 
-## Batch 005: offence elements and defences
+## Batch 005: property and criminal negligence drafted
 
-Prioritize property offences (sections 35, 322, 334, 336, 354, 380) and criminal negligence (219–221); verify each provision and its case-law limits before drafting. These are candidate sources, not checked explanations.
+Six entries cover selected sections 35, 334, 336, 354, 355, 380 and 219–221. See [chapter](property-and-negligence.md) and [review record](batches/005.md). Remaining theft-definition subsections and other exclusions are not closed.
+
+## Batch 006: criminal participation, attempts and responsibility
+
+Candidate sections: 21–24 (participation, counselling and attempts), 16–17 (mental disorder and compulsion), and relevant case law. Check current sources and statutory/constitutional limitations before drafting.
 
 ## Remaining search powers and remedies
 

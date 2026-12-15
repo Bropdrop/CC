@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Twenty-seven draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Thirty-three draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -1295,12 +1295,290 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-defence-of-property",
+      "path": "content/property/defence-of-property.md",
+      "title": "When can you legally defend property?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-35.html/page-90.html?wbdisable=true",
+        "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/fulltext.html/section-754-20030101.html",
+        "https://www.justice.gc.ca/eng/rp-pr/other-autre/rsddp-rlddp/p6.html"
+      ],
+      "content_sha256": "d4bc4d6df57bad6b1a24d365e17c67ac427ac6d9a4d97e660ed0a48d3ee6eaa3",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "35"
+          ],
+          "provisions": [
+            "35(1)",
+            "35(2)",
+            "35(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-35.html/page-90.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/fulltext.html/section-754-20030101.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "Consolidation date not displayed in the retrieved search passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-theft-penalties",
+      "path": "content/property/theft-penalties.md",
+      "title": "What is the difference between theft over and under $5,000?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-334.html"
+      ],
+      "content_sha256": "3a1b09553c443d8c3d1be646cb914e9a9dd7b6aa602a6db4ef76c556d2c1a1c9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "334"
+          ],
+          "provisions": [
+            "334(a)",
+            "334(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-334.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-criminal-breach-of-trust",
+      "path": "content/property/criminal-breach-of-trust.md",
+      "title": "When does misuse of entrusted property become a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-336.html?wbdisable=true"
+      ],
+      "content_sha256": "c656bcf8ef51d00d0e05bf16c5046fb68018da2135ae897648c1b3e531820184",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "336"
+          ],
+          "provisions": [
+            "336"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-336.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-possession-of-crime-property",
+      "path": "content/property/possession-of-crime-property.md",
+      "title": "When is possessing property obtained by crime an offence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/page-57.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html?txthl=act&wbdisable=false"
+      ],
+      "content_sha256": "c1e9072aad0253fab5e6871faadcd15cc49fd89f3410c4dbf4e1e55dd230e2e8",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "354",
+            "355"
+          ],
+          "provisions": [
+            "354(1)",
+            "355(a)",
+            "355(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/page-57.html?wbdisable=true",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html?txthl=act&wbdisable=false",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-fraud",
+      "path": "content/property/fraud.md",
+      "title": "When does dishonesty become criminal fraud?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-380.html?txthl=guilty+of+an+indictable",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/15682/1/document.do#page=11",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/15682/1/document.do#page=12"
+      ],
+      "content_sha256": "0f9b5fd3d8335d437f60172857133ddf608a40b12a9ea2e70c54b9836413d5e9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "380"
+          ],
+          "provisions": [
+            "380(1)",
+            "380(1.1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-380.html?txthl=guilty+of+an+indictable",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-criminal-negligence",
+      "path": "content/personal-safety/criminal-negligence.md",
+      "title": "When does carelessness become criminal negligence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "005",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected official judgment excerpts and departmental guidance. No complete XML or full judgment review in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-219.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-36.html/page-129.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-221.html",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/18015/1/document.do#page=2",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/18015/1/document.do#page=14"
+      ],
+      "content_sha256": "45ae5357aed5ff58e0b8ad704e4d1e97b52b260fcf5cdcc236105da578121a51",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "219",
+            "220",
+            "221"
+          ],
+          "provisions": [
+            "219(1)",
+            "219(2)",
+            "220",
+            "221"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-219.html",
+              "current_to": "2026-09-03",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-36.html/page-129.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "Consolidation date not displayed in the retrieved search passage.",
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-221.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
     "001",
     "002",
     "003",
-    "004"
+    "004",
+    "005"
   ]
 }
