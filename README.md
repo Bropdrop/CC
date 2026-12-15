@@ -2,9 +2,22 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–002: December 15, 2026.** Fifteen entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–003: December 15, 2026.** Twenty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Searches, privacy and seized property
+
+[Read the six new entries](docs/search-and-privacy.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [What makes a search or seizure unreasonable?](content/search-and-privacy/unreasonable-search.md) | Charter 8 |
+| [What does a search warrant authorize?](content/search-and-privacy/search-warrant.md) | Code 487, 487.093, 487.11 |
+| [Can police enter a home to arrest someone?](content/search-and-privacy/home-entry.md) | Code 529, 529.1, 529.3 |
+| [Can police search someone after arrest?](content/search-and-privacy/search-after-arrest.md) | Charter 8 |
+| [Can police search a phone after an arrest?](content/search-and-privacy/phone-search.md) | Charter 8 |
+| [What happens to property police seize?](content/search-and-privacy/seized-property.md) | Code 489, 489.1, 490 |
 
 ### Police encounters, arrest, release and bail
 
@@ -54,6 +67,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Pinned source manifest](data/source-manifest.json)
 - [Bilingual section inventory](data/section-inventory.json)
 - [Batch 002 scope and review record](docs/batches/002.md)
+- [Batch 003 scope and review record](docs/batches/003.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 

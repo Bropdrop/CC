@@ -12,9 +12,13 @@ Eight draft entries are linked in the [chapter guide](police-and-courts.md). The
 
 The release explanations include the qualifications in section 493.11 and subsection 515(2.04), and the opening release-plan requirement in subsection 515(6). They do not explain every category in the reverse-onus list or every procedure under section 515.
 
-## Batch 003: searches, privacy and limits on police powers
+## Batch 003: selected searches and privacy entries drafted
 
-Develop the next chapter around these questions, with fresh source checks before drafting:
+Six selected entries are now available in the [chapter guide](search-and-privacy.md). See the [batch record](batches/003.md) for scope and testing limitations.
+
+## Batch 004: remaining search powers and remedies
+
+Complete the remaining coverage of these questions, with fresh source checks before drafting:
 
 | Reader question | Starting sources to examine |
 | --- | --- |
