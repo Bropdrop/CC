@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Twenty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Twenty-seven draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -1048,11 +1048,259 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-lawful-and-excessive-force",
+      "path": "content/accountability/lawful-and-excessive-force.md",
+      "title": "When does lawful force become excessive?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-25.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-26.html"
+      ],
+      "content_sha256": "05b806c47450060214db7f51d682442591a57856ac742096e7686d279c9d9d2b",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "25",
+            "26"
+          ],
+          "provisions": [
+            "25(1)",
+            "25(3)",
+            "26"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-25.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-26.html",
+              "current_to": "2026-09-03",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-arrest-notice",
+      "path": "content/accountability/arrest-notice.md",
+      "title": "Must someone explain why they are arresting you?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-29.html?wbdisable=true"
+      ],
+      "content_sha256": "24b6fb926d853f3d74cb0a8be5416bc5c27fa9f4bbfb2118f8a557eef2697481",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "29"
+          ],
+          "provisions": [
+            "29(1)",
+            "29(2)",
+            "29(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-29.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-citizens-arrest",
+      "path": "content/accountability/citizens-arrest.md",
+      "title": "Can an ordinary person make an arrest?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-494.html"
+      ],
+      "content_sha256": "11e305145b0c50503f8e7085e27e72fbe8c2ff561bd07718fefccab90ea84e9c",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "494"
+          ],
+          "provisions": [
+            "494(1)",
+            "494(2)",
+            "494(3)",
+            "494(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-494.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charter-remedies",
+      "path": "content/accountability/charter-remedies.md",
+      "title": "What can a court do if your Charter rights were violated?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art241.html"
+      ],
+      "content_sha256": "1c9c4d17b9eb91737057270ffe1328ab6632f609720e6cbe7016a343a2be6fe1",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "24"
+          ],
+          "provisions": [
+            "24(1)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved official HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charter-excluding-evidence",
+      "path": "content/accountability/excluding-evidence.md",
+      "title": "Can evidence obtained through a Charter violation be used in court?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art242.html"
+      ],
+      "content_sha256": "3150a9e148093b8577c8c83330736817daed722161f557a30760f999ec7c2c05",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "24"
+          ],
+          "provisions": [
+            "24(2)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved official HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charter-damages",
+      "path": "content/accountability/charter-damages.md",
+      "title": "Can you receive compensation for a Charter violation?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "004",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and Justice Canada departmental case summaries. Complete pinned XML and full original judgments not reviewed in this batch.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art241.html?wbdisable=true"
+      ],
+      "content_sha256": "ed4a56cf8df4d35342804ad7d83c59ae051810509e4662c3b29fb0666ac7dfd0",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "24"
+          ],
+          "provisions": [
+            "24(1)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved official HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
     "001",
     "002",
-    "003"
+    "003",
+    "004"
   ]
 }

@@ -16,7 +16,15 @@ The release explanations include the qualifications in section 493.11 and subsec
 
 Six selected entries are now available in the [chapter guide](search-and-privacy.md). See the [batch record](batches/003.md) for scope and testing limitations.
 
-## Batch 004: remaining search powers and remedies
+## Batch 004: accountability and remedies drafted
+
+Six entries cover selected force limits, arrest notice, private arrest, Charter remedies, evidence exclusion and damages. See [chapter](accountability.md) and [batch record](batches/004.md).
+
+## Batch 005: offence elements and defences
+
+Prioritize property offences (sections 35, 322, 334, 336, 354, 380) and criminal negligence (219–221); verify each provision and its case-law limits before drafting. These are candidate sources, not checked explanations.
+
+## Remaining search powers and remedies
 
 Complete the remaining coverage of these questions, with fresh source checks before drafting:
 
@@ -32,7 +40,7 @@ This table is a research queue, not a checked explanation of those rules. Scope 
 
 ## Complete the police-and-courts subjects
 
-Add separate entries for private arrests, arrests with a warrant, youth protections, duty counsel and legal aid, the right to silence, bail conditions, reverse-onus categories, section 469 procedures, bail review and remedies. Complete the judgment and subsequent-case-law reviews identified in the existing entries.
+Expand the private-arrest explanation and add separate entries for arrests with a warrant, youth protections, duty counsel and legal aid, the right to silence, bail conditions, reverse-onus categories, section 469 procedures, bail review and remedies. Complete the judgment and subsequent-case-law reviews identified in the existing entries.
 
 ## Complete the initial subjects
 
