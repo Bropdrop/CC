@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "publisher": "Department of Justice Canada",
+  "repository": "justicecanada/laws-lois-xml",
+  "commit": "9c40b2a03bc38be8250ef7f86b1d5699afd08cbe",
+  "retrieved_on": "2026-12-15",
+  "purpose": "Reproducible structural inventory; not a certification of current law",
+  "source_current_to": "2026-07-21",
+  "source_last_amended": "2026-07-18",
+  "latest_web_index_observed_current_to": "2026-11-29",
+  "web_index_url": "https://lois.justice.gc.ca/eng/acts/C-46/",
+  "publisher_confirmation_url": "https://laws.justice.gc.ca/eng/FAQ/index.html",
+  "licence_url": "https://open.canada.ca/en/open-government-licence-canada/",
+  "attribution": "Contains information licensed under the Open Government Licence – Canada.",
+  "files": {
+    "en": {
+      "path": "eng/acts/C-46.xml",
+      "git_blob_sha": "f50c43df6400a5e6bb152fe1b9a96572888bd98d",
+      "sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+      "size_bytes": 5786771,
+      "url": "https://github.com/justicecanada/laws-lois-xml/blob/9c40b2a03bc38be8250ef7f86b1d5699afd08cbe/eng/acts/C-46.xml"
+    },
+    "fr": {
+      "path": "fra/lois/C-46.xml",
+      "git_blob_sha": "95ca697f7fe726dc76b0df685bf41fdb8fd525bc",
+      "sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+      "size_bytes": 5999036,
+      "url": "https://github.com/justicecanada/laws-lois-xml/blob/9c40b2a03bc38be8250ef7f86b1d5699afd08cbe/fra/lois/C-46.xml"
+    }
+  }
+}
