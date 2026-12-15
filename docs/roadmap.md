@@ -36,9 +36,13 @@ Seven selected entries cover purposes, proportionality, factors, proof, discharg
 
 Eight entries cover notice of charge, disclosure, silence, guilty pleas, attendance, trial delay, fair hearings and jury rights, and interpreters. See [chapter](trial-rights.md) and [review record](batches/008.md). Full original judgments, detailed trial procedure and subsequent authorities remain open.
 
-## Batch 009: appeals, wrongful convictions and review
+## Batch 009: appeals and review drafted
 
-Research Code 675, 676, 686, 687 and current wrongful-conviction review provisions, with separate checks for commencement, remedies and statutory deadlines. These are research targets, not completed coverage.
+Seven entries cover conviction and prosecution appeals, filing times, appellate errors and remedies, sentence appeals, summary appeals and ministerial wrongful-conviction review. See [chapter](appeals-review.md) and [review record](batches/009.md). Full court rules and judgments and operational commission transition remain open.
+
+## Batch 010: offences against the administration of justice
+
+Research Code 129, 139, 140, 131–132, and selected 145 provisions; distinguish intent, lawful duties, procedural safeguards and applicable exceptions. These are research targets, not completed coverage.
 
 ## Remaining search powers and remedies
 

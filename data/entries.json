@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Fifty-four draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Sixty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -2519,6 +2519,333 @@
           ]
         }
       ]
+    },
+    {
+      "id": "appeal-conviction-appeal",
+      "path": "content/appeals-review/conviction-appeal.md",
+      "title": "Can you appeal a criminal conviction?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-675.html"
+      ],
+      "content_sha256": "47aaa60bf401f10106d8785cc4cf994e1d9660e82a158f75a75bb49467c2edce",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "675"
+          ],
+          "provisions": [
+            "675(1)",
+            "675(1.1)",
+            "675(3)",
+            "675(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-675.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-prosecution-appeal",
+      "path": "content/appeals-review/prosecution-appeal.md",
+      "title": "Can the prosecution appeal an acquittal or sentence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-119.html"
+      ],
+      "content_sha256": "c97ef41390ec9457e1c5d04b8b392a08d21670579a72898b964c24c49459f922",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "676"
+          ],
+          "provisions": [
+            "676(1)(a)",
+            "676(1)(b)",
+            "676(1)(c)",
+            "676(1)(d)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-119.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-appeal-deadlines",
+      "path": "content/appeals-review/appeal-deadlines.md",
+      "title": "How much time do you have to start an appeal?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-678.html?txthl=appeal+to+the+court+of+appeal"
+      ],
+      "content_sha256": "aa7a1bd689a4d30c83019983f9fdbce610c86e0125f313b90cd2a6eac812f9d6",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "678"
+          ],
+          "provisions": [
+            "678(1)",
+            "678(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-678.html?txthl=appeal+to+the+court+of+appeal",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-judicial-errors",
+      "path": "content/appeals-review/judicial-errors.md",
+      "title": "What happens when an appeal court finds a serious trial error?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-686.html"
+      ],
+      "content_sha256": "16b803b9d80106a94b2f8ddb169a6746cb22787156aeb70e7ddb4b1234fbc9a8",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "686"
+          ],
+          "provisions": [
+            "686(1)(a)",
+            "686(1)(b)",
+            "686(2)",
+            "686(4)",
+            "686(8)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-686.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-sentence-appeal",
+      "path": "content/appeals-review/sentence-appeal.md",
+      "title": "Can an appeal court change a sentence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-687.html"
+      ],
+      "content_sha256": "30eb5c4fa33f5b83cd23ea1df52d43e3a3fc3a8d9d4ebdd05822c9fd486611d9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "687"
+          ],
+          "provisions": [
+            "687(1)",
+            "687(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-687.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-summary-appeal",
+      "path": "content/appeals-review/summary-appeal.md",
+      "title": "Is appealing a summary conviction different?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-812.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-813.html?txthl=except+where+otherwise+provided&wbdisable=false",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-147.html"
+      ],
+      "content_sha256": "9e2967edb438d16f780e843835cb202b80d4b37a8890c731af8a37397d91f6ae",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "812",
+            "813",
+            "822"
+          ],
+          "provisions": [
+            "812(1)",
+            "812(2)",
+            "813(a)",
+            "813(b)",
+            "822(1)",
+            "822(2)",
+            "822(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-812.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-813.html?txthl=except+where+otherwise+provided&wbdisable=false",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-147.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal-wrongful-conviction-review",
+      "path": "content/appeals-review/wrongful-conviction-review.md",
+      "title": "What if ordinary appeals are exhausted but a conviction may be wrong?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "009",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and, where cited, Justice Canada transition information; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-696.1.html?txthl=long-term+offender",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-696.3.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-696.4.html?txthl=extraordinary&wbdisable=true",
+        "https://justice.canada.ca/eng/cj-jp/ccr-rc/cmc-cce.html",
+        "https://www.canada.ca/en/department-justice/news/2026/11/canada-takes-next-step-toward-independent-reviews-of-wrongful-convictions.html"
+      ],
+      "content_sha256": "99749cfc6e1483515ccb1a92dd9f2b04c6b828f6c0e7c04b59b6474bd3d62415",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "696.1",
+            "696.3",
+            "696.4"
+          ],
+          "provisions": [
+            "696.1(1)",
+            "696.1(2)",
+            "696.3(2)",
+            "696.3(3)",
+            "696.3(4)",
+            "696.4"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-696.1.html?txthl=long-term+offender",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-696.3.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-696.4.html?txthl=extraordinary&wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -2529,6 +2856,7 @@
     "005",
     "006",
     "007",
-    "008"
+    "008",
+    "009"
   ]
 }
