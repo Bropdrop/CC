@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Thirty-three draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Thirty-nine draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -1572,6 +1572,292 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-parties-to-offences",
+      "path": "content/criminal-responsibility/parties-to-offences.md",
+      "title": "Can you be guilty of a crime someone else commits?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-21.html/page-45.html",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/7852/1/document.do#page=2",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/650/1/document.do#page=17",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/647/1/document.do#page=6"
+      ],
+      "content_sha256": "3e5a7760bf2e203b14a9057ff8c355b7ae6e4a65c3b5d11f653e12195921f674",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "21"
+          ],
+          "provisions": [
+            "21(1)",
+            "21(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-21.html/page-45.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-counselling-offences",
+      "path": "content/criminal-responsibility/counselling-offences.md",
+      "title": "Can encouraging a crime be criminal even if it never happens?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-22.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-464.html?wbdisable=true",
+        "https://www.minicounsel.ca/scc/2005/47"
+      ],
+      "content_sha256": "6577373ee0ecefd4b77f91483b2258ad5a2a8d8aaa9ff1185844af4e05ac33e4",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "22",
+            "464"
+          ],
+          "provisions": [
+            "22(1)",
+            "22(2)",
+            "22(3)",
+            "464(a)",
+            "464(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-22.html",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-464.html?wbdisable=true",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-accessory-after-the-fact",
+      "path": "content/criminal-responsibility/accessory-after-the-fact.md",
+      "title": "Is helping someone after a crime a separate offence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-23.html/page-47.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-23.1.html?txthl=23.1"
+      ],
+      "content_sha256": "2a2de79f056494990c832e8af882515a33d3444a666896ba5d3b59701ac23910",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "23",
+            "23.1"
+          ],
+          "provisions": [
+            "23(1)",
+            "23(2)",
+            "23.1"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-23.html/page-47.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-23.1.html?txthl=23.1",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-attempts",
+      "path": "content/criminal-responsibility/attempts.md",
+      "title": "When does trying to commit an offence become a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-24.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-463.html"
+      ],
+      "content_sha256": "3cba9c255aaf6c658fb7623931664376a178e09b2abb8df8d0136507e7ad0e1a",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "24",
+            "463"
+          ],
+          "provisions": [
+            "24(1)",
+            "24(2)",
+            "463(a)",
+            "463(b)",
+            "463(c)",
+            "463(d)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-24.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-463.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-mental-disorder",
+      "path": "content/criminal-responsibility/mental-disorder.md",
+      "title": "When can a mental disorder affect criminal responsibility?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-16.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-672.34.html/page-108.html?wbdisable=true"
+      ],
+      "content_sha256": "082063cd2a13b7a3c74d599f59b9c1c9a0cf099597e08a5b5487b4f9682744d2",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "16",
+            "672.34"
+          ],
+          "provisions": [
+            "16(1)",
+            "16(2)",
+            "16(3)",
+            "672.34"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-16.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-672.34.html/page-108.html?wbdisable=true",
+              "current_to": "2026-09-03",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-duress",
+      "path": "content/criminal-responsibility/duress.md",
+      "title": "What if someone forces you to commit a crime by threatening you?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "006",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages, selected court excerpts, official headnotes, reproduced judgment text and model instruction. No complete XML or full judgment review.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-17.html?wbdisable=true",
+        "https://www.minicounsel.ca/scc/2013/3",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/12807/1/document.do#page=21",
+        "https://www.nji-inm.ca/index.cfm/publications/model-jury-instructions/defences/duress/defence-17-duress-section-17-and-common-law/"
+      ],
+      "content_sha256": "acdaaaa645f7964b5453c1a0560d0555fe014038a7d86258e2ee326a9babb883",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "17"
+          ],
+          "provisions": [
+            "17"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-17.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -1579,6 +1865,7 @@
     "002",
     "003",
     "004",
-    "005"
+    "005",
+    "006"
   ]
 }
