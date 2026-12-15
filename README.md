@@ -2,9 +2,22 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–003: December 15, 2026.** Twenty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–004: December 15, 2026.** Twenty-seven entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Police powers, accountability and Charter remedies
+
+[Read the six new entries](docs/accountability.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [When does lawful force become excessive?](content/accountability/lawful-and-excessive-force.md) | Code 25(1), (3), 26 |
+| [Must someone explain why they are arresting you?](content/accountability/arrest-notice.md) | Code 29(1)–(3) |
+| [Can an ordinary person make an arrest?](content/accountability/citizens-arrest.md) | Code 494(1)–(4) |
+| [What can a court do if your Charter rights were violated?](content/accountability/charter-remedies.md) | Charter 24(1) |
+| [Can evidence obtained through a Charter violation be used in court?](content/accountability/excluding-evidence.md) | Charter 24(2) |
+| [Can you receive compensation for a Charter violation?](content/accountability/charter-damages.md) | Charter 24(1); Ward framework |
 
 ### Searches, privacy and seized property
 
@@ -68,6 +81,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Bilingual section inventory](data/section-inventory.json)
 - [Batch 002 scope and review record](docs/batches/002.md)
 - [Batch 003 scope and review record](docs/batches/003.md)
+- [Batch 004 scope and review record](docs/batches/004.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
