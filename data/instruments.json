@@ -32,13 +32,15 @@
       "snapshot_manifest_path": null,
       "pinned_snapshot_current_to": null,
       "verified_section_identifiers": [
+        "7",
         "8",
         "9",
         "10",
         "11",
+        "14",
         "24"
       ],
-      "identifier_scope": "Selected Charter identifiers used in batches 002–004; not a complete constitutional inventory.",
+      "identifier_scope": "Selected Charter identifiers used in batches 002–008; not a complete constitutional inventory.",
       "checked_on": "2026-12-15",
       "source_current_to": null,
       "date_note": "The official HTML text checked for these rights did not display a consolidation date in the retrieved passage. The Criminal Code snapshot date does not apply to the Charter."

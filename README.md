@@ -2,9 +2,24 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–007: December 15, 2026.** Forty-six entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–008: December 15, 2026.** Fifty-four entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Trial rights, disclosure, pleas and delay
+
+[Read the eight new entries](docs/trial-rights.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [Do you have a right to know exactly what you are charged with?](content/trial-rights/notice-of-charge.md) | Charter 11(a) |
+| [Must the prosecution give the defence evidence that could help the accused?](content/trial-rights/disclosure.md) | Charter 7; Stinchcombe |
+| [Can you be forced to answer questions or testify against yourself?](content/trial-rights/silence-and-testimony.md) | Charter 7, 11(c) |
+| [What must a court check before accepting a guilty plea?](content/trial-rights/guilty-pleas.md) | Code 606(1)–(4) |
+| [Do you have to attend every part of your criminal trial?](content/trial-rights/presence-at-trial.md) | Code 650, 650.01 |
+| [How long can a criminal case take before the delay becomes unreasonable?](content/trial-rights/trial-delay.md) | Charter 11(b); Jordan |
+| [What makes a criminal hearing fair, and when is there a right to a jury?](content/trial-rights/fair-hearing-and-jury.md) | Charter 11(d), 11(f) |
+| [What if you cannot hear or understand the court proceedings?](content/trial-rights/interpreters.md) | Charter 14 |
 
 ### Sentencing and alternatives to imprisonment
 
@@ -125,6 +140,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 005 scope and review record](docs/batches/005.md)
 - [Batch 006 scope and review record](docs/batches/006.md)
 - [Batch 007 scope and review record](docs/batches/007.md)
+- [Batch 008 scope and review record](docs/batches/008.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
