@@ -2,9 +2,22 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–004: December 15, 2026.** Twenty-seven entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–005: December 15, 2026.** Thirty-three entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Property offences, defence of property and criminal negligence
+
+[Read the six new entries](docs/property-and-negligence.md).
+
+| Reader question | Code provision |
+| --- | --- |
+| [When can you legally defend property?](content/property/defence-of-property.md) | 35(1)–(3) |
+| [What is the difference between theft over and under $5,000?](content/property/theft-penalties.md) | 334 |
+| [When does misuse of entrusted property become a crime?](content/property/criminal-breach-of-trust.md) | 336 |
+| [When is possessing property obtained by crime an offence?](content/property/possession-of-crime-property.md) | 354(1), 355 |
+| [When does dishonesty become criminal fraud?](content/property/fraud.md) | 380(1), (1.1) |
+| [When does carelessness become criminal negligence?](content/personal-safety/criminal-negligence.md) | 219–221 |
 
 ### Police powers, accountability and Charter remedies
 
@@ -82,6 +95,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 002 scope and review record](docs/batches/002.md)
 - [Batch 003 scope and review record](docs/batches/003.md)
 - [Batch 004 scope and review record](docs/batches/004.md)
+- [Batch 005 scope and review record](docs/batches/005.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
