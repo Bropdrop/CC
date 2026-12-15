@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Check declared coverage, dates, source links and local document integrity."""
 
-from datetime import date
 import hashlib
 import json
 from pathlib import Path
 import re
 import sys
 from urllib.parse import unquote, urlsplit
+from validate_sources import validate_legal_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
@@ -22,10 +22,15 @@ def check(root=ROOT):
     register = read_json(root / "data/entries.json")
     manifest = read_json(root / "data/source-manifest.json")
     inventory = read_json(root / "data/section-inventory.json")
+    instruments = read_json(root / "data/instruments.json")
+    if register.get("schema_version") != 2:
+        errors.append("Entry register must use schema version 2 with separate legal instruments")
     if inventory["generated_from_commit"] != manifest["commit"]:
         errors.append("Inventory and source manifest refer to different commits")
     if inventory["source_current_to"] != manifest["source_current_to"]:
         errors.append("Inventory and source manifest have different consolidation dates")
+    if instruments["instruments"]["criminal_code"]["pinned_snapshot_current_to"] != manifest["source_current_to"]:
+        errors.append("Criminal Code instrument record and source manifest have different dates")
     records = inventory["sections"]
     if inventory["counts"]["body_section_records"] != len(records):
         errors.append("Inventory count differs from its actual records")
@@ -37,6 +42,10 @@ def check(root=ROOT):
             if number in by_section:
                 errors.append(f"Repeated inventory identifier: {number}")
             by_section[number] = record
+    section_maps = {"criminal_code": {number: record["en"]["record_type"] for number, record in by_section.items()}}
+    for instrument_id, instrument in instruments["instruments"].items():
+        if instrument_id != "criminal_code":
+            section_maps[instrument_id] = {number: "section_record" for number in instrument["verified_section_identifiers"]}
     entries = register["entries"]
     seen_paths = set()
     seen_ids = set()
@@ -63,23 +72,7 @@ def check(root=ROOT):
             errors.append(f"This initial register supports drafts only; add a reviewed-revision workflow before promoting: {key}")
         if "Draft — source checked; professional legal review pending." not in body:
             errors.append(f"Draft status is not visible: {key}")
-        try:
-            checked = date.fromisoformat(entry["checked_on"])
-            current = date.fromisoformat(entry["web_consolidation_current_to"])
-            snapshot = date.fromisoformat(entry["xml_snapshot_current_to"])
-            if current > checked or snapshot > checked:
-                errors.append(f"Source date is later than check date: {key}")
-        except (TypeError, ValueError):
-            errors.append(f"Invalid date: {key}")
-        if entry["xml_snapshot_current_to"] != manifest["source_current_to"]:
-            errors.append(f"Wrong pinned source date: {key}")
-        if not entry["statute_sections"] or not entry["statute_scope"]:
-            errors.append(f"No declared statute scope: {key}")
-        for number in entry["statute_sections"]:
-            if number not in by_section:
-                errors.append(f"Unknown section {number}: {key}")
-            elif by_section[number]["en"]["record_type"] != "section_record":
-                errors.append(f"Entry targets a repealed or absent snapshot record: {key}")
+        errors.extend(validate_legal_sources(entry, instruments, section_maps))
         if not entry["source_urls"]:
             errors.append(f"No sources: {key}")
         for url in entry["source_urls"]:
@@ -111,7 +104,7 @@ def main():
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         return 1
-    print(f"PASS: {entries} draft entries; {records} structural records; source dates, hashes and local links checked.")
+    print(f"PASS: {entries} draft entries; {records} Criminal Code structural records; legal instruments, source dates, hashes and local links checked.")
     print("Legal correctness, source URL availability and professional review are not established by this check.")
     return 0
 

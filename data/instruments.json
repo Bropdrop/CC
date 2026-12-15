@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "official_source_hosts": [
+    "laws-lois.justice.gc.ca",
+    "lois-laws.justice.gc.ca",
+    "laws.justice.gc.ca",
+    "lois.justice.gc.ca"
+  ],
+  "instruments": {
+    "criminal_code": {
+      "title": "Criminal Code",
+      "citation": "R.S.C., 1985, c. C-46",
+      "primary_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/",
+      "source_path_prefixes": ["/eng/acts/c-46/"],
+      "inventory_path": "data/section-inventory.json",
+      "snapshot_manifest_path": "data/source-manifest.json",
+      "pinned_snapshot_current_to": "2026-07-21"
+    },
+    "charter": {
+      "title": "Canadian Charter of Rights and Freedoms",
+      "citation": "Constitution Act, 1982, Part I",
+      "primary_url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+      "source_path_prefixes": ["/eng/const/", "/fra/constrpt/", "/pdf/const_trd.pdf", "/pdf/const_rpt.pdf"],
+      "inventory_path": null,
+      "snapshot_manifest_path": null,
+      "pinned_snapshot_current_to": null,
+      "verified_section_identifiers": ["9", "10", "11"],
+      "identifier_scope": "Only the selected Charter section identifiers used in batch 002; not a full constitutional inventory.",
+      "checked_on": "2026-12-15",
+      "source_current_to": null,
+      "date_note": "The official HTML text checked for these rights did not display a consolidation date in the retrieved passage. The Criminal Code snapshot date does not apply to the Charter."
+    }
+  }
+}
