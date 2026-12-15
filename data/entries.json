@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Thirty-nine draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Forty-six draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -1858,6 +1858,330 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-sentencing-purpose",
+      "path": "content/sentencing/sentencing-purpose.md",
+      "title": "What is a criminal sentence supposed to achieve?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.1.html"
+      ],
+      "content_sha256": "01c8f3f67dd7ba2d5c89709d8e3eea8ee9f1baf15644369d2efc58fd8b066051",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "718",
+            "718.1"
+          ],
+          "provisions": [
+            "718(a)–(f)",
+            "718.1"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.html?wbdisable=true",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.1.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-sentencing-factors",
+      "path": "content/sentencing/sentencing-factors.md",
+      "title": "What makes a sentence more or less severe?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.2.html?txthl=25"
+      ],
+      "content_sha256": "ad63e5569da8750906c737b135f95849bdb70c56336dd23b9cbdd6f4a84650cd",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "718.2"
+          ],
+          "provisions": [
+            "718.2(a)",
+            "718.2(b)",
+            "718.2(c)",
+            "718.2(d)",
+            "718.2(e)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.2.html?txthl=25",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-sentencing-proof",
+      "path": "content/sentencing/sentencing-proof.md",
+      "title": "Do aggravating facts have to be proven at sentencing?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-724.html"
+      ],
+      "content_sha256": "d615a12deaddc1546c67438e80ef1c9f303f066725c1e1a5887356fe1afcd475",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "724"
+          ],
+          "provisions": [
+            "724(1)",
+            "724(2)",
+            "724(3)(a)",
+            "724(3)(b)",
+            "724(3)(c)",
+            "724(3)(d)",
+            "724(3)(e)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-724.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-discharges",
+      "path": "content/sentencing/discharges.md",
+      "title": "Can someone be found guilty without receiving a conviction?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/page-131.html"
+      ],
+      "content_sha256": "4b948dc47292b02d072c42519273b1cef5e3ba802d3d5c2e996253a983981bb7",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "730"
+          ],
+          "provisions": [
+            "730(1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/c-46/page-131.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in returned passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-probation",
+      "path": "content/sentencing/probation.md",
+      "title": "What does being on probation mean?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-731.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-732.1.html"
+      ],
+      "content_sha256": "1698b8e65d3c7debc99fab2cc43d9bd5b63d8e5c9f6ac037945185a94d216c52",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "731",
+            "732.1"
+          ],
+          "provisions": [
+            "731(1)(a)",
+            "731(1)(b)",
+            "731(2)",
+            "732.1(2)",
+            "732.1(3)(a)",
+            "732.1(3)(a.1)",
+            "732.1(3)(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-731.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-732.1.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-conditional-sentences",
+      "path": "content/sentencing/conditional-sentences.md",
+      "title": "When can a prison sentence be served in the community?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-742.1.html/page-5.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-742.1.html/page-78.html"
+      ],
+      "content_sha256": "68165321a2c7ba461672b1b50dd538b87c3f51763ee38d973b6220fc767cfb12",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "742.1"
+          ],
+          "provisions": [
+            "742.1(a)",
+            "742.1(b)",
+            "742.1(c)",
+            "742.1(d)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-742.1.html/page-5.html?wbdisable=true",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-742.1.html/page-78.html",
+              "current_to": "2026-06-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-restitution",
+      "path": "content/sentencing/restitution.md",
+      "title": "Can a criminal court order repayment for a victim's losses?",
+      "coverage": "selected_statutory_rules",
+      "batch": "007",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages; no complete XML or judgment review in this batch. Source consolidation dates recorded separately.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-134.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-738.html"
+      ],
+      "content_sha256": "f0419fe1565151dabec6916496741d1d491f0dee19553a00358ed5578dbfb306",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "737.1",
+            "738"
+          ],
+          "provisions": [
+            "737.1(1)",
+            "737.1(2)",
+            "737.1(3)",
+            "738(1)(a)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-134.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-738.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -1866,6 +2190,7 @@
     "003",
     "004",
     "005",
-    "006"
+    "006",
+    "007"
   ]
 }
