@@ -2,9 +2,22 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–009: December 15, 2026.** Sixty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–010: December 15, 2026.** Sixty-seven entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Offences against the administration of justice
+
+[Read the six new entries](docs/administration-justice.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [When is resisting or obstructing an officer a crime?](content/administration-justice/resisting-obstructing.md) | 129(a)–(e) |
+| [When does a false statement become perjury?](content/administration-justice/perjury.md) | 131–133 |
+| [Is deliberately creating false evidence a crime?](content/administration-justice/fabricating-evidence.md) | 137 |
+| [What counts as obstruction of justice?](content/administration-justice/obstructing-justice.md) | 139(1)–(3) |
+| [When can a false police report become a crime?](content/administration-justice/public-mischief.md) | 140(1)–(2) |
+| [Does every failure to follow a bail condition constitute a crime?](content/administration-justice/release-condition-breach.md) | 145(4)(a), 145(5)(a); Zora |
 
 ### Appeals, judicial errors and wrongful-conviction review
 
@@ -156,6 +169,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 007 scope and review record](docs/batches/007.md)
 - [Batch 008 scope and review record](docs/batches/008.md)
 - [Batch 009 scope and review record](docs/batches/009.md)
+- [Batch 010 scope and review record](docs/batches/010.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 

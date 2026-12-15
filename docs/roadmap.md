@@ -40,9 +40,13 @@ Eight entries cover notice of charge, disclosure, silence, guilty pleas, attenda
 
 Seven entries cover conviction and prosecution appeals, filing times, appellate errors and remedies, sentence appeals, summary appeals and ministerial wrongful-conviction review. See [chapter](appeals-review.md) and [review record](batches/009.md). Full court rules and judgments and operational commission transition remain open.
 
-## Batch 010: offences against the administration of justice
+## Batch 010: administration-of-justice offences drafted
 
-Research Code 129, 139, 140, 131–132, and selected 145 provisions; distinguish intent, lawful duties, procedural safeguards and applicable exceptions. These are research targets, not completed coverage.
+Six entries address resisting or obstructing officers, perjury and corroboration, fabricating evidence, obstruction of justice, public mischief and selected release-condition breaches. See [chapter](administration-justice.md) and [review record](batches/010.md). Remaining section 145 provisions and case-law reviews are open.
+
+## Batch 011: offences against the person and personal safety
+
+Research selected sections 264, 266–268, 279(2), 279.02 and 423, with explicit review of elements, definitions, exceptions and penalties. These are research targets, not completed coverage.
 
 ## Remaining search powers and remedies
 

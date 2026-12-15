@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Sixty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Sixty-seven draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -2846,6 +2846,267 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-resisting-obstructing",
+      "path": "content/administration-justice/resisting-obstructing.md",
+      "title": "When is resisting or obstructing an officer a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-129.html"
+      ],
+      "content_sha256": "76d5cc5e42a5347b4db789328f2b0e4b4cf1666813465b01bcd3e49f9f8a6e93",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "129"
+          ],
+          "provisions": [
+            "129(a)",
+            "129(b)",
+            "129(c)",
+            "129(d)",
+            "129(e)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-129.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-perjury",
+      "path": "content/administration-justice/perjury.md",
+      "title": "When does a false statement become perjury?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-131.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-132.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-133.html"
+      ],
+      "content_sha256": "79df5c7e7f9d553e5e4244dfda21838f0d524c5408b5ac2d12e0605d89dc4aa2",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "131",
+            "132",
+            "133"
+          ],
+          "provisions": [
+            "131(1)",
+            "131(1.1)",
+            "131(2)",
+            "131(3)",
+            "132",
+            "133"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-131.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-132.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-133.html",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-fabricating-evidence",
+      "path": "content/administration-justice/fabricating-evidence.md",
+      "title": "Is deliberately creating false evidence a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-137.html"
+      ],
+      "content_sha256": "d71a060e9e4a6a22a2a608d62af67c36bbcbf9fb6f51f5c2975074665af5a7e2",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "137"
+          ],
+          "provisions": [
+            "137"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-137.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-obstructing-justice",
+      "path": "content/administration-justice/obstructing-justice.md",
+      "title": "What counts as obstruction of justice?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-139.html"
+      ],
+      "content_sha256": "b65b1edd120527517898a74bba389885a228399289701a59f9e4d642972234aa",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "139"
+          ],
+          "provisions": [
+            "139(1)",
+            "139(2)",
+            "139(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-139.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-public-mischief",
+      "path": "content/administration-justice/public-mischief.md",
+      "title": "When can a false police report become a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-140.html"
+      ],
+      "content_sha256": "5ebb93b3ca3d6f688cca022f3525a2b09913a817fb77174ab54d8cbfb25b1143",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "140"
+          ],
+          "provisions": [
+            "140(1)",
+            "140(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-140.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-release-condition-breach",
+      "path": "content/administration-justice/release-condition-breach.md",
+      "title": "Does every failure to follow a bail condition constitute a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "010",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statutory search passages and selected Supreme Court summaries; no full original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-145.html?txthl=imprisonment",
+        "https://www.scc-csc.ca/judgments-jugements/cb/2020/38540/",
+        "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/18391/1/document.do#page=8"
+      ],
+      "content_sha256": "2a8a121e7fa9e75fc809582ebda30a4d05a8f9396b08023b5e97e17c291b458f",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "145"
+          ],
+          "provisions": [
+            "145(4)(a)",
+            "145(5)(a)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-145.html?txthl=imprisonment",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -2857,6 +3118,7 @@
     "006",
     "007",
     "008",
-    "009"
+    "009",
+    "010"
   ]
 }
