@@ -2,9 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–008: December 15, 2026.** Fifty-four entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–009: December 15, 2026.** Sixty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Appeals, judicial errors and wrongful-conviction review
+
+[Read the seven new entries](docs/appeals-review.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [Can you appeal a criminal conviction?](content/appeals-review/conviction-appeal.md) | 675(1), (1.1), (3), (4) |
+| [Can the prosecution appeal an acquittal or sentence?](content/appeals-review/prosecution-appeal.md) | 676(1) |
+| [How much time do you have to start an appeal?](content/appeals-review/appeal-deadlines.md) | 678(1)–(2) |
+| [What happens when an appeal court finds a serious trial error?](content/appeals-review/judicial-errors.md) | 686(1), (2), (4), (8) |
+| [Can an appeal court change a sentence?](content/appeals-review/sentence-appeal.md) | 687(1)–(2) |
+| [Is appealing a summary conviction different?](content/appeals-review/summary-appeal.md) | 812, 813, 822(1)–(3) |
+| [What if ordinary appeals are exhausted but a conviction may be wrong?](content/appeals-review/wrongful-conviction-review.md) | 696.1, 696.3, 696.4; transition to independent commission |
 
 ### Trial rights, disclosure, pleas and delay
 
@@ -141,6 +155,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 006 scope and review record](docs/batches/006.md)
 - [Batch 007 scope and review record](docs/batches/007.md)
 - [Batch 008 scope and review record](docs/batches/008.md)
+- [Batch 009 scope and review record](docs/batches/009.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
