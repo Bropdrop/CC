@@ -2,9 +2,22 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–005: December 15, 2026.** Thirty-three entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–006: December 15, 2026.** Thirty-nine entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Criminal participation, attempts and responsibility
+
+[Read the six new entries](docs/criminal-responsibility.md).
+
+| Reader question | Code provision |
+| --- | --- |
+| [Can you be guilty of a crime someone else commits?](content/criminal-responsibility/parties-to-offences.md) | 21(1)–(2) |
+| [Can encouraging a crime be criminal even if it never happens?](content/criminal-responsibility/counselling-offences.md) | 22, 464 |
+| [Is helping someone after a crime a separate offence?](content/criminal-responsibility/accessory-after-the-fact.md) | 23, 23.1 |
+| [When does trying to commit an offence become a crime?](content/criminal-responsibility/attempts.md) | 24, 463 |
+| [When can a mental disorder affect criminal responsibility?](content/criminal-responsibility/mental-disorder.md) | 16, 672.34 |
+| [What if someone forces you to commit a crime by threatening you?](content/criminal-responsibility/duress.md) | 17 and common law |
 
 ### Property offences, defence of property and criminal negligence
 
@@ -96,6 +109,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 003 scope and review record](docs/batches/003.md)
 - [Batch 004 scope and review record](docs/batches/004.md)
 - [Batch 005 scope and review record](docs/batches/005.md)
+- [Batch 006 scope and review record](docs/batches/006.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 

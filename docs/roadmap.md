@@ -24,9 +24,13 @@ Six entries cover selected force limits, arrest notice, private arrest, Charter 
 
 Six entries cover selected sections 35, 334, 336, 354, 355, 380 and 219–221. See [chapter](property-and-negligence.md) and [review record](batches/005.md). Remaining theft-definition subsections and other exclusions are not closed.
 
-## Batch 006: criminal participation, attempts and responsibility
+## Batch 006: criminal participation, attempts and responsibility drafted
 
-Candidate sections: 21–24 (participation, counselling and attempts), 16–17 (mental disorder and compulsion), and relevant case law. Check current sources and statutory/constitutional limitations before drafting.
+Six entries cover selected sections 16–17, 21–24, 463–464 and 672.34. See [chapter](criminal-responsibility.md) and [review record](batches/006.md). Organizational liability and detailed mental-disorder dispositions remain open.
+
+## Batch 007: sentencing and alternatives to imprisonment
+
+Candidate sections: 718, 718.1, 718.2, 730, 731 and 742.1. Check the current statute and constitutional case law, including eligibility and exceptions. These are research targets, not completed entries.
 
 ## Remaining search powers and remedies
 
