@@ -28,9 +28,13 @@ Six entries cover selected sections 35, 334, 336, 354, 355, 380 and 219–221. S
 
 Six entries cover selected sections 16–17, 21–24, 463–464 and 672.34. See [chapter](criminal-responsibility.md) and [review record](batches/006.md). Organizational liability and detailed mental-disorder dispositions remain open.
 
-## Batch 007: sentencing and alternatives to imprisonment
+## Batch 007: sentencing drafted
 
-Candidate sections: 718, 718.1, 718.2, 730, 731 and 742.1. Check the current statute and constitutional case law, including eligibility and exceptions. These are research targets, not completed entries.
+Seven selected entries cover purposes, proportionality, factors, proof, discharges, probation, conditional sentences and restitution. See [chapter](sentencing.md) and [review record](batches/007.md). Minimum-sentence constitutional review and detailed conditions remain open.
+
+## Batch 008: trial rights, disclosure, pleas and delay
+
+Research Charter 7 and 11, Code 606, 650, 650.01 and relevant Stinchcombe and Jordan decisions; distinguish constitutional rights from statutory procedures. Verify current sources before drafting.
 
 ## Remaining search powers and remedies
 

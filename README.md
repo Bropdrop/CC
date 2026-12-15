@@ -2,9 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–006: December 15, 2026.** Thirty-nine entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–007: December 15, 2026.** Forty-six entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Sentencing and alternatives to imprisonment
+
+[Read the seven new entries](docs/sentencing.md).
+
+| Reader question | Code provision |
+| --- | --- |
+| [What is a criminal sentence supposed to achieve?](content/sentencing/sentencing-purpose.md) | 718, 718.1 |
+| [What makes a sentence more or less severe?](content/sentencing/sentencing-factors.md) | 718.2(a)–(e) |
+| [Do aggravating facts have to be proven at sentencing?](content/sentencing/sentencing-proof.md) | 724(1)–(3) |
+| [Can someone be found guilty without receiving a conviction?](content/sentencing/discharges.md) | 730(1) |
+| [What does being on probation mean?](content/sentencing/probation.md) | 731(1)–(2), 732.1(2), selected (3) |
+| [When can a prison sentence be served in the community?](content/sentencing/conditional-sentences.md) | 742.1(a)–(d) |
+| [Can a criminal court order repayment for a victim's losses?](content/sentencing/restitution.md) | 737.1(1)–(3), 738(1)(a) |
 
 ### Criminal participation, attempts and responsibility
 
@@ -110,6 +124,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 004 scope and review record](docs/batches/004.md)
 - [Batch 005 scope and review record](docs/batches/005.md)
 - [Batch 006 scope and review record](docs/batches/006.md)
+- [Batch 007 scope and review record](docs/batches/007.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
