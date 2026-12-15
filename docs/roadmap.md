@@ -32,9 +32,13 @@ Six entries cover selected sections 16–17, 21–24, 463–464 and 672.34. See 
 
 Seven selected entries cover purposes, proportionality, factors, proof, discharges, probation, conditional sentences and restitution. See [chapter](sentencing.md) and [review record](batches/007.md). Minimum-sentence constitutional review and detailed conditions remain open.
 
-## Batch 008: trial rights, disclosure, pleas and delay
+## Batch 008: trial rights drafted
 
-Research Charter 7 and 11, Code 606, 650, 650.01 and relevant Stinchcombe and Jordan decisions; distinguish constitutional rights from statutory procedures. Verify current sources before drafting.
+Eight entries cover notice of charge, disclosure, silence, guilty pleas, attendance, trial delay, fair hearings and jury rights, and interpreters. See [chapter](trial-rights.md) and [review record](batches/008.md). Full original judgments, detailed trial procedure and subsequent authorities remain open.
+
+## Batch 009: appeals, wrongful convictions and review
+
+Research Code 675, 676, 686, 687 and current wrongful-conviction review provisions, with separate checks for commencement, remedies and statutory deadlines. These are research targets, not completed coverage.
 
 ## Remaining search powers and remedies
 

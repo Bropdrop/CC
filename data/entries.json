@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Forty-six draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Fifty-four draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -2182,6 +2182,343 @@
           ]
         }
       ]
+    },
+    {
+      "id": "trial-notice-of-charge",
+      "path": "content/trial-rights/notice-of-charge.md",
+      "title": "Do you have a right to know exactly what you are charged with?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art11a.html"
+      ],
+      "content_sha256": "fc63421f32e519de953d79d0116b4603fafc94b3d189b36b3b191c343f38cd73",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "11"
+          ],
+          "provisions": [
+            "11(a)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-disclosure",
+      "path": "content/trial-rights/disclosure.md",
+      "title": "Must the prosecution give the defence evidence that could help the accused?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art7.html",
+        "https://www.ppsc-sppc.gc.ca/eng/pub/fpsd-sfpg/fps-sfp/tpd/p2/ch05.html?wbdisable=true"
+      ],
+      "content_sha256": "53b81d97309616e60fe54912fb6d06795644151c41cb9781dd90a3109a298145",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "7"
+          ],
+          "provisions": [
+            "7"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-silence-and-testimony",
+      "path": "content/trial-rights/silence-and-testimony.md",
+      "title": "Can you be forced to answer questions or testify against yourself?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art7.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art11c.html"
+      ],
+      "content_sha256": "56184d45092d85120518d5b4f732d5b6c8840e5ee959e9906bb55fd780c301c5",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "7",
+            "11"
+          ],
+          "provisions": [
+            "7",
+            "11(c)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-guilty-pleas",
+      "path": "content/trial-rights/guilty-pleas.md",
+      "title": "What must a court check before accepting a guilty plea?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-606.html"
+      ],
+      "content_sha256": "3934ccc460bcac642c797521bc3531be7a894f6ed72ddd34938554bd9e8efd97",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "606"
+          ],
+          "provisions": [
+            "606(1)",
+            "606(1.1)",
+            "606(1.2)",
+            "606(2)",
+            "606(3)",
+            "606(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-606.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-presence-at-trial",
+      "path": "content/trial-rights/presence-at-trial.md",
+      "title": "Do you have to attend every part of your criminal trial?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-650.html/page-169.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-650.01.html?txthl=court+orders&wbdisable=true"
+      ],
+      "content_sha256": "6bcd33c7e3b48a3d931d69ff861b767e14826feb876bdc2843c51abacf85092e",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "650",
+            "650.01"
+          ],
+          "provisions": [
+            "650(1)",
+            "650(1.1)",
+            "650(2)",
+            "650(3)",
+            "650.01(1)",
+            "650.01(2)",
+            "650.01(3)",
+            "650.01(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-650.html/page-169.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-650.01.html?txthl=court+orders&wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-trial-delay",
+      "path": "content/trial-rights/trial-delay.md",
+      "title": "How long can a criminal case take before the delay becomes unreasonable?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art11b.html"
+      ],
+      "content_sha256": "26b2cd9d54edba3a00d093116a402c3a9f65c34d8f400c811be33d756506086b",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "11"
+          ],
+          "provisions": [
+            "11(b)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-fair-hearing-and-jury",
+      "path": "content/trial-rights/fair-hearing-and-jury.md",
+      "title": "What makes a criminal hearing fair, and when is there a right to a jury?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://canada.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art11d.html",
+        "https://canada.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art11f.html"
+      ],
+      "content_sha256": "48db1666bcb04bf1f6f5dc92c080a91239c90412ac16fa52e4dab308e19b99a0",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "11"
+          ],
+          "provisions": [
+            "11(d)",
+            "11(f)"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-interpreters",
+      "path": "content/trial-rights/interpreters.md",
+      "title": "What if you cannot hear or understand the court proceedings?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "008",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official legislation search passages and Justice Canada or PPSC guidance; no full judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art14.html"
+      ],
+      "content_sha256": "badcad37d41ca7dfa2b9c9d6ed2709158fe8f7641f0e5ef7b09f7516eb4d1b88",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "14"
+          ],
+          "provisions": [
+            "14"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved constitutional HTML passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -2191,6 +2528,7 @@
     "004",
     "005",
     "006",
-    "007"
+    "007",
+    "008"
   ]
 }
