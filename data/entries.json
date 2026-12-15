@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Fifteen draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Twenty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -737,10 +737,322 @@
           ]
         }
       ]
+    },
+    {
+      "id": "charter-search-seizure",
+      "path": "content/search-and-privacy/unreasonable-search.md",
+      "title": "What makes a search or seizure unreasonable?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art8.html"
+      ],
+      "content_sha256": "f1b512b7a2fb9870ad3133ef6dc64dba0be711e7c83fab614bb064c33713e5b8",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "8"
+          ],
+          "provisions": [
+            "8"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved HTML passages.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-search-warrant",
+      "path": "content/search-and-privacy/search-warrant.md",
+      "title": "What does a search warrant authorize?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.093.html?txthl=address+of+the+court",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.11.html?txthl=exigent+circumstances"
+      ],
+      "content_sha256": "7ff2582717f7be07c4ada149b0d4df257a62493d24758b56c1aeec2cca3b4b3e",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "487",
+            "487.093",
+            "487.11"
+          ],
+          "provisions": [
+            "487(1)",
+            "487.093(1)(a)",
+            "487.093(1)(b)",
+            "487.093(2)",
+            "487.11"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.093.html?txthl=address+of+the+court",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-487.11.html?txthl=exigent+circumstances",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-home-entry",
+      "path": "content/search-and-privacy/home-entry.md",
+      "title": "Can police enter a home to arrest someone?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.1.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.3.html"
+      ],
+      "content_sha256": "5db5c6a090880f7749e368d6aef21a080fd3ea564b84c1044d03727b1105a043",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "529",
+            "529.1",
+            "529.3"
+          ],
+          "provisions": [
+            "529(1)",
+            "529(2)",
+            "529.1",
+            "529.3(1)",
+            "529.3(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.1.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-529.3.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charter-search-after-arrest",
+      "path": "content/search-and-privacy/search-after-arrest.md",
+      "title": "Can police search someone after arrest?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+        "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art8.html?wbdisable=true"
+      ],
+      "content_sha256": "0703558a8c9814f0d13d1b4ab2d753167898f30bfce9fe09c59a303a771f6700",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "8"
+          ],
+          "provisions": [
+            "8"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved HTML passages.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charter-phone-search",
+      "path": "content/search-and-privacy/phone-search.md",
+      "title": "Can police search a phone after an arrest?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+        "https://justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art8.html?wbdisable=true"
+      ],
+      "content_sha256": "61c99426d70e5bd5de13af6024a48c41b580b990aba961f7beb781fd26f1d205",
+      "legal_sources": [
+        {
+          "instrument_id": "charter",
+          "sections": [
+            "8"
+          ],
+          "provisions": [
+            "8"
+          ],
+          "snapshot_current_to": null,
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/Const/FullText.html",
+              "current_to": null,
+              "checked_on": "2026-12-15",
+              "date_note": "No consolidation date displayed in retrieved HTML passages.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-seized-property",
+      "path": "content/search-and-privacy/seized-property.md",
+      "title": "What happens to property police seize?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "003",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "initial_text_comparison_only",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-15",
+      "source_retrieval": "Official statute search passages and departmental summaries; no full pinned XML or original judgment comparison in this batch. Snapshot date is the existing inventory reference only.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-489.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-489.1.html/page-64.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html?txthl=allowed",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html?txthl=ordinary",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html?txthl=order+under",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html",
+        "https://laws-lois.justice.gc.ca/fra/lois/C-46/section-490.html?txthl=convaincu",
+        "https://laws-lois.justice.gc.ca/eng/annualstatutes/2026_12/page-1.html?wbdisable=true",
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-82.html"
+      ],
+      "content_sha256": "ab0593f05bfcaa7b602c5b3f49c7bc519a4e503dafe14763076bad1b1030d9e3",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "489",
+            "489.1",
+            "490"
+          ],
+          "provisions": [
+            "489(1)",
+            "489(2)",
+            "489.1(1)",
+            "490(1)",
+            "490(2)",
+            "490(3)",
+            "490(3.1)",
+            "490(7)",
+            "490(9.1)",
+            "490(10)",
+            "490(11)",
+            "490(12)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-489.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-489.1.html/page-64.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-490.html?txthl=allowed",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-15",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
     "001",
-    "002"
+    "002",
+    "003"
   ]
 }
