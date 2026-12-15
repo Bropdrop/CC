@@ -58,3 +58,15 @@ The seven Code provisions or selected subsections were checked against the compl
 Direct Justice webpage retrieval was unavailable in this environment for several entries. Their official search results contained the relevant provision text, while the complete pinned XML supplied an independently preserved statutory source. These retrieval observations are recorded as evidence limits, not as a certification that the entire latest Code was reviewed.
 
 Selected court passages support the specific case notes. Full original-judgment retrieval and subsequent-case review are still outstanding where the entries say so. The technical checks report document integrity and declared coverage, not legal correctness.
+
+## Batch 002: separate legal instruments
+
+The police-and-courts chapter uses both the Criminal Code and the Canadian Charter of Rights and Freedoms. `data/instruments.json` identifies them separately. The entry register's second schema version records each instrument's provisions, source checks and dates under `legal_sources`.
+
+For the Charter, the small identifier register covers only sections 9, 10 and 11 used in this batch. It is not a complete constitutional inventory. The official HTML material retrieved for these rights did not show a consolidation date. That date is recorded as unknown with a reason; the Code's July 21 snapshot date is never assigned to the Charter.
+
+The separately cited bilingual constitutional PDF result identifies January 1, 2024 as its consolidation date. That observation has its own source record. In `web_checks`, `url` is the link shown to readers; `retrieved_url`, when present, preserves the official search result's alternate URL, including query strings or additional path segments. Its reported date is an observation of that retrieved result, not an assertion that every URL variant was fetched directly. The checker validates the instrument association of both URLs; it does not test live availability.
+
+The validator checks that official legislative links point to the declared instrument and that every unknown date has an explanation. Four new regression cases cover instrument confusion, a borrowed snapshot date and missing date explanations. These structural checks cannot confirm the interpretation of a constitutional right.
+
+The bail entries account for the qualifications in Code section 493.11 and subsection 515(2.04), which appear in the main body of the pinned XML and the later official text. Justice Canada's [implementation page for the Bail and Sentencing Reform Act](https://justice.canada.ca/eng/csj-sjc/pl/c14/index.html) records Royal Assent on June 15, 2026 and coming into force on July 15, 2026. The [enacted text](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-14/royal-assent) supplies the amending provisions. This batch does not use an older statement of the release principles as an unqualified description of the amended statute.

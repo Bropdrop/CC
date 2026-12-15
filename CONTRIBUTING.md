@@ -13,9 +13,9 @@ Use the existing entries as examples of tone and structure. The original section
 3. Preserve words about intention, knowledge, consent, reasonableness and other fault requirements. Explain technical terms where their meaning has been checked.
 4. Include applicable protections, exceptions and the burden of proof, or expressly identify these as outside the entry's current scope.
 5. Explain an example's assumptions and which facts could change the answer. Do not declare guilt from a short hypothetical.
-6. Identify the statute, relevant judgments and explanatory summaries separately. Cite the exact paragraph supporting a case-law point.
+6. Identify the legal instrument, relevant judgments and explanatory summaries separately. A Charter section and a Criminal Code section with the same number are different provisions. Cite the exact paragraph supporting a case-law point.
 7. Record the source's consolidation date and the date checked. Keep the historical source snapshot's date separate.
-8. State what remains to be covered. Update `data/entries.json` when scope, sources or review status changes.
+8. State what remains to be covered. Update `data/entries.json` when scope, sources or review status changes. Schema version 2 records each legal instrument separately under `legal_sources`; give its section identifiers, exact provisions, any applicable snapshot date, and official source checks. If no consolidation date was displayed, use `null` with a specific `date_note`. Never copy another instrument's date into that field.
 
 Where a term cannot yet be safely simplified, keep the term, explain the limit and add a review task. A guess is not a definition.
 

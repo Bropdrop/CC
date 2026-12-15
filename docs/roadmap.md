@@ -6,19 +6,29 @@ Seven draft entries explain subsections or sections 8(3), 13, 19, 34, 264.1, 265
 
 None of these entries is marked professionally legally reviewed. A short entry is allowed to explain a selected provision; it is not allowed to silently claim complete coverage of a subject.
 
-## Batch 002: police encounters, arrest and release
+## Batch 002: police encounters, arrest and release now available
 
-Develop the next reader chapter around these questions, with fresh source checks before drafting:
+Eight draft entries are linked in the [chapter guide](police-and-courts.md). They explain the presumption of innocence, detention, rights on detention, selected warrantless arrest powers, police release, first appearance, release principles and selected bail-hearing rules. The Charter and the Criminal Code have separate source records. The [batch record](batches/002.md) lists the review performed and the remaining limits.
+
+The release explanations include the qualifications in section 493.11 and subsection 515(2.04), and the opening release-plan requirement in subsection 515(6). They do not explain every category in the reverse-onus list or every procedure under section 515.
+
+## Batch 003: searches, privacy and limits on police powers
+
+Develop the next chapter around these questions, with fresh source checks before drafting:
 
 | Reader question | Starting sources to examine |
 | --- | --- |
-| What does being presumed innocent mean? | Code section 6 and Charter section 11(d), with applicable decisions. |
-| When may police arrest someone? | Code sections 494–495, related provisions and applicable decisions. |
-| What rights apply when someone is detained or arrested? | Charter sections 7–10 and relevant Supreme Court decisions. |
-| What happens after an arrest? | Code sections 497–503 and related provisions. |
-| What does release before trial involve? | Code sections 493.1–493.2, 515 and applicable decisions, with special rules clearly identified. |
+| What makes a search or seizure unreasonable? | Charter section 8 and relevant Supreme Court decisions. |
+| What does a search warrant allow? | Code section 487, related provisions and applicable decisions. |
+| When may police enter a home to arrest someone? | Code sections 529–529.5 and relevant Charter interpretation. |
+| Can police search someone after an arrest? | Applicable common-law rules and Supreme Court decisions; distinguish people, places and devices. |
+| What happens to property that police take? | Selected Code sections 489–490, procedures and limits. |
 
-This table is a research queue, not a checked explanation of those rules. The Charter is a separate source and will be identified as such.
+This table is a research queue, not a checked explanation of those rules. Scope will be narrowed where a short entry cannot preserve the material conditions and exceptions.
+
+## Complete the police-and-courts subjects
+
+Add separate entries for private arrests, arrests with a warrant, youth protections, duty counsel and legal aid, the right to silence, bail conditions, reverse-onus categories, section 469 procedures, bail review and remedies. Complete the judgment and subsequent-case-law reviews identified in the existing entries.
 
 ## Complete the initial subjects
 
@@ -33,10 +43,10 @@ Use both ways of finding information:
 
 A complete edition needs a current source inventory, clause-level coverage, all applicable cross-references, schedules and forms where relevant, important court interpretation, bilingual review, and a documented amendment process. Repealed, absent and not-yet-operative text need explicit statuses. They must not disappear from the project merely because they do not fit a reader chapter.
 
-Do not publish a completion percentage based on seven entries divided by the inventory count: entries cover different scopes, and the inventory contains grouped and repealed records.
+Do not publish a completion percentage based on the entry count divided by the inventory count: entries cover different scopes, and the inventory contains grouped and repealed records.
 
 ## Release decisions
 
 For each batch, preserve the source revision, content revision, reviewer scope and unresolved issues. Readability review and professional legal review answer different questions. A release description should say what is covered, what has been checked and what remains outstanding.
 
-A French plain-language edition, a public website and a project-wide licence are future maintainer decisions. No recurring task, deployment or release is created by this first batch.
+A French plain-language edition, a public website and a project-wide licence are future maintainer decisions. Draft batches do not themselves create a recurring task, deployment or release.

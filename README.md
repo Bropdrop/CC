@@ -2,9 +2,26 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**First draft batch: December 15, 2026.** Seven entries are available below. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–002: December 15, 2026.** Fifteen entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Police encounters, arrest, release and bail
+
+The [chapter guide](docs/police-and-courts.md) connects these eight new entries in reading order.
+
+| Your question | Principal sources | Coverage |
+| --- | --- | --- |
+| [What does “presumed innocent” mean?](content/police-and-courts/presumed-innocent.md) | Code 6(1), selected 730(1); Charter 11(d) | Selected rules and judgment passages |
+| [When does a police encounter become detention?](content/police-and-courts/detention.md) | Charter 9–10 | Detention threshold and selected interpretation |
+| [What rights arise when police arrest or detain someone?](content/police-and-courts/legal-help-on-detention.md) | Charter 10(a)–(c) | Rights and selected counsel guidance |
+| [Can police arrest someone without a warrant?](content/police-and-courts/arrest-without-warrant.md) | Code 495(1)–(2), 493.01 | Selected arrest powers and limits |
+| [Can police let someone go without taking them to court first?](content/police-and-courts/release-by-police.md) | Code 497, selected 498, 493.11(2)(a) | Selected notice and release rules |
+| [How soon must an arrested person be brought before a justice?](content/police-and-courts/first-court-appearance.md) | Code 503(1), (1.1), (2) | Timing, reconsideration and handovers |
+| [What principles guide release before trial?](content/police-and-courts/release-principles.md) | Code 493.1, 493.11, 493.2 | General principles and express limits |
+| [What does a court decide at a bail hearing?](content/police-and-courts/bail-hearing.md) | Selected parts of Code 515 | Release forms, detention grounds and opening reverse-onus rule |
+
+### Foundations, personal safety and property
 
 | Your question | Provision explained | Coverage |
 | --- | --- | --- |
@@ -22,7 +39,9 @@ An entry's scope tells you exactly what it covers. An omitted topic does not mea
 
 Each entry links to its statute and any court materials used. A date when a source was checked is different from the date through which its legislation was consolidated.
 
-The reproducible inventory uses [Justice Canada's bilingual XML](https://github.com/justicecanada/laws-lois-xml/tree/9c40b2a03bc38be8250ef7f86b1d5699afd08cbe), whose metadata says **current to July 21, 2026**, last amended July 18, 2026. Later Justice Laws section-page checks are recorded separately. The latest official web index observed during this batch displayed November 29, 2026. We do not present the July snapshot as December law.
+The reproducible Code inventory uses [Justice Canada's bilingual XML](https://github.com/justicecanada/laws-lois-xml/tree/9c40b2a03bc38be8250ef7f86b1d5699afd08cbe), whose metadata says **current to July 21, 2026**, last amended July 18, 2026. Later Justice Laws section-page checks are recorded separately, including retrieved pages current to November 29, 2026. We do not present the July snapshot as December law.
+
+The Charter is recorded as a separate legal instrument. Its selected HTML passages did not display a consolidation date; the separate bilingual PDF source identifies January 1, 2024. Neither inherits the Code's date. Each reader entry distinguishes statutory text, judgment passages and departmental explanations.
 
 The pinned XML has **1,696 main-body section records**, including grouped labels, **126 whole-record repeal markers** and **one record for absent section numbers**. These are structural counts, not a count of crimes or provisions currently in force. Appendix material is tracked separately. See [source method and inventory limits](docs/source-method.md).
 
@@ -31,8 +50,10 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Writing and review standard](CONTRIBUTING.md)
 - [Next chapters and completion criteria](docs/roadmap.md)
 - [Machine-readable entry register](data/entries.json)
+- [Legal-instrument register](data/instruments.json)
 - [Pinned source manifest](data/source-manifest.json)
 - [Bilingual section inventory](data/section-inventory.json)
+- [Batch 002 scope and review record](docs/batches/002.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
