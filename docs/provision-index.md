@@ -1,8 +1,8 @@
 # Criminal Code: provision-by-provision index
 
-Generated from the pinned Justice Canada inventory current to July 21, 2026, and the integrated entry register checked 2026-12-16. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
+Generated from the pinned Justice Canada inventory current to 2026-07-21, and the integrated entry register prepared 2026-12-16. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
 
-**1696 records indexed; 149 with selected draft references; 1420 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 111 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
+**1696 records indexed; 166 with selected draft references; 1403 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 120 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
 
 [Official Code](https://laws-lois.justice.gc.ca/eng/acts/C-46/) · [Reader guide](../README.md) · [Machine-readable index](../data/provision-coverage.json)
 
@@ -11,9 +11,9 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | Part | Draft references | Unwritten | Repealed / absent |
 | --- | ---: | ---: | ---: |
 | Short Title | 1 | 0 | 0 |
-| Interpretation | 4 | 2 | 0 |
-| Part I | 35 | 10 | 8 |
-| PART II Offences Against Public Order | 0 | 48 | 2 |
+| Interpretation | 5 | 1 | 0 |
+| Part I | 45 | 0 | 8 |
+| PART II Offences Against Public Order | 6 | 42 | 2 |
 | PART II.1 Terrorism | 0 | 50 | 2 |
 | PART III Firearms and Other Weapons | 0 | 63 | 0 |
 | PART IV Offences Against the Administration of Law and Justice | 8 | 24 | 2 |
@@ -67,7 +67,7 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 2 | Definitions | [What is the difference between ordinary assault and assault causing bodily harm?](../content/personal-safety/assault-grades.md) (2) |
 | 2.1 | Further definitions — firearms | Unwritten |
 | 2.2 | Acting on victim’s behalf | [Who can act for a victim who has died or cannot act personally?](../content/foundations/victim-representation.md) (2.2(1), 2.2(2)) |
-| 2.3 | Concurrent jurisdiction | Unwritten |
+| 2.3 | Concurrent jurisdiction | [Why can different levels of government have authority over certain prosecutions?](../content/foundations/concurrent-prosecution.md) (2.3(1)(a), 2.3(1)(b), 2.3(1)(c)) |
 | 3 | Descriptive cross-references | [How do you read and interpret the Criminal Code?](../content/foundations/reading-the-code.md) (3) |
 | 3.01 | Violence in commission of offence, including against intimate partner | [When does the Code treat an offence as involving violence?](../content/foundations/violent-offence-interpretation.md) (3.01(1), 3.01(2)) |
 
@@ -79,7 +79,7 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 4 | Postcard a chattel, value | [What does possession mean in criminal law?](../content/foundations/possession.md) (4(3)) |
 | 5 | Canadian Forces not affected | [Where does the Criminal Code apply and what other law survives?](../content/foundations/scope-of-criminal-law.md) (5) |
 | 6 | Presumption of innocence | [What does “presumed innocent” mean?](../content/police-and-courts/presumed-innocent.md) (6(1)(a), 6(1)(b)) |
-| 7 | Offences committed on aircraft | Unwritten |
+| 7 | Offences committed on aircraft | [Can Canadian criminal law apply to conduct on an aircraft outside Canada?](../content/foundations/aircraft-jurisdiction.md) (7(1)) |
 | 8 | Application to territories | [Can a defence apply even if it is not written out in the Code?](../content/foundations/common-law-defences.md) (8(3)); [Where does the Criminal Code apply and what other law survives?](../content/foundations/scope-of-criminal-law.md) (8(1), 8(2)) |
 | 9 | Criminal offences to be under law of Canada | [Where does the Criminal Code apply and what other law survives?](../content/foundations/scope-of-criminal-law.md) (9) |
 | 10 | Appeal | [Can contempt findings be appealed and can legal process occur on holidays?](../content/foundations/contempt-and-holidays.md) (10(1), 10(2), 10(3)) |
@@ -102,20 +102,20 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 23.1 | Where one party cannot be convicted | [Is helping someone after a crime a separate offence?](../content/criminal-responsibility/accessory-after-the-fact.md) (23.1) |
 | 24 | Attempts | [When does trying to commit an offence become a crime?](../content/criminal-responsibility/attempts.md) (24(1), 24(2)) |
 | 25 | Protection of persons acting under authority | [When does lawful force become excessive?](../content/accountability/lawful-and-excessive-force.md) (25(1), 25(3)) |
-| 25.1 | Definitions | Unwritten |
-| 25.2 | Public officer to file report | Unwritten |
-| 25.3 | Annual report | Unwritten |
-| 25.4 | Written notification to be given | Unwritten |
+| 25.1 | Definitions | [Does criminal law ever justify otherwise unlawful conduct by investigators?](../content/foundations/police-investigation-limits.md) (25.1(1), 25.1(2), 25.1(3), 25.1(3.1), 25.1(4), 25.1(5), 25.1(7), 25.1(8), 25.1(9), 25.1(10), 25.1(11), 25.1(12), 25.1(13), 25.1(14)) |
+| 25.2 | Public officer to file report | [What must authorities report when using special investigative powers?](../content/foundations/investigation-accountability.md) (25.2) |
+| 25.3 | Annual report | [What must authorities report when using special investigative powers?](../content/foundations/investigation-accountability.md) (25.3(1), 25.3(2)) |
+| 25.4 | Written notification to be given | [What must authorities report when using special investigative powers?](../content/foundations/investigation-accountability.md) (25.4(1), 25.4(2)) |
 | 26 | Excessive force | [When does lawful force become excessive?](../content/accountability/lawful-and-excessive-force.md) (26) |
-| 27 | Use of force to prevent commission of offence | Unwritten |
-| 27.1 | Use of force on board an aircraft | Unwritten |
+| 27 | Use of force to prevent commission of offence | [What limits apply to force used to prevent immediate serious harm?](../content/foundations/preventing-serious-harm.md) (27(a), 27(b)) |
+| 27.1 | Use of force on board an aircraft | [What limits apply to force used to prevent immediate serious harm?](../content/foundations/preventing-serious-harm.md) (27.1(1), 27.1(2)) |
 | 28 | Arrest of wrong person | [What if someone executing an arrest warrant arrests the wrong person?](../content/foundations/mistaken-arrest.md) (28(1), 28(2)) |
 | 29 | Duty of person arresting | [Must someone explain why they are arresting you?](../content/accountability/arrest-notice.md) (29(1), 29(2), 29(3)) |
 | 30 | Preventing breach of peace | [What powers and limits apply when a breach of the peace occurs?](../content/foundations/breach-of-peace.md) (30) |
 | 31 | Arrest for breach of peace | [What powers and limits apply when a breach of the peace occurs?](../content/foundations/breach-of-peace.md) (31(1), 31(2)) |
-| 32 | Use of force to suppress riot | Unwritten |
-| 33 | Duty of officers if rioters do not disperse | Unwritten |
-| 33.1 | Offences of violence by negligence | Unwritten |
+| 32 | Use of force to suppress riot | [What legal limits apply to the suppression of a riot?](../content/foundations/riot-force-limits.md) (32(1), 32(2), 32(3), 32(4), 32(5)) |
+| 33 | Duty of officers if rioters do not disperse | [What legal limits apply to the suppression of a riot?](../content/foundations/riot-force-limits.md) (33(1), 33(2), 33(3)) |
+| 33.1 | Offences of violence by negligence | [Does extreme intoxication automatically excuse a violent offence?](../content/foundations/extreme-intoxication.md) (33.1(1), 33.1(2), 33.1(3), 33.1(4)) |
 | 34 | Defence — use or threat of force | [When can I defend myself or someone else?](../content/personal-safety/self-defence.md) (34(1), 34(2), 34(3)) |
 | 35 | Defence — property | [When can you legally defend property?](../content/property/defence-of-property.md) (35(1), 35(2), 35(3)) |
 | 36 | — | Repeal marker |
@@ -154,17 +154,17 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 60 | Exception | Unwritten |
 | 61 | Punishment of seditious offences | Unwritten |
 | 62 | Offences in relation to military forces | Unwritten |
-| 63 | Unlawful assembly | Unwritten |
-| 64 | Riot | Unwritten |
-| 65 | Punishment of rioter | Unwritten |
-| 66 | Punishment for unlawful assembly | Unwritten |
+| 63 | Unlawful assembly | [What distinguishes a lawful gathering, an unlawful assembly and a riot?](../content/public-order/assembly-and-riot.md) (63(1), 63(2), 63(3)) |
+| 64 | Riot | [What distinguishes a lawful gathering, an unlawful assembly and a riot?](../content/public-order/assembly-and-riot.md) (64) |
+| 65 | Punishment of rioter | [What distinguishes a lawful gathering, an unlawful assembly and a riot?](../content/public-order/assembly-and-riot.md) (65(1), 65(2)) |
+| 66 | Punishment for unlawful assembly | [What distinguishes a lawful gathering, an unlawful assembly and a riot?](../content/public-order/assembly-and-riot.md) (66(1), 66(2)) |
 | 67 | Reading proclamation | Unwritten |
 | 68 | Offences related to proclamation | Unwritten |
 | 69 | Neglect by peace officer | Unwritten |
 | 70 | Orders by Governor in Council | Unwritten |
 | 71 | — | Repeal marker |
-| 72 | Forcible entry | Unwritten |
-| 73 | Punishment | Unwritten |
+| 72 | Forcible entry | [Can a person with a property claim still commit forcible entry or detainer?](../content/property/forcible-entry-detainer.md) (72(1), 72(1.1), 72(2), 72(3)) |
+| 73 | Punishment | [Can a person with a property claim still commit forcible entry or detainer?](../content/property/forcible-entry-detainer.md) (73) |
 | 74 | Piracy by law of nations | Unwritten |
 | 75 | Piratical acts | Unwritten |
 | 76 | Hijacking | Unwritten |

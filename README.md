@@ -2,13 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Integrated working draft — December 16, 2026.** 111 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+**Integrated working draft — December 16, 2026.** 120 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
 
 ## Find any Code section
 
-[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 149 records have selected draft references; 1420 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 166 records have selected draft references; 1403 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
 
 ## Additional explanations
+
+- [Can Canadian criminal law apply to conduct on an aircraft outside Canada?](content/foundations/aircraft-jurisdiction.md) — sections 7
+- [Why can different levels of government have authority over certain prosecutions?](content/foundations/concurrent-prosecution.md) — sections 2.3
+- [Does criminal law ever justify otherwise unlawful conduct by investigators?](content/foundations/police-investigation-limits.md) — sections 25.1
+- [What must authorities report when using special investigative powers?](content/foundations/investigation-accountability.md) — sections 25.2, 25.3, 25.4
+- [What limits apply to force used to prevent immediate serious harm?](content/foundations/preventing-serious-harm.md) — sections 27, 27.1
+- [What legal limits apply to the suppression of a riot?](content/foundations/riot-force-limits.md) — sections 32, 33
+- [Does extreme intoxication automatically excuse a violent offence?](content/foundations/extreme-intoxication.md) — sections 33.1
+- [What distinguishes a lawful gathering, an unlawful assembly and a riot?](content/public-order/assembly-and-riot.md) — sections 63, 64, 65, 66
+- [Can a person with a property claim still commit forcible entry or detainer?](content/property/forcible-entry-detainer.md) — sections 72, 73
 
 - [When does the Code treat an offence as involving violence?](content/foundations/violent-offence-interpretation.md) — sections 3.01
 - [When can an organization be criminally responsible?](content/foundations/organizations-liability.md) — sections 22.1, 22.2

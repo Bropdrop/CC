@@ -5,11 +5,11 @@
   "meaning": "Selected draft references only; not a measure of full legal coverage or force.",
   "counts": {
     "records": 1696,
-    "selected_draft": 149,
-    "unwritten": 1420,
+    "selected_draft": 166,
+    "unwritten": 1403,
     "repealed": 126,
     "absent": 1,
-    "entries": 111
+    "entries": 120
   },
   "appendix_categories": {
     "en": {
@@ -106,8 +106,19 @@
       "heading": "Concurrent jurisdiction",
       "part": "Interpretation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-concurrent-prosecution",
+          "path": "content/foundations/concurrent-prosecution.md",
+          "title": "Why can different levels of government have authority over certain prosecutions?",
+          "provisions": [
+            "2.3(1)(a)",
+            "2.3(1)(b)",
+            "2.3(1)(c)"
+          ]
+        }
+      ]
     },
     {
       "label": "3",
@@ -240,8 +251,17 @@
       "heading": "Offences committed on aircraft",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-aircraft-jurisdiction",
+          "path": "content/foundations/aircraft-jurisdiction.md",
+          "title": "Can Canadian criminal law apply to conduct on an aircraft outside Canada?",
+          "provisions": [
+            "7(1)"
+          ]
+        }
+      ]
     },
     {
       "label": "8",
@@ -713,8 +733,30 @@
       "heading": "Definitions",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-police-investigation-limits",
+          "path": "content/foundations/police-investigation-limits.md",
+          "title": "Does criminal law ever justify otherwise unlawful conduct by investigators?",
+          "provisions": [
+            "25.1(1)",
+            "25.1(2)",
+            "25.1(3)",
+            "25.1(3.1)",
+            "25.1(4)",
+            "25.1(5)",
+            "25.1(7)",
+            "25.1(8)",
+            "25.1(9)",
+            "25.1(10)",
+            "25.1(11)",
+            "25.1(12)",
+            "25.1(13)",
+            "25.1(14)"
+          ]
+        }
+      ]
     },
     {
       "label": "25.2",
@@ -724,8 +766,17 @@
       "heading": "Public officer to file report",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-investigation-accountability",
+          "path": "content/foundations/investigation-accountability.md",
+          "title": "What must authorities report when using special investigative powers?",
+          "provisions": [
+            "25.2"
+          ]
+        }
+      ]
     },
     {
       "label": "25.3",
@@ -735,8 +786,18 @@
       "heading": "Annual report",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-investigation-accountability",
+          "path": "content/foundations/investigation-accountability.md",
+          "title": "What must authorities report when using special investigative powers?",
+          "provisions": [
+            "25.3(1)",
+            "25.3(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "25.4",
@@ -746,8 +807,18 @@
       "heading": "Written notification to be given",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-investigation-accountability",
+          "path": "content/foundations/investigation-accountability.md",
+          "title": "What must authorities report when using special investigative powers?",
+          "provisions": [
+            "25.4(1)",
+            "25.4(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "26",
@@ -777,8 +848,18 @@
       "heading": "Use of force to prevent commission of offence",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-preventing-serious-harm",
+          "path": "content/foundations/preventing-serious-harm.md",
+          "title": "What limits apply to force used to prevent immediate serious harm?",
+          "provisions": [
+            "27(a)",
+            "27(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "27.1",
@@ -788,8 +869,18 @@
       "heading": "Use of force on board an aircraft",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-preventing-serious-harm",
+          "path": "content/foundations/preventing-serious-harm.md",
+          "title": "What limits apply to force used to prevent immediate serious harm?",
+          "provisions": [
+            "27.1(1)",
+            "27.1(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "28",
@@ -883,8 +974,21 @@
       "heading": "Use of force to suppress riot",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-riot-force-limits",
+          "path": "content/foundations/riot-force-limits.md",
+          "title": "What legal limits apply to the suppression of a riot?",
+          "provisions": [
+            "32(1)",
+            "32(2)",
+            "32(3)",
+            "32(4)",
+            "32(5)"
+          ]
+        }
+      ]
     },
     {
       "label": "33",
@@ -894,8 +998,19 @@
       "heading": "Duty of officers if rioters do not disperse",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-riot-force-limits",
+          "path": "content/foundations/riot-force-limits.md",
+          "title": "What legal limits apply to the suppression of a riot?",
+          "provisions": [
+            "33(1)",
+            "33(2)",
+            "33(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "33.1",
@@ -905,8 +1020,20 @@
       "heading": "Offences of violence by negligence",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-extreme-intoxication",
+          "path": "content/foundations/extreme-intoxication.md",
+          "title": "Does extreme intoxication automatically excuse a violent offence?",
+          "provisions": [
+            "33.1(1)",
+            "33.1(2)",
+            "33.1(3)",
+            "33.1(4)"
+          ]
+        }
+      ]
     },
     {
       "label": "34",
@@ -1320,8 +1447,19 @@
       "heading": "Unlawful assembly",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-assembly-and-riot",
+          "path": "content/public-order/assembly-and-riot.md",
+          "title": "What distinguishes a lawful gathering, an unlawful assembly and a riot?",
+          "provisions": [
+            "63(1)",
+            "63(2)",
+            "63(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "64",
@@ -1331,8 +1469,17 @@
       "heading": "Riot",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-assembly-and-riot",
+          "path": "content/public-order/assembly-and-riot.md",
+          "title": "What distinguishes a lawful gathering, an unlawful assembly and a riot?",
+          "provisions": [
+            "64"
+          ]
+        }
+      ]
     },
     {
       "label": "65",
@@ -1342,8 +1489,18 @@
       "heading": "Punishment of rioter",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-assembly-and-riot",
+          "path": "content/public-order/assembly-and-riot.md",
+          "title": "What distinguishes a lawful gathering, an unlawful assembly and a riot?",
+          "provisions": [
+            "65(1)",
+            "65(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "66",
@@ -1353,8 +1510,18 @@
       "heading": "Punishment for unlawful assembly",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-assembly-and-riot",
+          "path": "content/public-order/assembly-and-riot.md",
+          "title": "What distinguishes a lawful gathering, an unlawful assembly and a riot?",
+          "provisions": [
+            "66(1)",
+            "66(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "67",
@@ -1419,8 +1586,20 @@
       "heading": "Forcible entry",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-forcible-entry-detainer",
+          "path": "content/property/forcible-entry-detainer.md",
+          "title": "Can a person with a property claim still commit forcible entry or detainer?",
+          "provisions": [
+            "72(1)",
+            "72(1.1)",
+            "72(2)",
+            "72(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "73",
@@ -1430,8 +1609,17 @@
       "heading": "Punishment",
       "part": "PART II Offences Against Public Order",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-forcible-entry-detainer",
+          "path": "content/property/forcible-entry-detainer.md",
+          "title": "Can a person with a property claim still commit forcible entry or detainer?",
+          "provisions": [
+            "73"
+          ]
+        }
+      ]
     },
     {
       "label": "74",
