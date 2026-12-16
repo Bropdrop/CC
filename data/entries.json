@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Eighty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Eighty-nine draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -3766,6 +3766,388 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-dangerous-operation",
+      "path": "content/driving-offences/dangerous-operation.md",
+      "title": "When does dangerous driving become a criminal offence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.13.html?wbdisable=true",
+        "https://www.hyperlaw.ca/cases/2012-scc-26"
+      ],
+      "content_sha256": "63e2d087fd73b9b2f9070baa6230880ecae0e0e77bf3921aef17640cde4fea64",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.13"
+          ],
+          "provisions": [
+            "320.13(1)",
+            "320.13(2)",
+            "320.13(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.13.html?wbdisable=true",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-impaired-operation",
+      "path": "content/driving-offences/impaired-operation.md",
+      "title": "Is impaired driving the same as exceeding a blood-alcohol limit?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.14.html"
+      ],
+      "content_sha256": "9dcc9c730fd38c0b03a2d0e189f65b9f088ba0b860c6b1dbf3f6d86840054a94",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.14"
+          ],
+          "provisions": [
+            "320.14(1)",
+            "320.14(2)",
+            "320.14(3)",
+            "320.14(4)",
+            "320.14(5)",
+            "320.14(6)",
+            "320.14(7)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.14.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not displayed in returned official search passage.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-roadside-screening",
+      "path": "content/driving-offences/roadside-screening.md",
+      "title": "When can police require roadside alcohol or drug screening?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.27.html?txthl=provide"
+      ],
+      "content_sha256": "63a2c40a3324c0fa89a2993211faf3aaaa45bd8dd9e4b53cd5f4f50a1a4aeca6",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.27"
+          ],
+          "provisions": [
+            "320.27(1)",
+            "320.27(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.27.html?txthl=provide",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-evidentiary-testing",
+      "path": "content/driving-offences/evidentiary-testing.md",
+      "title": "What safeguards apply when police demand breath or blood samples?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.28.html?txthl=conveyance"
+      ],
+      "content_sha256": "7b12adfb9bd02551b2073131009b5a8921b36ac377665b1d0ea1b4487df0e121",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.28"
+          ],
+          "provisions": [
+            "320.28(1)",
+            "320.28(2)",
+            "320.28(3)",
+            "320.28(4)",
+            "320.28(6)",
+            "320.28(7)",
+            "320.28(8)",
+            "320.28(9)",
+            "320.28(10)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.28.html?txthl=conveyance",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-refusal",
+      "path": "content/driving-offences/refusal.md",
+      "title": "Can refusing a lawful testing demand be a separate crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.15.html?txthl=bodily+harm+to+another"
+      ],
+      "content_sha256": "db207276170085ab26c681d1d92688dabd363340fd02b9cff52ac22a0d4005ee",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.15"
+          ],
+          "provisions": [
+            "320.15(1)",
+            "320.15(2)",
+            "320.15(3)",
+            "320.15(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.15.html?txthl=bodily+harm+to+another",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-accident-duties",
+      "path": "content/driving-offences/accident-duties.md",
+      "title": "What duties follow involvement in a collision?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.16.html?txthl=conveyance"
+      ],
+      "content_sha256": "a61ac6fbbfaa280228e39772ac25152d88ea6d3bf7228b21bbb7dfbbc4c8c58f",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.16"
+          ],
+          "provisions": [
+            "320.16(1)",
+            "320.16(2)",
+            "320.16(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.16.html?txthl=conveyance",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-test-evidence",
+      "path": "content/driving-offences/test-evidence.md",
+      "title": "What testing information must the prosecution disclose?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.31.html?txthl=blood",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.34.html"
+      ],
+      "content_sha256": "0bcf98f1d3f1fb546537b6c8e773fbf7e4d8e7672f2da68b05ddccd275a14ce8",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.31",
+            "320.34"
+          ],
+          "provisions": [
+            "320.31(1)",
+            "320.31(2)",
+            "320.31(3)",
+            "320.34(1)",
+            "320.34(2)",
+            "320.34(3)",
+            "320.34(4)",
+            "320.34(5)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.31.html?txthl=blood",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.34.html",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-penalties-prohibitions",
+      "path": "content/driving-offences/penalties-prohibitions.md",
+      "title": "What penalties and driving prohibitions can a court impose?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "013",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search passages and selected reproduced Roy reasons; no complete pinned XML or original judgment comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.19.html?txthl=summary+conviction+to+a+fine",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.24.html?txthl=320.13",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-51.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.25.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-51.html"
+      ],
+      "content_sha256": "d31916ae48e687c9697737feb3f73e7deed5ec8452fce960e3d30c6352d03f59",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "320.19",
+            "320.24",
+            "320.25"
+          ],
+          "provisions": [
+            "320.19(1)",
+            "320.19(2)",
+            "320.19(3)",
+            "320.19(4)",
+            "320.19(5)",
+            "320.24(1)",
+            "320.24(2)",
+            "320.24(4)",
+            "320.24(5)",
+            "320.24(8)",
+            "320.25(1)",
+            "320.25(2)",
+            "320.25(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.19.html?txthl=summary+conviction+to+a+fine",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.24.html?txthl=320.13",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-51.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not displayed in returned official search passage.",
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-320.25.html",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -3780,6 +4162,7 @@
     "009",
     "010",
     "011",
-    "012"
+    "012",
+    "013"
   ]
 }

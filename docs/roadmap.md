@@ -52,9 +52,13 @@ Seven entries cover selected criminal harassment, assault grades, aggravated ass
 
 Seven selected entries address consent, fault, assault categories, age protections, exploitation, sexual-history evidence and screening hearings. See [chapter](consent-protections.md) and [review record](batches/012.md). Full age-related and evidence procedures remain open.
 
-## Batch 013: impaired and dangerous driving
+## Batch 013: driving offences drafted
 
-Research sections 320.11–320.19, selected roadside demands and refusal provisions, fault, testing safeguards and sentencing limits. Verify current sources before drafting.
+Eight selected entries address dangerous operation, impairment, screening, formal testing, refusal, collision duties, disclosure and penalties. See [chapter](driving-offences.md) and [review record](batches/013.md). Definitions and remaining conveyance offences and procedures remain open.
+
+## Batch 014: property damage, mischief and unauthorized entry
+
+Research sections 430, 431, 348–349, and related definitions and safeguards, subject to current-source verification. These are research targets, not completed coverage.
 
 ## Remaining search powers and remedies
 

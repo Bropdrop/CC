@@ -2,9 +2,24 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–012: December 16, 2026.** Eighty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–013: December 16, 2026.** Eighty-nine entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Impaired and dangerous operation
+
+[Read the eight new entries](docs/driving-offences.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [When does dangerous driving become a criminal offence?](content/driving-offences/dangerous-operation.md) | 320.13(1)–(3) |
+| [Is impaired driving the same as exceeding a blood-alcohol limit?](content/driving-offences/impaired-operation.md) | 320.14(1)–(7) |
+| [When can police require roadside alcohol or drug screening?](content/driving-offences/roadside-screening.md) | 320.27(1)–(2) |
+| [What safeguards apply when police demand breath or blood samples?](content/driving-offences/evidentiary-testing.md) | 320.28(1)–(4), (6)–(10) |
+| [Can refusing a lawful testing demand be a separate crime?](content/driving-offences/refusal.md) | 320.15(1)–(4) |
+| [What duties follow involvement in a collision?](content/driving-offences/accident-duties.md) | 320.16(1)–(3) |
+| [What testing information must the prosecution disclose?](content/driving-offences/test-evidence.md) | 320.31(1)–(3), 320.34 |
+| [What penalties and driving prohibitions can a court impose?](content/driving-offences/penalties-prohibitions.md) | 320.19, selected 320.24–320.25 |
 
 ### Sexual offences, consent and protective evidence rules
 
@@ -200,6 +215,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 010 scope and review record](docs/batches/010.md)
 - [Batch 011 scope and review record](docs/batches/011.md)
 - [Batch 012 scope and review record](docs/batches/012.md)
+- [Batch 013 scope and review record](docs/batches/013.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
