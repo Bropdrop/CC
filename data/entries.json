@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-16",
-  "coverage_claim": "120 selected draft entries; no whole-section or whole-Code completion claim.",
+  "coverage_claim": "130 selected draft entries; no whole-section or whole-Code completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -5611,6 +5611,499 @@
             },
             {
               "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-73.html",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-robbery",
+      "path": "content/property/robbery.md",
+      "title": "What distinguishes robbery from theft?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-343.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-344.html?txthl=punishment+of+imprisonment"
+      ],
+      "content_sha256": "665f1f07387785d8c3daebe6e279f04609edf2a30cd16048d5622d2952790a68",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "343",
+            "344"
+          ],
+          "provisions": [
+            "343(a)",
+            "343(b)",
+            "343(c)",
+            "343(d)",
+            "344(1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-343.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-344.html?txthl=punishment+of+imprisonment",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-extortion",
+      "path": "content/property/extortion.md",
+      "title": "When does coercive pressure become extortion?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-346.html"
+      ],
+      "content_sha256": "9e4ed97279efa3aa95e4ea323040c4aba4a96da14bb2ed94b131a8a59c627324",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "346"
+          ],
+          "provisions": [
+            "346(1)",
+            "346(1.1)",
+            "346(1.4)",
+            "346(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-346.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-fraudulent-concealment",
+      "path": "content/property/fraudulent-concealment.md",
+      "title": "What is fraudulent concealment?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-341.html/page-33.html?wbdisable=true"
+      ],
+      "content_sha256": "45ca93cfce3daba05687c7c88371e885332b3220af41125c87a3290a0e81f2cf",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "341"
+          ],
+          "provisions": [
+            "341"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-341.html/page-33.html?wbdisable=true",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-credit-card-offences",
+      "path": "content/property/credit-card-offences.md",
+      "title": "What criminal-law protections apply to credit cards?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-342.html"
+      ],
+      "content_sha256": "f60bc99039dc32f9ac3d059a0198e5c0d6a8eed1b0202ba62ddc2826e4ffa574",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "342"
+          ],
+          "provisions": [
+            "342(1)",
+            "342(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-342.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-criminal-interest",
+      "path": "content/property/criminal-interest.md",
+      "title": "How does criminal law limit excessive interest?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-347.html?txthl=corporation",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-347.01.html"
+      ],
+      "content_sha256": "2498e302e6a9679f51bfb5c1ae5fd157a5dc814e21772a780004091191898b3d",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "347",
+            "347.01"
+          ],
+          "provisions": [
+            "347(1)",
+            "347(2)",
+            "347.01(1)",
+            "347.01(2)",
+            "347.01(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-347.html?txthl=corporation",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-347.01.html",
+              "current_to": "2026-09-03",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-proceeds-trafficking",
+      "path": "content/property/proceeds-trafficking.md",
+      "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html?txthl=act&wbdisable=false",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-53.html?wbdisable=true",
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html"
+      ],
+      "content_sha256": "cc2c5915a73f2d47d2300a598a7103bf2be94a23f79d0dc4baf8a496a0aac46c",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "355.1",
+            "355.2",
+            "355.3",
+            "355.4",
+            "355.5"
+          ],
+          "provisions": [
+            "355.1",
+            "355.2",
+            "355.3",
+            "355.4",
+            "355.5"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html?txthl=act&wbdisable=false",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-53.html?wbdisable=true",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-57.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-mail-protection",
+      "path": "content/property/mail-protection.md",
+      "title": "What does criminal law prohibit concerning other people's mail?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-356.html"
+      ],
+      "content_sha256": "29f9189aaebc1a9be2ca4f095ec6777e4573ed1477c31cb72e4f793ef07de7ed",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "356"
+          ],
+          "provisions": [
+            "356(1)",
+            "356(2)",
+            "356(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-356.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-criminal-property-import",
+      "path": "content/property/criminal-property-import.md",
+      "title": "Can property obtained by criminal conduct abroad lead to a Canadian charge?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-357.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-357-20190919.html?wbdisable=true"
+      ],
+      "content_sha256": "8b77bb934b70da2d3ab63ee1f1b089049559fef0e2b85014dd6f5329895a026a",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "357"
+          ],
+          "provisions": [
+            "357"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-357.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-false-pretences",
+      "path": "content/property/false-pretences.md",
+      "title": "When can dishonest statements or credit applications become criminal offences?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-361.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-362.html/page-212.html"
+      ],
+      "content_sha256": "2933b4e8f202a15b2e6fd09991018cd1973bcc42295b56fa3a3548022a481019",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "361",
+            "362"
+          ],
+          "provisions": [
+            "361(1)",
+            "361(2)",
+            "361(3)",
+            "362(1)(a)",
+            "362(1)(b)",
+            "362(1)(c)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-361.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-362.html/page-212.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-arson-liability",
+      "path": "content/property/arson-liability.md",
+      "title": "How does criminal law distinguish fire-related property offences?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official Justice Laws search excerpts; source-version limitations recorded in each entry.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-433.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-434.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-434.1.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-435.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-436.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-436.1.html?wbdisable=true"
+      ],
+      "content_sha256": "ca405ad06cda6e5009764383d738ebb54cc19db20d076510e611324bebad7a59",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "433",
+            "434",
+            "434.1",
+            "435",
+            "436",
+            "436.1"
+          ],
+          "provisions": [
+            "433",
+            "434",
+            "434.1",
+            "435(1)",
+            "435(2)",
+            "436(1)",
+            "436(2)",
+            "436.1"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-433.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-434.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-434.1.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-435.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-436.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-436.1.html?wbdisable=true",
               "current_to": "2026-07-21",
               "checked_on": "2026-12-16",
               "date_note": null,

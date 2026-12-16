@@ -2,7 +2,7 @@
 
 Generated from the pinned Justice Canada inventory current to 2026-07-21, and the integrated entry register prepared 2026-12-16. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
 
-**1696 records indexed; 166 with selected draft references; 1403 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 120 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
+**1696 records indexed; 188 with selected draft references; 1381 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 130 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
 
 [Official Code](https://laws-lois.justice.gc.ca/eng/acts/C-46/) · [Reader guide](../README.md) · [Machine-readable index](../data/provision-coverage.json)
 
@@ -22,9 +22,9 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | PART VII Disorderly Houses, Gaming and Betting | 0 | 11 | 7 |
 | PART VIII Offences Against the Person and Reputation | 28 | 144 | 44 |
 | PART VIII.1 Offences Relating to Conveyances | 11 | 19 | 0 |
-| PART IX Offences Against Rights of Property | 9 | 60 | 8 |
+| PART IX Offences Against Rights of Property | 25 | 44 | 8 |
 | PART X Fraudulent Transactions Relating to Contracts and Trade | 2 | 54 | 6 |
-| PART XI Wilful and Forbidden Acts in Respect of Certain Property | 2 | 25 | 1 |
+| PART XI Wilful and Forbidden Acts in Respect of Certain Property | 8 | 19 | 1 |
 | PART XII Offences Relating to Currency | 0 | 15 | 0 |
 | PART XII.1 [Repealed, 2018, c. 16, s. 211] | 0 | 0 | 2 |
 | PART XII.2 Proceeds of Crime | 0 | 25 | 0 |
@@ -735,18 +735,18 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 338 | Fraudulently taking cattle or defacing brand | Unwritten |
 | 339 | Taking possession, etc., of drift timber | Unwritten |
 | 340 | Destroying documents of title | Unwritten |
-| 341 | Fraudulent concealment | Unwritten |
-| 342 | Theft, forgery, etc., of credit card | Unwritten |
+| 341 | Fraudulent concealment | [What is fraudulent concealment?](../content/property/fraudulent-concealment.md) (341) |
+| 342 | Theft, forgery, etc., of credit card | [What criminal-law protections apply to credit cards?](../content/property/credit-card-offences.md) (342(1), 342(2)) |
 | 342.01 | Instruments for copying credit card data or forging or falsifying credit cards | Unwritten |
 | 342.1 | Unauthorized use of computer | Unwritten |
 | 342.2 | Possession of device to obtain unauthorized use of computer system or to commit mischief | Unwritten |
-| 343 | Robbery | Unwritten |
-| 344 | Robbery | Unwritten |
+| 343 | Robbery | [What distinguishes robbery from theft?](../content/property/robbery.md) (343(a), 343(b), 343(c), 343(d)) |
+| 344 | Robbery | [What distinguishes robbery from theft?](../content/property/robbery.md) (344(1)) |
 | 345 | Stopping mail with intent | Unwritten |
-| 346 | Extortion | Unwritten |
+| 346 | Extortion | [When does coercive pressure become extortion?](../content/property/extortion.md) (346(1), 346(1.1), 346(1.4), 346(2)) |
 | 346.1 | Sentences to be served consecutively | Unwritten |
-| 347 | Criminal interest rate | Unwritten |
-| 347.01 | Non-application — agreements or arrangements | Unwritten |
+| 347 | Criminal interest rate | [How does criminal law limit excessive interest?](../content/property/criminal-interest.md) (347(1), 347(2)) |
+| 347.01 | Non-application — agreements or arrangements | [How does criminal law limit excessive interest?](../content/property/criminal-interest.md) (347.01(1), 347.01(2), 347.01(3)) |
 | 347.1 | Definitions | Unwritten |
 | 348 | Breaking and entering with intent, committing offence or breaking out | [What must be established for breaking and entering?](../content/property/breaking-and-entering.md) (348(1), 348(2), 348(3)) |
 | 348.1 | Aggravating circumstance — home invasion | [When must a home invasion be treated as an aggravating sentencing circumstance?](../content/sentencing/home-invasion-factor.md) (348.1(a), 348.1(b)) |
@@ -758,18 +758,18 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 353.1 | Tampering with vehicle identification number | Unwritten |
 | 354 | Possession of property obtained by crime | [When is possessing property obtained by crime an offence?](../content/property/possession-of-crime-property.md) (354(1)) |
 | 355 | Punishment | [When is possessing property obtained by crime an offence?](../content/property/possession-of-crime-property.md) (355(a), 355(b)) |
-| 355.1 | Definition of traffic | Unwritten |
-| 355.2 | Trafficking in property obtained by crime | Unwritten |
-| 355.3 | In rem prohibition | Unwritten |
-| 355.4 | Possession of property obtained by crime — trafficking | Unwritten |
-| 355.5 | Punishment | Unwritten |
-| 356 | Theft from mail | Unwritten |
-| 357 | Bringing into Canada property obtained by crime | Unwritten |
+| 355.1 | Definition of traffic | [What distinguishes trafficking in criminally obtained property from ordinary possession?](../content/property/proceeds-trafficking.md) (355.1) |
+| 355.2 | Trafficking in property obtained by crime | [What distinguishes trafficking in criminally obtained property from ordinary possession?](../content/property/proceeds-trafficking.md) (355.2) |
+| 355.3 | In rem prohibition | [What distinguishes trafficking in criminally obtained property from ordinary possession?](../content/property/proceeds-trafficking.md) (355.3) |
+| 355.4 | Possession of property obtained by crime — trafficking | [What distinguishes trafficking in criminally obtained property from ordinary possession?](../content/property/proceeds-trafficking.md) (355.4) |
+| 355.5 | Punishment | [What distinguishes trafficking in criminally obtained property from ordinary possession?](../content/property/proceeds-trafficking.md) (355.5) |
+| 356 | Theft from mail | [What does criminal law prohibit concerning other people's mail?](../content/property/mail-protection.md) (356(1), 356(2), 356(3)) |
+| 357 | Bringing into Canada property obtained by crime | [Can property obtained by criminal conduct abroad lead to a Canadian charge?](../content/property/criminal-property-import.md) (357) |
 | 358 | Having in possession when complete | Unwritten |
 | 359 | — | Repeal marker |
 | 360 | — | Repeal marker |
-| 361 | False pretence | Unwritten |
-| 362 | False pretence or false statement | Unwritten |
+| 361 | False pretence | [When can dishonest statements or credit applications become criminal offences?](../content/property/false-pretences.md) (361(1), 361(2), 361(3)) |
+| 362 | False pretence or false statement | [When can dishonest statements or credit applications become criminal offences?](../content/property/false-pretences.md) (362(1)(a), 362(1)(b), 362(1)(c)) |
 | 363 | Obtaining execution of valuable security by fraud | Unwritten |
 | 364 | Fraudulently obtaining food, beverage or accommodation | Unwritten |
 | 365 | — | Repeal marker |
@@ -867,12 +867,12 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 431.1 | Attack on premises, accommodation or transport of United Nations or associated personnel | Unwritten |
 | 431.2 | Definitions | Unwritten |
 | 432 | Unauthorized recording of a movie | Unwritten |
-| 433 | Arson — disregard for human life | Unwritten |
-| 434 | Arson — damage to property | Unwritten |
-| 434.1 | Arson — own property | Unwritten |
-| 435 | Arson for fraudulent purpose | Unwritten |
-| 436 | Arson by negligence | Unwritten |
-| 436.1 | Possession of incendiary material | Unwritten |
+| 433 | Arson — disregard for human life | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (433) |
+| 434 | Arson — damage to property | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (434) |
+| 434.1 | Arson — own property | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (434.1) |
+| 435 | Arson for fraudulent purpose | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (435(1), 435(2)) |
+| 436 | Arson by negligence | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (436(1), 436(2)) |
+| 436.1 | Possession of incendiary material | [How does criminal law distinguish fire-related property offences?](../content/property/arson-liability.md) (436.1) |
 | 437 | False alarm of fire | Unwritten |
 | 438 | Interfering with saving of wrecked vessel | Unwritten |
 | 439 | Interfering with marine signal, etc. | Unwritten |

@@ -2,13 +2,24 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Integrated working draft — December 16, 2026.** 120 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+**Integrated working draft — December 16, 2026.** 130 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
 
 ## Find any Code section
 
-[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 166 records have selected draft references; 1403 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 188 records have selected draft references; 1381 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
 
 ## Additional explanations
+
+- [What distinguishes robbery from theft?](content/property/robbery.md) — sections 343, 344
+- [When does coercive pressure become extortion?](content/property/extortion.md) — sections 346
+- [What is fraudulent concealment?](content/property/fraudulent-concealment.md) — sections 341
+- [What criminal-law protections apply to credit cards?](content/property/credit-card-offences.md) — sections 342
+- [How does criminal law limit excessive interest?](content/property/criminal-interest.md) — sections 347, 347.01
+- [What distinguishes trafficking in criminally obtained property from ordinary possession?](content/property/proceeds-trafficking.md) — sections 355.1, 355.2, 355.3, 355.4, 355.5
+- [What does criminal law prohibit concerning other people's mail?](content/property/mail-protection.md) — sections 356
+- [Can property obtained by criminal conduct abroad lead to a Canadian charge?](content/property/criminal-property-import.md) — sections 357
+- [When can dishonest statements or credit applications become criminal offences?](content/property/false-pretences.md) — sections 361, 362
+- [How does criminal law distinguish fire-related property offences?](content/property/arson-liability.md) — sections 433, 434, 434.1, 435, 436, 436.1
 
 - [Can Canadian criminal law apply to conduct on an aircraft outside Canada?](content/foundations/aircraft-jurisdiction.md) — sections 7
 - [Why can different levels of government have authority over certain prosecutions?](content/foundations/concurrent-prosecution.md) — sections 2.3

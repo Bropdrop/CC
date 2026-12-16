@@ -5,11 +5,11 @@
   "meaning": "Selected draft references only; not a measure of full legal coverage or force.",
   "counts": {
     "records": 1696,
-    "selected_draft": 166,
-    "unwritten": 1403,
+    "selected_draft": 188,
+    "unwritten": 1381,
     "repealed": 126,
     "absent": 1,
-    "entries": 120
+    "entries": 130
   },
   "appendix_categories": {
     "en": {
@@ -7974,8 +7974,17 @@
       "heading": "Fraudulent concealment",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fraudulent-concealment",
+          "path": "content/property/fraudulent-concealment.md",
+          "title": "What is fraudulent concealment?",
+          "provisions": [
+            "341"
+          ]
+        }
+      ]
     },
     {
       "label": "342",
@@ -7985,8 +7994,18 @@
       "heading": "Theft, forgery, etc., of credit card",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-credit-card-offences",
+          "path": "content/property/credit-card-offences.md",
+          "title": "What criminal-law protections apply to credit cards?",
+          "provisions": [
+            "342(1)",
+            "342(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "342.01",
@@ -8029,8 +8048,20 @@
       "heading": "Robbery",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-robbery",
+          "path": "content/property/robbery.md",
+          "title": "What distinguishes robbery from theft?",
+          "provisions": [
+            "343(a)",
+            "343(b)",
+            "343(c)",
+            "343(d)"
+          ]
+        }
+      ]
     },
     {
       "label": "344",
@@ -8040,8 +8071,17 @@
       "heading": "Robbery",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-robbery",
+          "path": "content/property/robbery.md",
+          "title": "What distinguishes robbery from theft?",
+          "provisions": [
+            "344(1)"
+          ]
+        }
+      ]
     },
     {
       "label": "345",
@@ -8062,8 +8102,20 @@
       "heading": "Extortion",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-extortion",
+          "path": "content/property/extortion.md",
+          "title": "When does coercive pressure become extortion?",
+          "provisions": [
+            "346(1)",
+            "346(1.1)",
+            "346(1.4)",
+            "346(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "346.1",
@@ -8084,8 +8136,18 @@
       "heading": "Criminal interest rate",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-criminal-interest",
+          "path": "content/property/criminal-interest.md",
+          "title": "How does criminal law limit excessive interest?",
+          "provisions": [
+            "347(1)",
+            "347(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "347.01",
@@ -8095,8 +8157,19 @@
       "heading": "Non-application — agreements or arrangements",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-criminal-interest",
+          "path": "content/property/criminal-interest.md",
+          "title": "How does criminal law limit excessive interest?",
+          "provisions": [
+            "347.01(1)",
+            "347.01(2)",
+            "347.01(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "347.1",
@@ -8287,8 +8360,17 @@
       "heading": "Definition of traffic",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-proceeds-trafficking",
+          "path": "content/property/proceeds-trafficking.md",
+          "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+          "provisions": [
+            "355.1"
+          ]
+        }
+      ]
     },
     {
       "label": "355.2",
@@ -8298,8 +8380,17 @@
       "heading": "Trafficking in property obtained by crime",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-proceeds-trafficking",
+          "path": "content/property/proceeds-trafficking.md",
+          "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+          "provisions": [
+            "355.2"
+          ]
+        }
+      ]
     },
     {
       "label": "355.3",
@@ -8309,8 +8400,17 @@
       "heading": "In rem prohibition",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-proceeds-trafficking",
+          "path": "content/property/proceeds-trafficking.md",
+          "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+          "provisions": [
+            "355.3"
+          ]
+        }
+      ]
     },
     {
       "label": "355.4",
@@ -8320,8 +8420,17 @@
       "heading": "Possession of property obtained by crime — trafficking",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-proceeds-trafficking",
+          "path": "content/property/proceeds-trafficking.md",
+          "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+          "provisions": [
+            "355.4"
+          ]
+        }
+      ]
     },
     {
       "label": "355.5",
@@ -8331,8 +8440,17 @@
       "heading": "Punishment",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-proceeds-trafficking",
+          "path": "content/property/proceeds-trafficking.md",
+          "title": "What distinguishes trafficking in criminally obtained property from ordinary possession?",
+          "provisions": [
+            "355.5"
+          ]
+        }
+      ]
     },
     {
       "label": "356",
@@ -8342,8 +8460,19 @@
       "heading": "Theft from mail",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-mail-protection",
+          "path": "content/property/mail-protection.md",
+          "title": "What does criminal law prohibit concerning other people's mail?",
+          "provisions": [
+            "356(1)",
+            "356(2)",
+            "356(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "357",
@@ -8353,8 +8482,17 @@
       "heading": "Bringing into Canada property obtained by crime",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-criminal-property-import",
+          "path": "content/property/criminal-property-import.md",
+          "title": "Can property obtained by criminal conduct abroad lead to a Canadian charge?",
+          "provisions": [
+            "357"
+          ]
+        }
+      ]
     },
     {
       "label": "358",
@@ -8397,8 +8535,19 @@
       "heading": "False pretence",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-false-pretences",
+          "path": "content/property/false-pretences.md",
+          "title": "When can dishonest statements or credit applications become criminal offences?",
+          "provisions": [
+            "361(1)",
+            "361(2)",
+            "361(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "362",
@@ -8408,8 +8557,19 @@
       "heading": "False pretence or false statement",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-false-pretences",
+          "path": "content/property/false-pretences.md",
+          "title": "When can dishonest statements or credit applications become criminal offences?",
+          "provisions": [
+            "362(1)(a)",
+            "362(1)(b)",
+            "362(1)(c)"
+          ]
+        }
+      ]
     },
     {
       "label": "363",
@@ -9429,8 +9589,17 @@
       "heading": "Arson — disregard for human life",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "433"
+          ]
+        }
+      ]
     },
     {
       "label": "434",
@@ -9440,8 +9609,17 @@
       "heading": "Arson — damage to property",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "434"
+          ]
+        }
+      ]
     },
     {
       "label": "434.1",
@@ -9451,8 +9629,17 @@
       "heading": "Arson — own property",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "434.1"
+          ]
+        }
+      ]
     },
     {
       "label": "435",
@@ -9462,8 +9649,18 @@
       "heading": "Arson for fraudulent purpose",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "435(1)",
+            "435(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "436",
@@ -9473,8 +9670,18 @@
       "heading": "Arson by negligence",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "436(1)",
+            "436(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "436.1",
@@ -9484,8 +9691,17 @@
       "heading": "Possession of incendiary material",
       "part": "PART XI Wilful and Forbidden Acts in Respect of Certain Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-arson-liability",
+          "path": "content/property/arson-liability.md",
+          "title": "How does criminal law distinguish fire-related property offences?",
+          "provisions": [
+            "436.1"
+          ]
+        }
+      ]
     },
     {
       "label": "437",
