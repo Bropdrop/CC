@@ -2,9 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–010: December 15, 2026.** Sixty-seven entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–011: December 16, 2026.** Seventy-four entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Offences against the person and personal safety
+
+[Read the seven new entries](docs/personal-safety.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [When does stalking or unwanted monitoring become criminal harassment?](content/personal-safety/criminal-harassment.md) | 264(1)–(3), (6) |
+| [What is the difference between ordinary assault and assault causing bodily harm?](content/personal-safety/assault-grades.md) | 266, 267; 2 (bodily harm) |
+| [What makes an assault aggravated?](content/personal-safety/aggravated-assault.md) | 268(1)–(2) |
+| [When is preventing someone from leaving a crime?](content/personal-safety/forcible-confinement.md) | 279(2) |
+| [What does human trafficking mean under the Criminal Code?](content/personal-safety/trafficking-in-persons.md) | 279.01(1)–(2), 279.04(1), selected (2) |
+| [Can receiving a benefit from human trafficking be a separate crime?](content/personal-safety/trafficking-benefit.md) | 279.02(1)–(2) |
+| [When is intimidation a criminal offence?](content/personal-safety/intimidation.md) | 423(1)–(2) |
 
 ### Offences against the administration of justice
 
@@ -170,6 +184,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 008 scope and review record](docs/batches/008.md)
 - [Batch 009 scope and review record](docs/batches/009.md)
 - [Batch 010 scope and review record](docs/batches/010.md)
+- [Batch 011 scope and review record](docs/batches/011.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 
