@@ -2,7 +2,24 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–013: December 16, 2026.** Eighty-nine entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Integrated working draft — December 16, 2026.** 99 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+
+## Find any Code section
+
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 132 records have selected draft references; 1437 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+
+## Additional explanations
+
+- [How do you read and interpret the Criminal Code?](content/foundations/reading-the-code.md) — sections 1, 3, 3.1
+- [Who can act for a victim who has died or cannot act personally?](content/foundations/victim-representation.md) — sections 2.2
+- [Where does the Criminal Code apply and what other law survives?](content/foundations/scope-of-criminal-law.md) — sections 5, 8, 9, 15
+- [What does possession mean in criminal law?](content/foundations/possession.md) — sections 4
+- [Can criminal proceedings or a confidentiality agreement stop other legal action?](content/foundations/civil-remedies-reporting.md) — sections 11, 11.1, 12
+- [Can contempt findings be appealed and can legal process occur on holidays?](content/foundations/contempt-and-holidays.md) — sections 10, 20
+- [What limits apply to consent to death and assumptions about coercion by a spouse?](content/foundations/consent-and-compulsion-limits.md) — sections 14, 18, 227
+- [When is theft complete, and what about escaped captive animals?](content/property/theft-completion.md) — sections 322
+- [When does damaging or interfering with property become criminal mischief?](content/property/mischief.md) — sections 429, 430
+- [What must be established for breaking and entering?](content/property/breaking-and-entering.md) — sections 348
 
 ## Start reading
 
