@@ -2,7 +2,7 @@
 
 Generated from the pinned Justice Canada inventory current to July 21, 2026, and the integrated entry register checked 2026-12-16. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
 
-**1696 records indexed; 132 with selected draft references; 1437 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 99 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
+**1696 records indexed; 149 with selected draft references; 1420 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 111 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
 
 [Official Code](https://laws-lois.justice.gc.ca/eng/acts/C-46/) · [Reader guide](../README.md) · [Machine-readable index](../data/provision-coverage.json)
 
@@ -11,8 +11,8 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | Part | Draft references | Unwritten | Repealed / absent |
 | --- | ---: | ---: | ---: |
 | Short Title | 1 | 0 | 0 |
-| Interpretation | 3 | 3 | 0 |
-| Part I | 28 | 17 | 8 |
+| Interpretation | 4 | 2 | 0 |
+| Part I | 35 | 10 | 8 |
 | PART II Offences Against Public Order | 0 | 48 | 2 |
 | PART II.1 Terrorism | 0 | 50 | 2 |
 | PART III Firearms and Other Weapons | 0 | 63 | 0 |
@@ -20,9 +20,9 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | PART V Sexual Offences, Public Morals and Disorderly Conduct | 2 | 34 | 8 |
 | PART VI Invasion of Privacy | 0 | 26 | 0 |
 | PART VII Disorderly Houses, Gaming and Betting | 0 | 11 | 7 |
-| PART VIII Offences Against the Person and Reputation | 23 | 149 | 44 |
+| PART VIII Offences Against the Person and Reputation | 28 | 144 | 44 |
 | PART VIII.1 Offences Relating to Conveyances | 11 | 19 | 0 |
-| PART IX Offences Against Rights of Property | 6 | 63 | 8 |
+| PART IX Offences Against Rights of Property | 9 | 60 | 8 |
 | PART X Fraudulent Transactions Relating to Contracts and Trade | 2 | 54 | 6 |
 | PART XI Wilful and Forbidden Acts in Respect of Certain Property | 2 | 25 | 1 |
 | PART XII Offences Relating to Currency | 0 | 15 | 0 |
@@ -47,7 +47,7 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | PART XXII.01 Remote Attendance by Certain Persons | 0 | 17 | 0 |
 | PART XXII.1 Remediation Agreements | 0 | 14 | 0 |
 | PART XXII.2 Alternative Measures and Restorative Justice Processes | 0 | 17 | 0 |
-| PART XXIII Sentencing | 10 | 100 | 7 |
+| PART XXIII Sentencing | 11 | 99 | 7 |
 | PART XXIV Dangerous Offenders and Long-term Offenders | 0 | 17 | 1 |
 | PART XXV Effect and Enforcement of Undertakings, Release Orders and Recognizances | 0 | 13 | 0 |
 | PART XXVI Extraordinary Remedies | 0 | 12 | 0 |
@@ -69,7 +69,7 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 2.2 | Acting on victim’s behalf | [Who can act for a victim who has died or cannot act personally?](../content/foundations/victim-representation.md) (2.2(1), 2.2(2)) |
 | 2.3 | Concurrent jurisdiction | Unwritten |
 | 3 | Descriptive cross-references | [How do you read and interpret the Criminal Code?](../content/foundations/reading-the-code.md) (3) |
-| 3.01 | Violence in commission of offence, including against intimate partner | Unwritten |
+| 3.01 | Violence in commission of offence, including against intimate partner | [When does the Code treat an offence as involving violence?](../content/foundations/violent-offence-interpretation.md) (3.01(1), 3.01(2)) |
 
 ## Part I
 
@@ -96,8 +96,8 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 20 | Certain acts on holidays valid | [Can contempt findings be appealed and can legal process occur on holidays?](../content/foundations/contempt-and-holidays.md) (20) |
 | 21 | Parties to offence | [Can you be guilty of a crime someone else commits?](../content/criminal-responsibility/parties-to-offences.md) (21(1), 21(2)) |
 | 22 | Person counselling offence | [Can encouraging a crime be criminal even if it never happens?](../content/criminal-responsibility/counselling-offences.md) (22(1), 22(2), 22(3)) |
-| 22.1 | Offences of negligence — organizations | Unwritten |
-| 22.2 | Other offences — organizations | Unwritten |
+| 22.1 | Offences of negligence — organizations | [When can an organization be criminally responsible?](../content/foundations/organizations-liability.md) (22.1(a), 22.1(b)) |
+| 22.2 | Other offences — organizations | [When can an organization be criminally responsible?](../content/foundations/organizations-liability.md) (22.2(a), 22.2(b), 22.2(c)) |
 | 23 | Accessory after the fact | [Is helping someone after a crime a separate offence?](../content/criminal-responsibility/accessory-after-the-fact.md) (23(1), 23(2)) |
 | 23.1 | Where one party cannot be convicted | [Is helping someone after a crime a separate offence?](../content/criminal-responsibility/accessory-after-the-fact.md) (23.1) |
 | 24 | Attempts | [When does trying to commit an offence become a crime?](../content/criminal-responsibility/attempts.md) (24(1), 24(2)) |
@@ -109,10 +109,10 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 26 | Excessive force | [When does lawful force become excessive?](../content/accountability/lawful-and-excessive-force.md) (26) |
 | 27 | Use of force to prevent commission of offence | Unwritten |
 | 27.1 | Use of force on board an aircraft | Unwritten |
-| 28 | Arrest of wrong person | Unwritten |
+| 28 | Arrest of wrong person | [What if someone executing an arrest warrant arrests the wrong person?](../content/foundations/mistaken-arrest.md) (28(1), 28(2)) |
 | 29 | Duty of person arresting | [Must someone explain why they are arresting you?](../content/accountability/arrest-notice.md) (29(1), 29(2), 29(3)) |
-| 30 | Preventing breach of peace | Unwritten |
-| 31 | Arrest for breach of peace | Unwritten |
+| 30 | Preventing breach of peace | [What powers and limits apply when a breach of the peace occurs?](../content/foundations/breach-of-peace.md) (30) |
+| 31 | Arrest for breach of peace | [What powers and limits apply when a breach of the peace occurs?](../content/foundations/breach-of-peace.md) (31(1), 31(2)) |
 | 32 | Use of force to suppress riot | Unwritten |
 | 33 | Duty of officers if rioters do not disperse | Unwritten |
 | 33.1 | Offences of violence by negligence | Unwritten |
@@ -125,9 +125,9 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 40 | — | Repeal marker |
 | 41 | — | Repeal marker |
 | 42 | — | Repeal marker |
-| 43 | Correction of child by force | Unwritten |
+| 43 | Correction of child by force | [What limits does criminal law place on physical discipline of children?](../content/foundations/child-protection-force.md) (43) |
 | 44 | — | Repeal marker |
-| 45 | Surgical operations | Unwritten |
+| 45 | Surgical operations | [What criminal-law protection applies to beneficial surgery?](../content/foundations/surgical-operation.md) (45(a), 45(b)) |
 
 ## PART II Offences Against Public Order
 
@@ -456,11 +456,11 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | Section | Official marginal note | Explanation / status |
 | --- | --- | --- |
 | 214 | Definitions | Unwritten |
-| 215 | Duty of persons to provide necessaries | Unwritten |
-| 216 | Duty of persons undertaking acts dangerous to life | Unwritten |
-| 217 | Duty of persons undertaking acts | Unwritten |
-| 217.1 | Duty of persons directing work | Unwritten |
-| 218 | Abandoning child | Unwritten |
+| 215 | Duty of persons to provide necessaries | [Who has a criminal-law duty to provide the necessities of life?](../content/personal-safety/necessaries-of-life.md) (215(1), 215(2)) |
+| 216 | Duty of persons undertaking acts dangerous to life | [What criminal-law protection applies to beneficial surgery?](../content/foundations/surgical-operation.md) (216) |
+| 217 | Duty of persons undertaking acts | [When does undertaking a task create a legal duty to protect others?](../content/personal-safety/legal-duties.md) (217) |
+| 217.1 | Duty of persons directing work | [When does undertaking a task create a legal duty to protect others?](../content/personal-safety/legal-duties.md) (217.1) |
+| 218 | Abandoning child | [What does the Code prohibit concerning abandonment of a child?](../content/personal-safety/child-abandonment.md) (218(a), 218(b)) |
 | 219 | Criminal negligence | [When does carelessness become criminal negligence?](../content/personal-safety/criminal-negligence.md) (219(1), 219(2)) |
 | 220 | Causing death by criminal negligence | [When does carelessness become criminal negligence?](../content/personal-safety/criminal-negligence.md) (220) |
 | 221 | Causing bodily harm by criminal negligence | [When does carelessness become criminal negligence?](../content/personal-safety/criminal-negligence.md) (221) |
@@ -749,9 +749,9 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 347.01 | Non-application — agreements or arrangements | Unwritten |
 | 347.1 | Definitions | Unwritten |
 | 348 | Breaking and entering with intent, committing offence or breaking out | [What must be established for breaking and entering?](../content/property/breaking-and-entering.md) (348(1), 348(2), 348(3)) |
-| 348.1 | Aggravating circumstance — home invasion | Unwritten |
-| 349 | Being unlawfully in dwelling-house | Unwritten |
-| 350 | Entrance | Unwritten |
+| 348.1 | Aggravating circumstance — home invasion | [When must a home invasion be treated as an aggravating sentencing circumstance?](../content/sentencing/home-invasion-factor.md) (348.1(a), 348.1(b)) |
+| 349 | Being unlawfully in dwelling-house | [What are the rules for unlawful presence in a home and the meaning of entry?](../content/property/unauthorized-home-entry.md) (349(1), 349(2)) |
+| 350 | Entrance | [What are the rules for unlawful presence in a home and the meaning of entry?](../content/property/unauthorized-home-entry.md) (350(a), 350(b)) |
 | 351 | Possession of break-in instrument | Unwritten |
 | 352 | Possession of instruments for breaking into coin-operated or currency exchange devices | Unwritten |
 | 353 | Selling, etc., automobile master key | Unwritten |
@@ -1719,7 +1719,7 @@ Generated from the pinned Justice Canada inventory current to July 21, 2026, and
 | 718.1 | Fundamental principle | [What is a criminal sentence supposed to achieve?](../content/sentencing/sentencing-purpose.md) (718.1) |
 | 718.2 | Other sentencing principles | [What makes a sentence more or less severe?](../content/sentencing/sentencing-factors.md) (718.2(a), 718.2(b), 718.2(c), 718.2(d), 718.2(e)) |
 | 718.201 | Additional consideration — increased vulnerability | Unwritten |
-| 718.21 | Additional factors | Unwritten |
+| 718.21 | Additional factors | [What must courts consider when sentencing an organization?](../content/sentencing/organization-sentencing.md) (718.21(a), 718.21(b), 718.21(c), 718.21(d), 718.21(e), 718.21(f), 718.21(g), 718.21(h), 718.21(i), 718.21(j)) |
 | 718.3 | Degrees of punishment | Unwritten |
 | 718.4 | Shorter term of imprisonment than minimum punishment | Unwritten |
 | 719 | Commencement of sentence | Unwritten |

@@ -5,11 +5,11 @@
   "meaning": "Selected draft references only; not a measure of full legal coverage or force.",
   "counts": {
     "records": 1696,
-    "selected_draft": 132,
-    "unwritten": 1437,
+    "selected_draft": 149,
+    "unwritten": 1420,
     "repealed": 126,
     "absent": 1,
-    "entries": 99
+    "entries": 111
   },
   "appendix_categories": {
     "en": {
@@ -137,8 +137,18 @@
       "heading": "Violence in commission of offence, including against intimate partner",
       "part": "Interpretation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-violent-offence-interpretation",
+          "path": "content/foundations/violent-offence-interpretation.md",
+          "title": "When does the Code treat an offence as involving violence?",
+          "provisions": [
+            "3.01(1)",
+            "3.01(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "3.1",
@@ -577,8 +587,18 @@
       "heading": "Offences of negligence — organizations",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-organizations-liability",
+          "path": "content/foundations/organizations-liability.md",
+          "title": "When can an organization be criminally responsible?",
+          "provisions": [
+            "22.1(a)",
+            "22.1(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "22.2",
@@ -588,8 +608,19 @@
       "heading": "Other offences — organizations",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-organizations-liability",
+          "path": "content/foundations/organizations-liability.md",
+          "title": "When can an organization be criminally responsible?",
+          "provisions": [
+            "22.2(a)",
+            "22.2(b)",
+            "22.2(c)"
+          ]
+        }
+      ]
     },
     {
       "label": "23",
@@ -768,8 +799,18 @@
       "heading": "Arrest of wrong person",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-mistaken-arrest",
+          "path": "content/foundations/mistaken-arrest.md",
+          "title": "What if someone executing an arrest warrant arrests the wrong person?",
+          "provisions": [
+            "28(1)",
+            "28(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "29",
@@ -801,8 +842,17 @@
       "heading": "Preventing breach of peace",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-breach-of-peace",
+          "path": "content/foundations/breach-of-peace.md",
+          "title": "What powers and limits apply when a breach of the peace occurs?",
+          "provisions": [
+            "30"
+          ]
+        }
+      ]
     },
     {
       "label": "31",
@@ -812,8 +862,18 @@
       "heading": "Arrest for breach of peace",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-breach-of-peace",
+          "path": "content/foundations/breach-of-peace.md",
+          "title": "What powers and limits apply when a breach of the peace occurs?",
+          "provisions": [
+            "31(1)",
+            "31(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "32",
@@ -977,8 +1037,17 @@
       "heading": "Correction of child by force",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-child-protection-force",
+          "path": "content/foundations/child-protection-force.md",
+          "title": "What limits does criminal law place on physical discipline of children?",
+          "provisions": [
+            "43"
+          ]
+        }
+      ]
     },
     {
       "label": "44",
@@ -999,8 +1068,18 @@
       "heading": "Surgical operations",
       "part": "Part I",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-surgical-operation",
+          "path": "content/foundations/surgical-operation.md",
+          "title": "What criminal-law protection applies to beneficial surgery?",
+          "provisions": [
+            "45(a)",
+            "45(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "46",
@@ -4284,8 +4363,18 @@
       "heading": "Duty of persons to provide necessaries",
       "part": "PART VIII Offences Against the Person and Reputation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-necessaries-of-life",
+          "path": "content/personal-safety/necessaries-of-life.md",
+          "title": "Who has a criminal-law duty to provide the necessities of life?",
+          "provisions": [
+            "215(1)",
+            "215(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "216",
@@ -4295,8 +4384,17 @@
       "heading": "Duty of persons undertaking acts dangerous to life",
       "part": "PART VIII Offences Against the Person and Reputation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-surgical-operation",
+          "path": "content/foundations/surgical-operation.md",
+          "title": "What criminal-law protection applies to beneficial surgery?",
+          "provisions": [
+            "216"
+          ]
+        }
+      ]
     },
     {
       "label": "217",
@@ -4306,8 +4404,17 @@
       "heading": "Duty of persons undertaking acts",
       "part": "PART VIII Offences Against the Person and Reputation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-legal-duties",
+          "path": "content/personal-safety/legal-duties.md",
+          "title": "When does undertaking a task create a legal duty to protect others?",
+          "provisions": [
+            "217"
+          ]
+        }
+      ]
     },
     {
       "label": "217.1",
@@ -4317,8 +4424,17 @@
       "heading": "Duty of persons directing work",
       "part": "PART VIII Offences Against the Person and Reputation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-legal-duties",
+          "path": "content/personal-safety/legal-duties.md",
+          "title": "When does undertaking a task create a legal duty to protect others?",
+          "provisions": [
+            "217.1"
+          ]
+        }
+      ]
     },
     {
       "label": "218",
@@ -4328,8 +4444,18 @@
       "heading": "Abandoning child",
       "part": "PART VIII Offences Against the Person and Reputation",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-child-abandonment",
+          "path": "content/personal-safety/child-abandonment.md",
+          "title": "What does the Code prohibit concerning abandonment of a child?",
+          "provisions": [
+            "218(a)",
+            "218(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "219",
@@ -7825,8 +7951,18 @@
       "heading": "Aggravating circumstance — home invasion",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-home-invasion-factor",
+          "path": "content/sentencing/home-invasion-factor.md",
+          "title": "When must a home invasion be treated as an aggravating sentencing circumstance?",
+          "provisions": [
+            "348.1(a)",
+            "348.1(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "349",
@@ -7836,8 +7972,18 @@
       "heading": "Being unlawfully in dwelling-house",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-unauthorized-home-entry",
+          "path": "content/property/unauthorized-home-entry.md",
+          "title": "What are the rules for unlawful presence in a home and the meaning of entry?",
+          "provisions": [
+            "349(1)",
+            "349(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "350",
@@ -7847,8 +7993,18 @@
       "heading": "Entrance",
       "part": "PART IX Offences Against Rights of Property",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-unauthorized-home-entry",
+          "path": "content/property/unauthorized-home-entry.md",
+          "title": "What are the rules for unlawful presence in a home and the meaning of entry?",
+          "provisions": [
+            "350(a)",
+            "350(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "351",
@@ -17603,8 +17759,26 @@
       "heading": "Additional factors",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-organization-sentencing",
+          "path": "content/sentencing/organization-sentencing.md",
+          "title": "What must courts consider when sentencing an organization?",
+          "provisions": [
+            "718.21(a)",
+            "718.21(b)",
+            "718.21(c)",
+            "718.21(d)",
+            "718.21(e)",
+            "718.21(f)",
+            "718.21(g)",
+            "718.21(h)",
+            "718.21(i)",
+            "718.21(j)"
+          ]
+        }
+      ]
     },
     {
       "label": "718.3",

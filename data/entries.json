@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-16",
-  "coverage_claim": "99 selected draft entries; no whole-section or whole-Code completion claim.",
+  "coverage_claim": "111 selected draft entries; no whole-section or whole-Code completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -4640,6 +4640,530 @@
             {
               "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-348.html",
               "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-violent-offence-interpretation",
+      "path": "content/foundations/violent-offence-interpretation.md",
+      "title": "When does the Code treat an offence as involving violence?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-3.01.html?wbdisable=true"
+      ],
+      "content_sha256": "6c5bf3f4a11d105c7a4ec2e5da3da9505c4670a0caadc0c2513f2c47bc33e1eb",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "3.01"
+          ],
+          "provisions": [
+            "3.01(1)",
+            "3.01(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-3.01.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-organizations-liability",
+      "path": "content/foundations/organizations-liability.md",
+      "title": "When can an organization be criminally responsible?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-22.1.html?txthl=representatives+representative&wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-22.2.html?wbdisable=true"
+      ],
+      "content_sha256": "bc783e80cd2becc37bbb6bf804bad19fd72831e8aed7f86671a7882cb96da214",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "22.1",
+            "22.2"
+          ],
+          "provisions": [
+            "22.1(a)",
+            "22.1(b)",
+            "22.2(a)",
+            "22.2(b)",
+            "22.2(c)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-22.1.html?txthl=representatives+representative&wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-22.2.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-mistaken-arrest",
+      "path": "content/foundations/mistaken-arrest.md",
+      "title": "What if someone executing an arrest warrant arrests the wrong person?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-28.html/page-50.html?wbdisable=true"
+      ],
+      "content_sha256": "dfda9f5edc18e7426927ebb6ab643d5e03e41b82acaf1585677d27f52698ac2a",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "28"
+          ],
+          "provisions": [
+            "28(1)",
+            "28(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-28.html/page-50.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-breach-of-peace",
+      "path": "content/foundations/breach-of-peace.md",
+      "title": "What powers and limits apply when a breach of the peace occurs?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-30.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-31.html?txthl=peace+officer"
+      ],
+      "content_sha256": "d772709cbfd944714cf12ee75944f75902bfa3338335ca0947e8c33201ec1f74",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "30",
+            "31"
+          ],
+          "provisions": [
+            "30",
+            "31(1)",
+            "31(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-30.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-31.html?txthl=peace+officer",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-child-protection-force",
+      "path": "content/foundations/child-protection-force.md",
+      "title": "What limits does criminal law place on physical discipline of children?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://lois-laws.justice.gc.ca/eng/acts/C-46/section-43.html",
+        "https://www.justice.gc.ca/eng/rp-pr/cj-jp/fv-vf/mcb-cce/index.html"
+      ],
+      "content_sha256": "9d1e42d11514ddaea6eab3d5ec5a47a2850c9ff17490d2ae939b9fe261185cd8",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "43"
+          ],
+          "provisions": [
+            "43"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://lois-laws.justice.gc.ca/eng/acts/C-46/section-43.html",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-surgical-operation",
+      "path": "content/foundations/surgical-operation.md",
+      "title": "What criminal-law protection applies to beneficial surgery?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-45.html?wbdisable=true",
+        "https://www.lois.justice.gc.ca/eng/acts/C-46/page-36.html"
+      ],
+      "content_sha256": "eac254fffa7f73384a115ce7619d228db4f7352018c1c0380de37642879e2026",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "45",
+            "216"
+          ],
+          "provisions": [
+            "45(a)",
+            "45(b)",
+            "216"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-45.html?wbdisable=true",
+              "current_to": "2026-09-03",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://www.lois.justice.gc.ca/eng/acts/C-46/page-36.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-legal-duties",
+      "path": "content/personal-safety/legal-duties.md",
+      "title": "When does undertaking a task create a legal duty to protect others?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://www.lois.justice.gc.ca/eng/acts/C-46/page-36.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-217.1.html?wbdisable=true"
+      ],
+      "content_sha256": "b7bdd65ec1c8ac5e6d8dd1102279c65a01b1c32525b3de110f91dd11357758e1",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "217",
+            "217.1"
+          ],
+          "provisions": [
+            "217",
+            "217.1"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.lois.justice.gc.ca/eng/acts/C-46/page-36.html",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-217.1.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-necessaries-of-life",
+      "path": "content/personal-safety/necessaries-of-life.md",
+      "title": "Who has a criminal-law duty to provide the necessities of life?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-215.html?txthl=life",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-215.html/page-1.html"
+      ],
+      "content_sha256": "6171050d6827fc199f6046cb73a30d8631fdde77555357a94584299f4afaa8b9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "215"
+          ],
+          "provisions": [
+            "215(1)",
+            "215(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-215.html?txthl=life",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-215.html/page-1.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-child-abandonment",
+      "path": "content/personal-safety/child-abandonment.md",
+      "title": "What does the Code prohibit concerning abandonment of a child?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-35.html/page-124.html"
+      ],
+      "content_sha256": "252aab99b1670e05087c1a9598d5872bff7da548e93d680cc811b847bbd3608e",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "218"
+          ],
+          "provisions": [
+            "218(a)",
+            "218(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-35.html/page-124.html",
+              "current_to": "2026-05-26",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-unauthorized-home-entry",
+      "path": "content/property/unauthorized-home-entry.md",
+      "title": "What are the rules for unlawful presence in a home and the meaning of entry?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-349.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-350.html"
+      ],
+      "content_sha256": "0bed77edf77bb368adf0e9557e7db5a4a8ea5b3160abfd4ad99f0942a3394ec0",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "349",
+            "350"
+          ],
+          "provisions": [
+            "349(1)",
+            "349(2)",
+            "350(a)",
+            "350(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-349.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-350.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-home-invasion-factor",
+      "path": "content/sentencing/home-invasion-factor.md",
+      "title": "When must a home invasion be treated as an aggravating sentencing circumstance?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-348.1.html"
+      ],
+      "content_sha256": "c92b9261096f2abe3c58c762f415c8c4d039375c1a67e55dfd4d184aa0097f44",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "348.1"
+          ],
+          "provisions": [
+            "348.1(a)",
+            "348.1(b)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-348.1.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-organization-sentencing",
+      "path": "content/sentencing/organization-sentencing.md",
+      "title": "What must courts consider when sentencing an organization?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and, where identified, Justice Canada explanatory material.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.21.html?txthl=degree"
+      ],
+      "content_sha256": "0c4f63780c000b06f0664c84d7f70dee70c41a6114b4e7d7f84b48a354213f06",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "718.21"
+          ],
+          "provisions": [
+            "718.21(a)",
+            "718.21(b)",
+            "718.21(c)",
+            "718.21(d)",
+            "718.21(e)",
+            "718.21(f)",
+            "718.21(g)",
+            "718.21(h)",
+            "718.21(i)",
+            "718.21(j)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.21.html?txthl=degree",
+              "current_to": "2026-09-21",
               "checked_on": "2026-12-16",
               "date_note": null,
               "retrieval_method": "official_site_search_passages"

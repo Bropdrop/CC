@@ -2,13 +2,26 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Integrated working draft — December 16, 2026.** 99 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+**Integrated working draft — December 16, 2026.** 111 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
 
 ## Find any Code section
 
-[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 132 records have selected draft references; 1437 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 149 records have selected draft references; 1420 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
 
 ## Additional explanations
+
+- [When does the Code treat an offence as involving violence?](content/foundations/violent-offence-interpretation.md) — sections 3.01
+- [When can an organization be criminally responsible?](content/foundations/organizations-liability.md) — sections 22.1, 22.2
+- [What if someone executing an arrest warrant arrests the wrong person?](content/foundations/mistaken-arrest.md) — sections 28
+- [What powers and limits apply when a breach of the peace occurs?](content/foundations/breach-of-peace.md) — sections 30, 31
+- [What limits does criminal law place on physical discipline of children?](content/foundations/child-protection-force.md) — sections 43
+- [What criminal-law protection applies to beneficial surgery?](content/foundations/surgical-operation.md) — sections 45, 216
+- [When does undertaking a task create a legal duty to protect others?](content/personal-safety/legal-duties.md) — sections 217, 217.1
+- [Who has a criminal-law duty to provide the necessities of life?](content/personal-safety/necessaries-of-life.md) — sections 215
+- [What does the Code prohibit concerning abandonment of a child?](content/personal-safety/child-abandonment.md) — sections 218
+- [What are the rules for unlawful presence in a home and the meaning of entry?](content/property/unauthorized-home-entry.md) — sections 349, 350
+- [When must a home invasion be treated as an aggravating sentencing circumstance?](content/sentencing/home-invasion-factor.md) — sections 348.1
+- [What must courts consider when sentencing an organization?](content/sentencing/organization-sentencing.md) — sections 718.21
 
 - [How do you read and interpret the Criminal Code?](content/foundations/reading-the-code.md) — sections 1, 3, 3.1
 - [Who can act for a victim who has died or cannot act personally?](content/foundations/victim-representation.md) — sections 2.2
