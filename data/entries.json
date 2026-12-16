@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Sixty-seven draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Seventy-four draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -3107,6 +3107,328 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-criminal-harassment",
+      "path": "content/personal-safety/criminal-harassment.md",
+      "title": "When does stalking or unwanted monitoring become criminal harassment?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-264.html/page-86.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-39.html/page-99.html",
+        "https://www.laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_19/page-2.html"
+      ],
+      "content_sha256": "3509e43311cdbf8944155410b1113664ee0b9db1ef84b05021a560c23639b373",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "264"
+          ],
+          "provisions": [
+            "264(1)",
+            "264(2)",
+            "264(3)",
+            "264(6)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-264.html/page-86.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-39.html/page-99.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-assault-grades",
+      "path": "content/personal-safety/assault-grades.md",
+      "title": "What is the difference between ordinary assault and assault causing bodily harm?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-40.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-2.html?txthl=chief+executive+officer"
+      ],
+      "content_sha256": "65d47d1bfc4930031cbbb2a70036502cd654beddfa3b49ba9b5d28735f440fe3",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "266",
+            "267",
+            "2"
+          ],
+          "provisions": [
+            "266",
+            "267",
+            "2"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-40.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-2.html?txthl=chief+executive+officer",
+              "current_to": "2026-06-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-aggravated-assault",
+      "path": "content/personal-safety/aggravated-assault.md",
+      "title": "What makes an assault aggravated?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-268.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-40.html"
+      ],
+      "content_sha256": "075569e999c9347fbd1dcb6b9ae94b3272152770a07ea8c2ad1ca4f5fe94ad91",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "268"
+          ],
+          "provisions": [
+            "268(1)",
+            "268(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-268.html?wbdisable=true",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-40.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-forcible-confinement",
+      "path": "content/personal-safety/forcible-confinement.md",
+      "title": "When is preventing someone from leaving a crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-45.html"
+      ],
+      "content_sha256": "2be449ed2f484f6765b4f0f9b49b32a9b76348c105d1fd250970dc2dc0d79bf2",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "279"
+          ],
+          "provisions": [
+            "279(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-45.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-trafficking-in-persons",
+      "path": "content/personal-safety/trafficking-in-persons.md",
+      "title": "What does human trafficking mean under the Criminal Code?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-279.01.html/index.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.04.html?txthl=offer",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-46.html/page-212.html"
+      ],
+      "content_sha256": "f51b90ef23ad14b25bf95eac86be4b2a1a5ffc4a182cf4c3443a5a8e397b4609",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "279.01",
+            "279.04"
+          ],
+          "provisions": [
+            "279.01(1)",
+            "279.01(2)",
+            "279.04(1)",
+            "279.04(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-279.01.html/index.html?wbdisable=true",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.04.html?txthl=offer",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-46.html/page-212.html",
+              "current_to": null,
+              "checked_on": "2026-12-16",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-trafficking-benefit",
+      "path": "content/personal-safety/trafficking-benefit.md",
+      "title": "Can receiving a benefit from human trafficking be a separate crime?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.02.html?txthl=financial"
+      ],
+      "content_sha256": "73f99c8c099aeddf96093026f126480597f32a31b6cd44e151999a72b9a4a256",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "279.02"
+          ],
+          "provisions": [
+            "279.02(1)",
+            "279.02(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.02.html?txthl=financial",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-intimidation",
+      "path": "content/personal-safety/intimidation.md",
+      "title": "When is intimidation a criminal offence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "011",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "initial_text_comparison_only",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statute search excerpts; no complete current text, original judgment or pinned XML comparison.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-423.html?txthl=dwelling",
+        "https://laws-lois.justice.gc.ca/fra/lois/C-46/section-423.html"
+      ],
+      "content_sha256": "c1f1d20d32acdc027863fc0a7baa4bc10a3121df8ab7b1ccf09567cbce6a69e1",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "423"
+          ],
+          "provisions": [
+            "423(1)",
+            "423(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-423.html?txthl=dwelling",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -3119,6 +3441,7 @@
     "007",
     "008",
     "009",
-    "010"
+    "010",
+    "011"
   ]
 }

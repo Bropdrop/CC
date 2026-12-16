@@ -44,9 +44,13 @@ Seven entries cover conviction and prosecution appeals, filing times, appellate 
 
 Six entries address resisting or obstructing officers, perjury and corroboration, fabricating evidence, obstruction of justice, public mischief and selected release-condition breaches. See [chapter](administration-justice.md) and [review record](batches/010.md). Remaining section 145 provisions and case-law reviews are open.
 
-## Batch 011: offences against the person and personal safety
+## Batch 011: offences against the person drafted
 
-Research selected sections 264, 266–268, 279(2), 279.02 and 423, with explicit review of elements, definitions, exceptions and penalties. These are research targets, not completed coverage.
+Seven entries cover selected criminal harassment, assault grades, aggravated assault, confinement, trafficking, material benefit and intimidation provisions. See [chapter](personal-safety.md) and [review record](batches/011.md). Later complete text and case-law review remain open.
+
+## Batch 012: sexual offences, consent and protective rules
+
+Research sections 271–273, 273.1–273.2, 150.1 and relevant evidence protections. Check statutory amendments and commencement, preserve legal consent rules and exceptions, and use non-graphic public education language. These are research targets, not completed coverage.
 
 ## Remaining search powers and remedies
 
