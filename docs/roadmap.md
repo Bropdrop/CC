@@ -48,9 +48,13 @@ Six entries address resisting or obstructing officers, perjury and corroboration
 
 Seven entries cover selected criminal harassment, assault grades, aggravated assault, confinement, trafficking, material benefit and intimidation provisions. See [chapter](personal-safety.md) and [review record](batches/011.md). Later complete text and case-law review remain open.
 
-## Batch 012: sexual offences, consent and protective rules
+## Batch 012: sexual offences, consent and protective rules drafted
 
-Research sections 271–273, 273.1–273.2, 150.1 and relevant evidence protections. Check statutory amendments and commencement, preserve legal consent rules and exceptions, and use non-graphic public education language. These are research targets, not completed coverage.
+Seven selected entries address consent, fault, assault categories, age protections, exploitation, sexual-history evidence and screening hearings. See [chapter](consent-protections.md) and [review record](batches/012.md). Full age-related and evidence procedures remain open.
+
+## Batch 013: impaired and dangerous driving
+
+Research sections 320.11–320.19, selected roadside demands and refusal provisions, fault, testing safeguards and sentencing limits. Verify current sources before drafting.
 
 ## Remaining search powers and remedies
 

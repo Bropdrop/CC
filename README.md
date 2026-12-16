@@ -2,9 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Draft batches 001–011: December 16, 2026.** Seventy-four entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
+**Draft batches 001–012: December 16, 2026.** Eighty-one entries are available. All are drafts awaiting professional legal review. This project is a public education companion; its explanations are not an official version of the law or advice about a particular case.
 
 ## Start reading
+
+### Sexual offences, consent and protective evidence rules
+
+[Read the seven new entries](docs/consent-protections.md).
+
+| Reader question | Principal source |
+| --- | --- |
+| [What does consent legally mean?](content/sexual-offences/meaning-of-consent.md) | 273.1(1)–(3) |
+| [Does believing someone consented establish a defence?](content/sexual-offences/belief-in-consent.md) | 273.2; selected 2026 case guidance |
+| [How does the Code distinguish sexual assault offences?](content/sexual-offences/sexual-assault-grades.md) | 271, 272(1)–(2), 273(1) |
+| [Why does the law provide special consent protections for young people?](content/sexual-offences/age-related-protections.md) | 150.1(1)–(2.1), selected age-related protections |
+| [How does the law protect young people from abuse of trust or authority?](content/sexual-offences/sexual-exploitation-protections.md) | 153(1), (1.2), (2) |
+| [Can a person's sexual history be used against their credibility?](content/sexual-offences/sexual-history-evidence.md) | 276(1)–(5), 277 |
+| [Who decides whether sensitive sexual-history evidence can be introduced?](content/sexual-offences/evidence-screening-hearing.md) | 276.01, 276.02 |
 
 ### Offences against the person and personal safety
 
@@ -185,6 +199,7 @@ The pinned XML has **1,696 main-body section records**, including grouped labels
 - [Batch 009 scope and review record](docs/batches/009.md)
 - [Batch 010 scope and review record](docs/batches/010.md)
 - [Batch 011 scope and review record](docs/batches/011.md)
+- [Batch 012 scope and review record](docs/batches/012.md)
 
 The English draft and the bilingual source inventory are different deliverables. A French plain-language edition and professional bilingual legal review remain to be completed.
 

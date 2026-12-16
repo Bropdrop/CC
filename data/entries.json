@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-15",
-  "coverage_claim": "Seventy-four draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
+  "coverage_claim": "Eighty-one draft entries with expressly limited scopes; no whole-Code or whole-topic completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -3429,6 +3429,343 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cc-meaning-of-consent",
+      "path": "content/sexual-offences/meaning-of-consent.md",
+      "title": "What does consent legally mean?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-273.1.html?txthl=265"
+      ],
+      "content_sha256": "541dc2d12ecbc626325e82560820c5741fb169dbad788320f09ed5829a281e6d",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "273.1"
+          ],
+          "provisions": [
+            "273.1(1)",
+            "273.1(1.1)",
+            "273.1(1.2)",
+            "273.1(2)",
+            "273.1(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-273.1.html?txthl=265",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-belief-in-consent",
+      "path": "content/sexual-offences/belief-in-consent.md",
+      "title": "Does believing someone consented establish a defence?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-273.2.html",
+        "https://scc-csc.ca/judgments-jugements/cb/2019/37769/",
+        "https://www.scc-csc.ca/judgments-jugements/cb/2026/41525/",
+        "https://www.scc-csc.ca/judgments-jugements/cb/2026/42030/"
+      ],
+      "content_sha256": "7421c8e4765d2e1ac4dedfcde55c12e4ce48595d45b374959c4d9a3498659283",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "273.2"
+          ],
+          "provisions": [
+            "273.2(a)",
+            "273.2(b)",
+            "273.2(c)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-273.2.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-sexual-assault-grades",
+      "path": "content/sexual-offences/sexual-assault-grades.md",
+      "title": "How does the Code distinguish sexual assault offences?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "initial_text_comparison_only",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-271.html?txthl=liable",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-272.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-273.html",
+        "https://laws-lois.justice.gc.ca/fra/lois/C-46/section-271.html",
+        "https://www.scc-csc.ca/judgments-jugements/cb/2026/41525/"
+      ],
+      "content_sha256": "6ca44adc101b458e9b40ab7b031705e1735402f8cff51a9148be5503eab38550",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "271",
+            "272",
+            "273"
+          ],
+          "provisions": [
+            "271",
+            "272(1)",
+            "272(2)",
+            "273(1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-271.html?txthl=liable",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-272.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-273.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-age-related-protections",
+      "path": "content/sexual-offences/age-related-protections.md",
+      "title": "Why does the law provide special consent protections for young people?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-24.html",
+        "https://laws-lois.justice.gc.ca/fra/lois/c-46/section-150.1.html",
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-150.1-20260718.html"
+      ],
+      "content_sha256": "93195772b31d7cc87afa2b8bb613059be5aebf368c9b830f35a34ea2248fdd7a",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "150.1"
+          ],
+          "provisions": [
+            "150.1(1)",
+            "150.1(2)",
+            "150.1(2.1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-24.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-sexual-exploitation-protections",
+      "path": "content/sexual-offences/sexual-exploitation-protections.md",
+      "title": "How does the law protect young people from abuse of trust or authority?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-25.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html/index.html"
+      ],
+      "content_sha256": "702763ff8dc559f891938900ecac981424f0bcf04641051392281afeb4d245c5",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "153"
+          ],
+          "provisions": [
+            "153(1)",
+            "153(1.2)",
+            "153(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-25.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-sexual-history-evidence",
+      "path": "content/sexual-offences/sexual-history-evidence.md",
+      "title": "Can a person's sexual history be used against their credibility?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-277.html?txthl=152"
+      ],
+      "content_sha256": "6441d74dd62da9a8506675a307cc5ef43929285ddd123e15bd1f4868433cebf9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "276",
+            "277"
+          ],
+          "provisions": [
+            "276(1)",
+            "276(2)",
+            "276(3)",
+            "276(4)",
+            "276(5)",
+            "277"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-277.html?txthl=152",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-evidence-screening-hearing",
+      "path": "content/sexual-offences/evidence-screening-hearing.md",
+      "title": "Who decides whether sensitive sexual-history evidence can be introduced?",
+      "coverage": "selected_rules_and_source_notes",
+      "batch": "012",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-16",
+      "source_retrieval": "Official statutory search excerpts and identified SCC Cases in Brief; complete judgments and pinned XML not rechecked.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.01.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.02.html"
+      ],
+      "content_sha256": "eccc142477b863c3311193b0d21919e105a2b92ac9a3b97c0ee5353c6982153d",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "276.01",
+            "276.02"
+          ],
+          "provisions": [
+            "276.01(1)",
+            "276.01(2)",
+            "276.01(3)",
+            "276.01(4)",
+            "276.01(5)",
+            "276.02(1)",
+            "276.02(2)",
+            "276.02(3)",
+            "276.02(4)",
+            "276.02(5)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.01.html",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-276.02.html",
+              "current_to": "2026-10-29",
+              "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
     }
   ],
   "batches": [
@@ -3442,6 +3779,7 @@
     "008",
     "009",
     "010",
-    "011"
+    "011",
+    "012"
   ]
 }
