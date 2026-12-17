@@ -5,11 +5,11 @@
   "meaning": "Selected draft references only; not a measure of full legal coverage or force.",
   "counts": {
     "records": 1696,
-    "selected_draft": 188,
-    "unwritten": 1381,
+    "selected_draft": 215,
+    "unwritten": 1354,
     "repealed": 126,
     "absent": 1,
-    "entries": 130
+    "entries": 140
   },
   "appendix_categories": {
     "en": {
@@ -13086,8 +13086,19 @@
       "heading": "Review of order",
       "part": "PART XVI Compelling Appearance of Accused Before a Justice and Interim Release",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-bail-review",
+          "path": "content/police/bail-review.md",
+          "title": "Can a bail or detention order be reviewed before trial?",
+          "provisions": [
+            "520(1)",
+            "520(2)",
+            "520(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "521",
@@ -13097,8 +13108,19 @@
       "heading": "Review of order",
       "part": "PART XVI Compelling Appearance of Accused Before a Justice and Interim Release",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-bail-review",
+          "path": "content/police/bail-review.md",
+          "title": "Can a bail or detention order be reviewed before trial?",
+          "provisions": [
+            "521(1)",
+            "521(2)",
+            "521(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "522",
@@ -13152,8 +13174,25 @@
       "heading": "Time for application to judge",
       "part": "PART XVI Compelling Appearance of Accused Before a Justice and Interim Release",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-detention-review",
+          "path": "content/police/detention-review.md",
+          "title": "When must prolonged pretrial detention be brought before a judge?",
+          "provisions": [
+            "525(1)",
+            "525(1.1)",
+            "525(2)",
+            "525(3)",
+            "525(4)",
+            "525(4.1)",
+            "525(5)",
+            "525(5.1)",
+            "525(5.2)"
+          ]
+        }
+      ]
     },
     {
       "label": "526",
@@ -13291,8 +13330,18 @@
       "heading": "Language of accused",
       "part": "PART XVII Language of Accused",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-official-language-protections",
+          "path": "content/trial-rights/official-language-protections.md",
+          "title": "What language and translation protections apply in criminal trials?",
+          "provisions": [
+            "530(1)",
+            "530(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "530.01",
@@ -13302,8 +13351,18 @@
       "heading": "Translation of documents",
       "part": "PART XVII Language of Accused",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-official-language-protections",
+          "path": "content/trial-rights/official-language-protections.md",
+          "title": "What language and translation protections apply in criminal trials?",
+          "provisions": [
+            "530.01(1)",
+            "530.01(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "530.1",
@@ -13313,8 +13372,25 @@
       "heading": "If order granted",
       "part": "PART XVII Language of Accused",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-official-language-protections",
+          "path": "content/trial-rights/official-language-protections.md",
+          "title": "What language and translation protections apply in criminal trials?",
+          "provisions": [
+            "530.1(a)",
+            "530.1(b)",
+            "530.1(c)",
+            "530.1(c.1)",
+            "530.1(d)",
+            "530.1(e)",
+            "530.1(f)",
+            "530.1(g)",
+            "530.1(h)"
+          ]
+        }
+      ]
     },
     {
       "label": "530.2",
@@ -17758,8 +17834,17 @@
       "heading": "Definitions",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-purpose",
+          "path": "content/restorative-justice/purpose.md",
+          "title": "What is restorative justice, and why does the Code provide alternatives to prosecution?",
+          "provisions": [
+            "715.44"
+          ]
+        }
+      ]
     },
     {
       "label": "715.45",
@@ -17769,8 +17854,21 @@
       "heading": "Purpose",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-purpose",
+          "path": "content/restorative-justice/purpose.md",
+          "title": "What is restorative justice, and why does the Code provide alternatives to prosecution?",
+          "provisions": [
+            "715.45(a)",
+            "715.45(b)",
+            "715.45(c)",
+            "715.45(d)",
+            "715.45(e)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.46",
@@ -17780,8 +17878,20 @@
       "heading": "Principles",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-purpose",
+          "path": "content/restorative-justice/purpose.md",
+          "title": "What is restorative justice, and why does the Code provide alternatives to prosecution?",
+          "provisions": [
+            "715.46(a)",
+            "715.46(b)",
+            "715.46(c)",
+            "715.46(d)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.47",
@@ -17791,8 +17901,18 @@
       "heading": "Warnings and referrals — police",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-warnings-referrals",
+          "path": "content/restorative-justice/warnings-referrals.md",
+          "title": "Must police and prosecutors consider alternatives to a criminal charge?",
+          "provisions": [
+            "715.47(1)",
+            "715.47(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.48",
@@ -17802,8 +17922,17 @@
       "heading": "Warnings and referrals — prosecutor",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-warnings-referrals",
+          "path": "content/restorative-justice/warnings-referrals.md",
+          "title": "Must police and prosecutors consider alternatives to a criminal charge?",
+          "provisions": [
+            "715.48(1)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.49",
@@ -17813,8 +17942,23 @@
       "heading": "Conditions",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-eligibility-and-dismissal",
+          "path": "content/restorative-justice/eligibility-and-dismissal.md",
+          "title": "When can alternative measures be used, and what happens to a charge afterward?",
+          "provisions": [
+            "715.49(a)",
+            "715.49(b)",
+            "715.49(c)",
+            "715.49(d)",
+            "715.49(e)",
+            "715.49(f)",
+            "715.49(g)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.5",
@@ -17824,8 +17968,18 @@
       "heading": "Restrictions",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-eligibility-and-dismissal",
+          "path": "content/restorative-justice/eligibility-and-dismissal.md",
+          "title": "When can alternative measures be used, and what happens to a charge afterward?",
+          "provisions": [
+            "715.5(a)",
+            "715.5(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.51",
@@ -17835,8 +17989,17 @@
       "heading": "Admissions not admissible in evidence",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-eligibility-and-dismissal",
+          "path": "content/restorative-justice/eligibility-and-dismissal.md",
+          "title": "When can alternative measures be used, and what happens to a charge afterward?",
+          "provisions": [
+            "715.51"
+          ]
+        }
+      ]
     },
     {
       "label": "715.52",
@@ -17846,8 +18009,18 @@
       "heading": "No bar to proceedings",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-eligibility-and-dismissal",
+          "path": "content/restorative-justice/eligibility-and-dismissal.md",
+          "title": "When can alternative measures be used, and what happens to a charge afterward?",
+          "provisions": [
+            "715.52(1)",
+            "715.52(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.53",
@@ -17857,8 +18030,23 @@
       "heading": "Principles",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-participation",
+          "path": "content/restorative-justice/participation.md",
+          "title": "Can a victim or other participant be compelled to participate in restorative justice?",
+          "provisions": [
+            "715.53(a)",
+            "715.53(b)",
+            "715.53(c)",
+            "715.53(d)",
+            "715.53(e)",
+            "715.53(f)",
+            "715.53(g)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.54",
@@ -17868,8 +18056,19 @@
       "heading": "Application",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-participation",
+          "path": "content/restorative-justice/participation.md",
+          "title": "Can a victim or other participant be compelled to participate in restorative justice?",
+          "provisions": [
+            "715.54(1)",
+            "715.54(2)",
+            "715.54(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.55",
@@ -17879,8 +18078,20 @@
       "heading": "Conference may be convened",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-participation",
+          "path": "content/restorative-justice/participation.md",
+          "title": "Can a victim or other participant be compelled to participate in restorative justice?",
+          "provisions": [
+            "715.55(1)",
+            "715.55(2)",
+            "715.55(3)",
+            "715.55(4)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.56",
@@ -17890,8 +18101,17 @@
       "heading": "Records — warnings or referrals",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-records-and-privacy",
+          "path": "content/restorative-justice/records-and-privacy.md",
+          "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+          "provisions": [
+            "715.56"
+          ]
+        }
+      ]
     },
     {
       "label": "715.57",
@@ -17901,8 +18121,17 @@
       "heading": "Record keeping",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-records-and-privacy",
+          "path": "content/restorative-justice/records-and-privacy.md",
+          "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+          "provisions": [
+            "715.57"
+          ]
+        }
+      ]
     },
     {
       "label": "715.58",
@@ -17912,8 +18141,19 @@
       "heading": "Police records",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-records-and-privacy",
+          "path": "content/restorative-justice/records-and-privacy.md",
+          "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+          "provisions": [
+            "715.58(1)",
+            "715.58(2)",
+            "715.58(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.59",
@@ -17923,8 +18163,18 @@
       "heading": "Government records",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-records-and-privacy",
+          "path": "content/restorative-justice/records-and-privacy.md",
+          "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+          "provisions": [
+            "715.59(1)",
+            "715.59(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "715.6",
@@ -17934,8 +18184,22 @@
       "heading": "Disclosure of records",
       "part": "PART XXII.2 Alternative Measures and Restorative Justice Processes",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-records-and-privacy",
+          "path": "content/restorative-justice/records-and-privacy.md",
+          "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+          "provisions": [
+            "715.6(1)",
+            "715.6(2)",
+            "715.6(3)",
+            "715.6(4)",
+            "715.6(5)",
+            "715.6(6)"
+          ]
+        }
+      ]
     },
     {
       "label": "716",
@@ -18203,8 +18467,21 @@
       "heading": "Shorter term of imprisonment than minimum punishment",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-minimum-sentence-exception",
+          "path": "content/sentencing/minimum-sentence-exception.md",
+          "title": "Can a court impose less than a mandatory minimum prison term?",
+          "provisions": [
+            "718.4(1)",
+            "718.4(2)",
+            "718.4(3)",
+            "718.4(4)",
+            "718.4(5)"
+          ]
+        }
+      ]
     },
     {
       "label": "719",
@@ -20117,8 +20394,19 @@
       "heading": "If injury or damage feared",
       "part": "PART XXVII Summary Convictions",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-peace-bond",
+          "path": "content/personal-safety/peace-bond.md",
+          "title": "Can someone ask for a peace bond before another offence happens?",
+          "provisions": [
+            "810(1)",
+            "810(2)",
+            "810(3)"
+          ]
+        }
+      ]
     },
     {
       "label": "810.01",
@@ -20161,8 +20449,20 @@
       "heading": "Fear of domestic violence",
       "part": "PART XXVII Summary Convictions",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-peace-bond",
+          "path": "content/personal-safety/peace-bond.md",
+          "title": "Can someone ask for a peace bond before another offence happens?",
+          "provisions": [
+            "810.03(1)",
+            "810.03(2)",
+            "810.03(3)",
+            "810.03(4)"
+          ]
+        }
+      ]
     },
     {
       "label": "810.1",
@@ -20172,8 +20472,20 @@
       "heading": "Fear of sexual offence",
       "part": "PART XXVII Summary Convictions",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-peace-bond",
+          "path": "content/personal-safety/peace-bond.md",
+          "title": "Can someone ask for a peace bond before another offence happens?",
+          "provisions": [
+            "810.1(1)",
+            "810.1(2)",
+            "810.1(3)",
+            "810.1(3.01)"
+          ]
+        }
+      ]
     },
     {
       "label": "810.2",

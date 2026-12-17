@@ -1,8 +1,8 @@
 # Criminal Code: provision-by-provision index
 
-Generated from the pinned Justice Canada inventory current to 2026-07-21, and the integrated entry register prepared 2026-12-16. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
+Generated from the pinned Justice Canada inventory current to 2026-07-21, and the integrated entry register prepared 2026-12-17. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
 
-**1696 records indexed; 188 with selected draft references; 1381 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 130 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
+**1696 records indexed; 215 with selected draft references; 1354 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 140 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
 
 [Official Code](https://laws-lois.justice.gc.ca/eng/acts/C-46/) · [Reader guide](../README.md) · [Machine-readable index](../data/provision-coverage.json)
 
@@ -32,8 +32,8 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | PART XIV Jurisdiction | 0 | 22 | 1 |
 | PART XV Special Procedure and Powers | 6 | 135 | 2 |
 | PART XV.1 Unreasonable Delay | 0 | 11 | 0 |
-| PART XVI Compelling Appearance of Accused Before a Justice and Interim Release | 13 | 44 | 1 |
-| PART XVII Language of Accused | 0 | 8 | 1 |
+| PART XVI Compelling Appearance of Accused Before a Justice and Interim Release | 16 | 41 | 1 |
+| PART XVII Language of Accused | 3 | 5 | 1 |
 | PART XVIII Procedure on Preliminary Inquiry | 0 | 23 | 0 |
 | PART XVIII.1 Case Management Judge | 0 | 7 | 0 |
 | PART XIX Indictable Offences — Trial Without Jury | 0 | 26 | 1 |
@@ -46,12 +46,12 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | PART XXII Procuring Attendance | 0 | 38 | 0 |
 | PART XXII.01 Remote Attendance by Certain Persons | 0 | 17 | 0 |
 | PART XXII.1 Remediation Agreements | 0 | 14 | 0 |
-| PART XXII.2 Alternative Measures and Restorative Justice Processes | 0 | 17 | 0 |
-| PART XXIII Sentencing | 11 | 99 | 7 |
+| PART XXII.2 Alternative Measures and Restorative Justice Processes | 17 | 0 | 0 |
+| PART XXIII Sentencing | 12 | 98 | 7 |
 | PART XXIV Dangerous Offenders and Long-term Offenders | 0 | 17 | 1 |
 | PART XXV Effect and Enforcement of Undertakings, Release Orders and Recognizances | 0 | 13 | 0 |
 | PART XXVI Extraordinary Remedies | 0 | 12 | 0 |
-| PART XXVII Summary Convictions | 3 | 59 | 6 |
+| PART XXVII Summary Convictions | 6 | 56 | 6 |
 | PART XXVIII Miscellaneous | 0 | 8 | 1 |
 
 ## Short Title
@@ -1201,13 +1201,13 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 518 | Inquiries to be made by justice and evidence | Unwritten |
 | 519 | Release of accused | Unwritten |
 | 519.1 | Variation of release order with consent | Unwritten |
-| 520 | Review of order | Unwritten |
-| 521 | Review of order | Unwritten |
+| 520 | Review of order | [Can a bail or detention order be reviewed before trial?](../content/police/bail-review.md) (520(1), 520(2), 520(3)) |
+| 521 | Review of order | [Can a bail or detention order be reviewed before trial?](../content/police/bail-review.md) (521(1), 521(2), 521(3)) |
 | 522 | Interim release by judge only | Unwritten |
 | 523 | Period for which appearance notice, etc., continues in force | Unwritten |
 | 523.1 | Judicial referral hearing | Unwritten |
 | 524 | Hearing | Unwritten |
-| 525 | Time for application to judge | Unwritten |
+| 525 | Time for application to judge | [When must prolonged pretrial detention be brought before a judge?](../content/police/detention-review.md) (525(1), 525(1.1), 525(2), 525(3), 525(4), 525(4.1), 525(5), 525(5.1), 525(5.2)) |
 | 526 | Directions for expediting proceedings | Unwritten |
 | 527 | Procuring attendance | Unwritten |
 | 528 | Endorsing warrant | Unwritten |
@@ -1222,9 +1222,9 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 
 | Section | Official marginal note | Explanation / status |
 | --- | --- | --- |
-| 530 | Language of accused | Unwritten |
-| 530.01 | Translation of documents | Unwritten |
-| 530.1 | If order granted | Unwritten |
+| 530 | Language of accused | [What language and translation protections apply in criminal trials?](../content/trial-rights/official-language-protections.md) (530(1), 530(2)) |
+| 530.01 | Translation of documents | [What language and translation protections apply in criminal trials?](../content/trial-rights/official-language-protections.md) (530.01(1), 530.01(2)) |
+| 530.1 | If order granted | [What language and translation protections apply in criminal trials?](../content/trial-rights/official-language-protections.md) (530.1(a), 530.1(b), 530.1(c), 530.1(c.1), 530.1(d), 530.1(e), 530.1(f), 530.1(g), 530.1(h)) |
 | 530.2 | Language used in proceeding | Unwritten |
 | 531 | Change of venue | Unwritten |
 | 532 | Saving | Unwritten |
@@ -1680,23 +1680,23 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 
 | Section | Official marginal note | Explanation / status |
 | --- | --- | --- |
-| 715.44 | Definitions | Unwritten |
-| 715.45 | Purpose | Unwritten |
-| 715.46 | Principles | Unwritten |
-| 715.47 | Warnings and referrals — police | Unwritten |
-| 715.48 | Warnings and referrals — prosecutor | Unwritten |
-| 715.49 | Conditions | Unwritten |
-| 715.5 | Restrictions | Unwritten |
-| 715.51 | Admissions not admissible in evidence | Unwritten |
-| 715.52 | No bar to proceedings | Unwritten |
-| 715.53 | Principles | Unwritten |
-| 715.54 | Application | Unwritten |
-| 715.55 | Conference may be convened | Unwritten |
-| 715.56 | Records — warnings or referrals | Unwritten |
-| 715.57 | Record keeping | Unwritten |
-| 715.58 | Police records | Unwritten |
-| 715.59 | Government records | Unwritten |
-| 715.6 | Disclosure of records | Unwritten |
+| 715.44 | Definitions | [What is restorative justice, and why does the Code provide alternatives to prosecution?](../content/restorative-justice/purpose.md) (715.44) |
+| 715.45 | Purpose | [What is restorative justice, and why does the Code provide alternatives to prosecution?](../content/restorative-justice/purpose.md) (715.45(a), 715.45(b), 715.45(c), 715.45(d), 715.45(e)) |
+| 715.46 | Principles | [What is restorative justice, and why does the Code provide alternatives to prosecution?](../content/restorative-justice/purpose.md) (715.46(a), 715.46(b), 715.46(c), 715.46(d)) |
+| 715.47 | Warnings and referrals — police | [Must police and prosecutors consider alternatives to a criminal charge?](../content/restorative-justice/warnings-referrals.md) (715.47(1), 715.47(2)) |
+| 715.48 | Warnings and referrals — prosecutor | [Must police and prosecutors consider alternatives to a criminal charge?](../content/restorative-justice/warnings-referrals.md) (715.48(1)) |
+| 715.49 | Conditions | [When can alternative measures be used, and what happens to a charge afterward?](../content/restorative-justice/eligibility-and-dismissal.md) (715.49(a), 715.49(b), 715.49(c), 715.49(d), 715.49(e), 715.49(f), 715.49(g)) |
+| 715.5 | Restrictions | [When can alternative measures be used, and what happens to a charge afterward?](../content/restorative-justice/eligibility-and-dismissal.md) (715.5(a), 715.5(b)) |
+| 715.51 | Admissions not admissible in evidence | [When can alternative measures be used, and what happens to a charge afterward?](../content/restorative-justice/eligibility-and-dismissal.md) (715.51) |
+| 715.52 | No bar to proceedings | [When can alternative measures be used, and what happens to a charge afterward?](../content/restorative-justice/eligibility-and-dismissal.md) (715.52(1), 715.52(2)) |
+| 715.53 | Principles | [Can a victim or other participant be compelled to participate in restorative justice?](../content/restorative-justice/participation.md) (715.53(a), 715.53(b), 715.53(c), 715.53(d), 715.53(e), 715.53(f), 715.53(g)) |
+| 715.54 | Application | [Can a victim or other participant be compelled to participate in restorative justice?](../content/restorative-justice/participation.md) (715.54(1), 715.54(2), 715.54(3)) |
+| 715.55 | Conference may be convened | [Can a victim or other participant be compelled to participate in restorative justice?](../content/restorative-justice/participation.md) (715.55(1), 715.55(2), 715.55(3), 715.55(4)) |
+| 715.56 | Records — warnings or referrals | [Do warnings and alternative measures create records, and can those records be used against someone?](../content/restorative-justice/records-and-privacy.md) (715.56) |
+| 715.57 | Record keeping | [Do warnings and alternative measures create records, and can those records be used against someone?](../content/restorative-justice/records-and-privacy.md) (715.57) |
+| 715.58 | Police records | [Do warnings and alternative measures create records, and can those records be used against someone?](../content/restorative-justice/records-and-privacy.md) (715.58(1), 715.58(2), 715.58(3)) |
+| 715.59 | Government records | [Do warnings and alternative measures create records, and can those records be used against someone?](../content/restorative-justice/records-and-privacy.md) (715.59(1), 715.59(2)) |
+| 715.6 | Disclosure of records | [Do warnings and alternative measures create records, and can those records be used against someone?](../content/restorative-justice/records-and-privacy.md) (715.6(1), 715.6(2), 715.6(3), 715.6(4), 715.6(5), 715.6(6)) |
 
 ## PART XXIII Sentencing
 
@@ -1721,7 +1721,7 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 718.201 | Additional consideration — increased vulnerability | Unwritten |
 | 718.21 | Additional factors | [What must courts consider when sentencing an organization?](../content/sentencing/organization-sentencing.md) (718.21(a), 718.21(b), 718.21(c), 718.21(d), 718.21(e), 718.21(f), 718.21(g), 718.21(h), 718.21(i), 718.21(j)) |
 | 718.3 | Degrees of punishment | Unwritten |
-| 718.4 | Shorter term of imprisonment than minimum punishment | Unwritten |
+| 718.4 | Shorter term of imprisonment than minimum punishment | [Can a court impose less than a mandatory minimum prison term?](../content/sentencing/minimum-sentence-exception.md) (718.4(1), 718.4(2), 718.4(3), 718.4(4), 718.4(5)) |
 | 719 | Commencement of sentence | Unwritten |
 | 720 | Sentencing proceedings | Unwritten |
 | 721 | Report by probation officer | Unwritten |
@@ -1907,12 +1907,12 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 807 | Disposal of penalties when joint offenders | Unwritten |
 | 808 | Order of dismissal | Unwritten |
 | 809 | Costs | Unwritten |
-| 810 | If injury or damage feared | Unwritten |
+| 810 | If injury or damage feared | [Can someone ask for a peace bond before another offence happens?](../content/personal-safety/peace-bond.md) (810(1), 810(2), 810(3)) |
 | 810.01 | Fear of certain offences | Unwritten |
 | 810.011 | Fear of terrorism offence | Unwritten |
 | 810.02 | Fear of forced marriage or marriage under age of 16 years | Unwritten |
-| 810.03 | Fear of domestic violence | Unwritten |
-| 810.1 | Fear of sexual offence | Unwritten |
+| 810.03 | Fear of domestic violence | [Can someone ask for a peace bond before another offence happens?](../content/personal-safety/peace-bond.md) (810.03(1), 810.03(2), 810.03(3), 810.03(4)) |
+| 810.1 | Fear of sexual offence | [Can someone ask for a peace bond before another offence happens?](../content/personal-safety/peace-bond.md) (810.1(1), 810.1(2), 810.1(3), 810.1(3.01)) |
 | 810.2 | Where fear of serious personal injury offence | Unwritten |
 | 810.21 | Audioconference or videoconference | Unwritten |
 | 810.22 | Transfer of order | Unwritten |

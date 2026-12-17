@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "prepared_on": "2026-12-16",
-  "coverage_claim": "130 selected draft entries; no whole-section or whole-Code completion claim.",
+  "prepared_on": "2026-12-17",
+  "coverage_claim": "140 selected draft entries; no whole-section or whole-Code completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -6106,6 +6106,623 @@
               "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-436.1.html?wbdisable=true",
               "current_to": "2026-07-21",
               "checked_on": "2026-12-16",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-bail-review",
+      "path": "content/police/bail-review.md",
+      "title": "Can a bail or detention order be reviewed before trial?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-520.html?txthl=application",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-521.html?txthl=515"
+      ],
+      "content_sha256": "1dceb911a5a1b2cfd8463836ff4823cb7569fba0b3df111fd530fd96be53c95d",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "520",
+            "521"
+          ],
+          "provisions": [
+            "520(1)",
+            "520(2)",
+            "520(3)",
+            "521(1)",
+            "521(2)",
+            "521(3)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-520.html?txthl=application",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-521.html?txthl=515",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-detention-review",
+      "path": "content/police/detention-review.md",
+      "title": "When must prolonged pretrial detention be brought before a judge?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-525.html?txthl=custody"
+      ],
+      "content_sha256": "3a150f0f24aff284c666890bbd79da799676a160a4d4aa127af45b30dd4c0426",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "525"
+          ],
+          "provisions": [
+            "525(1)",
+            "525(1.1)",
+            "525(2)",
+            "525(3)",
+            "525(4)",
+            "525(4.1)",
+            "525(5)",
+            "525(5.1)",
+            "525(5.2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-525.html?txthl=custody",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-official-language-protections",
+      "path": "content/trial-rights/official-language-protections.md",
+      "title": "What language and translation protections apply in criminal trials?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-530-20190919.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-530.01.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-530.1.html?txthl=530"
+      ],
+      "content_sha256": "e309cabbb4ab88e98cc5819546a1ab09e56dfbdee9fb7332170cec992328ac76",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "530",
+            "530.01",
+            "530.1"
+          ],
+          "provisions": [
+            "530(1)",
+            "530(2)",
+            "530.01(1)",
+            "530.01(2)",
+            "530.1(a)",
+            "530.1(b)",
+            "530.1(c)",
+            "530.1(c.1)",
+            "530.1(d)",
+            "530.1(e)",
+            "530.1(f)",
+            "530.1(g)",
+            "530.1(h)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/section-530-20190919.html",
+              "current_to": null,
+              "checked_on": "2026-12-17",
+              "date_note": "Archived section version effective 2019-09-19 to 2026-11-12; no current consolidation date asserted.",
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-530.01.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-530.1.html?txthl=530",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-purpose",
+      "path": "content/restorative-justice/purpose.md",
+      "title": "What is restorative justice, and why does the Code provide alternatives to prosecution?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-128.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.45.html?txthl=holding",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.46.html?wbdisable=true"
+      ],
+      "content_sha256": "194c1c0910d0f8ef2ce8cfe62ca45a5001999cd068eaebb63f7dc35e319f66c6",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "715.44",
+            "715.45",
+            "715.46"
+          ],
+          "provisions": [
+            "715.44",
+            "715.45(a)",
+            "715.45(b)",
+            "715.45(c)",
+            "715.45(d)",
+            "715.45(e)",
+            "715.46(a)",
+            "715.46(b)",
+            "715.46(c)",
+            "715.46(d)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-128.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.45.html?txthl=holding",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.46.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-warnings-referrals",
+      "path": "content/restorative-justice/warnings-referrals.md",
+      "title": "Must police and prosecutors consider alternatives to a criminal charge?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.47.html?txthl=charges",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.48.html?txthl=alleged"
+      ],
+      "content_sha256": "96d4bda9241da84a7bc4885484f142acbedf0fdd4560eebb077632b4fa38a217",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "715.47",
+            "715.48"
+          ],
+          "provisions": [
+            "715.47(1)",
+            "715.47(2)",
+            "715.48(1)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.47.html?txthl=charges",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.48.html?txthl=alleged",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-eligibility-and-dismissal",
+      "path": "content/restorative-justice/eligibility-and-dismissal.md",
+      "title": "When can alternative measures be used, and what happens to a charge afterward?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.49.html?txthl=committed+an+offence",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-128.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.51.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.52.html?txthl=balance"
+      ],
+      "content_sha256": "627e33be3a1c01d034467d33a70debf510f036cb49e4a213756d4ef14ee74369",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "715.49",
+            "715.5",
+            "715.51",
+            "715.52"
+          ],
+          "provisions": [
+            "715.49(a)",
+            "715.49(b)",
+            "715.49(c)",
+            "715.49(d)",
+            "715.49(e)",
+            "715.49(f)",
+            "715.49(g)",
+            "715.5(a)",
+            "715.5(b)",
+            "715.51",
+            "715.52(1)",
+            "715.52(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.49.html?txthl=committed+an+offence",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/page-128.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.51.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.52.html?txthl=balance",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-participation",
+      "path": "content/restorative-justice/participation.md",
+      "title": "Can a victim or other participant be compelled to participate in restorative justice?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.53.html?txthl=principles",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.54.html?txthl=greater+certainty",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.55.html?txthl=rules"
+      ],
+      "content_sha256": "8a01060f713b113065cc26dd4b4b7dda2531e1a7e01fbccc75e6a385a031a467",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "715.53",
+            "715.54",
+            "715.55"
+          ],
+          "provisions": [
+            "715.53(a)",
+            "715.53(b)",
+            "715.53(c)",
+            "715.53(d)",
+            "715.53(e)",
+            "715.53(f)",
+            "715.53(g)",
+            "715.54(1)",
+            "715.54(2)",
+            "715.54(3)",
+            "715.55(1)",
+            "715.55(2)",
+            "715.55(3)",
+            "715.55(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.53.html?txthl=principles",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.54.html?txthl=greater+certainty",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.55.html?txthl=rules",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-records-and-privacy",
+      "path": "content/restorative-justice/records-and-privacy.md",
+      "title": "Do warnings and alternative measures create records, and can those records be used against someone?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.56.html?txthl=apply+only+in+respect+of+persons",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.58.html?txthl=company",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.59.html?txthl=records",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.6.html?txthl=disclosure+disclose",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-128.html"
+      ],
+      "content_sha256": "fafd0085fc2f37799348a18b82b4dae66bc5f56f67476476fd32dfe9efc35cdc",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "715.56",
+            "715.57",
+            "715.58",
+            "715.59",
+            "715.6"
+          ],
+          "provisions": [
+            "715.56",
+            "715.57",
+            "715.58(1)",
+            "715.58(2)",
+            "715.58(3)",
+            "715.59(1)",
+            "715.59(2)",
+            "715.6(1)",
+            "715.6(2)",
+            "715.6(3)",
+            "715.6(4)",
+            "715.6(5)",
+            "715.6(6)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.56.html?txthl=apply+only+in+respect+of+persons",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.58.html?txthl=company",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.59.html?txthl=records",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-715.6.html?txthl=disclosure+disclose",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-128.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-minimum-sentence-exception",
+      "path": "content/sentencing/minimum-sentence-exception.md",
+      "title": "Can a court impose less than a mandatory minimum prison term?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.4.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.4.html?txthl=63"
+      ],
+      "content_sha256": "ad026ca7cf17dbf9f74bfbc8bc566b4dc50c170c5d846dcf561e355aa47e02a1",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "718.4"
+          ],
+          "provisions": [
+            "718.4(1)",
+            "718.4(2)",
+            "718.4(3)",
+            "718.4(4)",
+            "718.4(5)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-718.4.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-718.4.html?txthl=63",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-peace-bond",
+      "path": "content/personal-safety/peace-bond.md",
+      "title": "Can someone ask for a peace bond before another offence happens?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search passages; archived wording expressly identified.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-810.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-810.03.html?txthl=counselling",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-810.1.html"
+      ],
+      "content_sha256": "f9e7ba3ea2d7756b8fd3650263998e70e542a79d8505e89475d540435ee65af7",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "810",
+            "810.03",
+            "810.1"
+          ],
+          "provisions": [
+            "810(1)",
+            "810(2)",
+            "810(3)",
+            "810.03(1)",
+            "810.03(2)",
+            "810.03(3)",
+            "810.03(4)",
+            "810.1(1)",
+            "810.1(2)",
+            "810.1(3)",
+            "810.1(3.01)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-810.html?wbdisable=true",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-810.03.html?txthl=counselling",
+              "current_to": "2026-11-12",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-810.1.html",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-17",
               "date_note": null,
               "retrieval_method": "official_site_search_passages"
             }

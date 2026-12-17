@@ -2,13 +2,24 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Integrated working draft — December 16, 2026.** 130 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+**Integrated working draft — December 17, 2026.** 140 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
 
 ## Find any Code section
 
-[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 188 records have selected draft references; 1381 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 215 records have selected draft references; 1354 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
 
 ## Additional explanations
+
+- [Can a bail or detention order be reviewed before trial?](content/police/bail-review.md) — sections 520, 521
+- [When must prolonged pretrial detention be brought before a judge?](content/police/detention-review.md) — sections 525
+- [What language and translation protections apply in criminal trials?](content/trial-rights/official-language-protections.md) — sections 530, 530.01, 530.1
+- [What is restorative justice, and why does the Code provide alternatives to prosecution?](content/restorative-justice/purpose.md) — sections 715.44, 715.45, 715.46
+- [Must police and prosecutors consider alternatives to a criminal charge?](content/restorative-justice/warnings-referrals.md) — sections 715.47, 715.48
+- [When can alternative measures be used, and what happens to a charge afterward?](content/restorative-justice/eligibility-and-dismissal.md) — sections 715.49, 715.5, 715.51, 715.52
+- [Can a victim or other participant be compelled to participate in restorative justice?](content/restorative-justice/participation.md) — sections 715.53, 715.54, 715.55
+- [Do warnings and alternative measures create records, and can those records be used against someone?](content/restorative-justice/records-and-privacy.md) — sections 715.56, 715.57, 715.58, 715.59, 715.6
+- [Can a court impose less than a mandatory minimum prison term?](content/sentencing/minimum-sentence-exception.md) — sections 718.4
+- [Can someone ask for a peace bond before another offence happens?](content/personal-safety/peace-bond.md) — sections 810, 810.03, 810.1
 
 - [What distinguishes robbery from theft?](content/property/robbery.md) — sections 343, 344
 - [When does coercive pressure become extortion?](content/property/extortion.md) — sections 346
