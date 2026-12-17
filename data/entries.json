@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "prepared_on": "2026-12-17",
-  "coverage_claim": "140 selected draft entries; no whole-section or whole-Code completion claim.",
+  "coverage_claim": "149 selected draft entries; no whole-section or whole-Code completion claim.",
   "entries": [
     {
       "id": "cc-008-3",
@@ -6722,6 +6722,486 @@
             {
               "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-810.1.html",
               "current_to": "2026-09-30",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-custody-credit",
+      "path": "content/sentencing/custody-credit.md",
+      "title": "Does time already spent in jail count toward a sentence?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-719.html?txthl=sentence+to+be+imposed",
+        "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-129.html"
+      ],
+      "content_sha256": "28a3f25d95138dd5a4f9317cc8f4c23be3286edf0320176af3a5c575401596d2",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "719"
+          ],
+          "provisions": [
+            "719(1)",
+            "719(2)",
+            "719(3)",
+            "719(3.1)",
+            "719(3.2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-719.html?txthl=sentence+to+be+imposed",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://www.laws-lois.justice.gc.ca/eng/acts/C-46/page-129.html",
+              "current_to": null,
+              "checked_on": "2026-12-17",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-sentencing-timing",
+      "path": "content/sentencing/sentencing-timing.md",
+      "title": "Can sentencing be delayed for treatment or restorative justice?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-720.html?wbdisable=true"
+      ],
+      "content_sha256": "b4924677ccd494bce11348ceee810b1be5edacfe9b828bc4cf7aedea9a5b9799",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "720"
+          ],
+          "provisions": [
+            "720(1)",
+            "720(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-720.html?wbdisable=true",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-presentence-report",
+      "path": "content/sentencing/presentence-report.md",
+      "title": "What is a presentence report, and who receives it?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-721.html"
+      ],
+      "content_sha256": "3ef829af195b756350ae7e715ca51f4d0ea5abce9ee50ac047c3ef32bfa5dfbb",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "721"
+          ],
+          "provisions": [
+            "721(1)",
+            "721(2)",
+            "721(3)",
+            "721(4)",
+            "721(5)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-721.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-victim-impact",
+      "path": "content/sentencing/victim-impact.md",
+      "title": "How can victims explain the harm caused by an offence?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-722.html?txthl=sentence+to+be+imposed",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-722.1.html"
+      ],
+      "content_sha256": "f38c1283832bee60f41f1b795b7cc234edd103f5bf37ec11e4a843306dbf54b4",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "722",
+            "722.1"
+          ],
+          "provisions": [
+            "722(1)",
+            "722(2)",
+            "722.1"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-722.html?txthl=sentence+to+be+imposed",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-722.1.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-sentencing-hearing-rights",
+      "path": "content/sentencing/sentencing-hearing-rights.md",
+      "title": "Can the offender speak and must the judge explain the sentence?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-723.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-726.1.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.2.html?wbdisable=true",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.3.html"
+      ],
+      "content_sha256": "a291a0fab0fcdedd012412feb3ca7a381b796d5bc1981c68cd5c5b03bc56cf71",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "723",
+            "726",
+            "726.1",
+            "726.2",
+            "726.3"
+          ],
+          "provisions": [
+            "723(1)",
+            "723(2)",
+            "723(3)",
+            "723(4)",
+            "723(5)",
+            "726",
+            "726.1",
+            "726.2",
+            "726.3"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-723.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.html",
+              "current_to": "2026-07-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-726.1.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.2.html?wbdisable=true",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-726.3.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-other-offences-sentencing",
+      "path": "content/sentencing/other-offences-sentencing.md",
+      "title": "Can other charges be considered when a court imposes sentence?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-725.html?txthl=outstanding+charges",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-130.html/page-3.html?wbdisable=true"
+      ],
+      "content_sha256": "77eebf0974157641bc2f33d19b3e0a0877f9d9c42f475f6c8410dcf25f879f3c",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "725"
+          ],
+          "provisions": [
+            "725(1)(a)",
+            "725(1)(b)",
+            "725(1)(b.1)",
+            "725(1)(c)",
+            "725(1.1)",
+            "725(2)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-725.html?txthl=outstanding+charges",
+              "current_to": "2026-09-30",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-130.html/page-3.html?wbdisable=true",
+              "current_to": null,
+              "checked_on": "2026-12-17",
+              "date_note": "Consolidation date not visible in retrieved excerpt.",
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-fine-orders",
+      "path": "content/sentencing/fine-orders.md",
+      "title": "Must a court consider whether someone can afford a criminal fine?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-734.html/page-1.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-734.1.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.2.html?txthl=greater+certainty",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.3.html?txthl=changed+change+name&wbdisable=true"
+      ],
+      "content_sha256": "88b59318476f5f465252cc40141de4565e11d49a6d7c92e9b8e6b62a8358f52d",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "734",
+            "734.1",
+            "734.2",
+            "734.3"
+          ],
+          "provisions": [
+            "734(1)",
+            "734(2)",
+            "734.1",
+            "734.2(1)",
+            "734.2(2)",
+            "734.3"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-734.html/page-1.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-734.1.html",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.2.html?txthl=greater+certainty",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.3.html?txthl=changed+change+name&wbdisable=true",
+              "current_to": "2026-10-19",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-fine-enforcement",
+      "path": "content/sentencing/fine-enforcement.md",
+      "title": "Can someone be imprisoned or lose a licence because they cannot pay a fine?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-133.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.6.html?txthl=civil+proceedings",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.7.html?txthl=reasonable+excuse"
+      ],
+      "content_sha256": "0c639665236a113f6879de4eb1d7ccc03ff8d4f44efb9c34b03673a8eec1a3c9",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "734.5",
+            "734.6",
+            "734.7"
+          ],
+          "provisions": [
+            "734.5(a)",
+            "734.5(b)",
+            "734.6(1)",
+            "734.6(2)",
+            "734.7(1)",
+            "734.7(2)",
+            "734.7(2.1)",
+            "734.7(3)",
+            "734.7(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-133.html",
+              "current_to": "2026-11-29",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.6.html?txthl=civil+proceedings",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-734.7.html?txthl=reasonable+excuse",
+              "current_to": "2026-09-21",
+              "checked_on": "2026-12-17",
+              "date_note": null,
+              "retrieval_method": "official_site_search_passages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-integrated-fine-option-program",
+      "path": "content/sentencing/fine-option-program.md",
+      "title": "Can a criminal fine be discharged through an approved work program?",
+      "coverage": "selected_rules_and_source_notes",
+      "review_status": "draft",
+      "professional_legal_review": null,
+      "bilingual_review": "pending",
+      "full_case_law_review": false,
+      "checked_on": "2026-12-17",
+      "source_retrieval": "Official Justice Laws search excerpts, with observed consolidation dates recorded.",
+      "source_urls": [
+        "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-736.html?txthl=rate",
+        "https://laws-lois.justice.gc.ca/Search/Search.aspx?ddC0nt3ntTyp3=Acts&h1dd3nPag3Num=1&h1ts0n1y=0&txtS3archA11=provincial+payment+program&txtT1tl3=%22Criminal+Code%22"
+      ],
+      "content_sha256": "c85e32756065dab2d30fb9de26f72b559f071173a9201c7d2bb2b1ccff6bc2ef",
+      "legal_sources": [
+        {
+          "instrument_id": "criminal_code",
+          "sections": [
+            "736"
+          ],
+          "provisions": [
+            "736(1)",
+            "736(2)",
+            "736(3)",
+            "736(4)"
+          ],
+          "snapshot_current_to": "2026-07-21",
+          "web_checks": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-736.html?txthl=rate",
+              "current_to": "2026-09-21",
               "checked_on": "2026-12-17",
               "date_note": null,
               "retrieval_method": "official_site_search_passages"

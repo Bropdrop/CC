@@ -5,11 +5,11 @@
   "meaning": "Selected draft references only; not a measure of full legal coverage or force.",
   "counts": {
     "records": 1696,
-    "selected_draft": 215,
-    "unwritten": 1354,
+    "selected_draft": 234,
+    "unwritten": 1335,
     "repealed": 126,
     "absent": 1,
-    "entries": 140
+    "entries": 149
   },
   "appendix_categories": {
     "en": {
@@ -18491,8 +18491,21 @@
       "heading": "Commencement of sentence",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-custody-credit",
+          "path": "content/sentencing/custody-credit.md",
+          "title": "Does time already spent in jail count toward a sentence?",
+          "provisions": [
+            "719(1)",
+            "719(2)",
+            "719(3)",
+            "719(3.1)",
+            "719(3.2)"
+          ]
+        }
+      ]
     },
     {
       "label": "720",
@@ -18502,8 +18515,18 @@
       "heading": "Sentencing proceedings",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-timing",
+          "path": "content/sentencing/sentencing-timing.md",
+          "title": "Can sentencing be delayed for treatment or restorative justice?",
+          "provisions": [
+            "720(1)",
+            "720(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "721",
@@ -18513,8 +18536,21 @@
       "heading": "Report by probation officer",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-presentence-report",
+          "path": "content/sentencing/presentence-report.md",
+          "title": "What is a presentence report, and who receives it?",
+          "provisions": [
+            "721(1)",
+            "721(2)",
+            "721(3)",
+            "721(4)",
+            "721(5)"
+          ]
+        }
+      ]
     },
     {
       "label": "722",
@@ -18524,8 +18560,18 @@
       "heading": "Victim impact statement",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-victim-impact",
+          "path": "content/sentencing/victim-impact.md",
+          "title": "How can victims explain the harm caused by an offence?",
+          "provisions": [
+            "722(1)",
+            "722(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "722.1",
@@ -18535,8 +18581,17 @@
       "heading": "Copy of statement",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-victim-impact",
+          "path": "content/sentencing/victim-impact.md",
+          "title": "How can victims explain the harm caused by an offence?",
+          "provisions": [
+            "722.1"
+          ]
+        }
+      ]
     },
     {
       "label": "722.2",
@@ -18557,8 +18612,21 @@
       "heading": "Submissions on facts",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-hearing-rights",
+          "path": "content/sentencing/sentencing-hearing-rights.md",
+          "title": "Can the offender speak and must the judge explain the sentence?",
+          "provisions": [
+            "723(1)",
+            "723(2)",
+            "723(3)",
+            "723(4)",
+            "723(5)"
+          ]
+        }
+      ]
     },
     {
       "label": "724",
@@ -18594,8 +18662,22 @@
       "heading": "Other offences",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-other-offences-sentencing",
+          "path": "content/sentencing/other-offences-sentencing.md",
+          "title": "Can other charges be considered when a court imposes sentence?",
+          "provisions": [
+            "725(1)(a)",
+            "725(1)(b)",
+            "725(1)(b.1)",
+            "725(1)(c)",
+            "725(1.1)",
+            "725(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "726",
@@ -18605,8 +18687,17 @@
       "heading": "Offender may speak to sentence",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-hearing-rights",
+          "path": "content/sentencing/sentencing-hearing-rights.md",
+          "title": "Can the offender speak and must the judge explain the sentence?",
+          "provisions": [
+            "726"
+          ]
+        }
+      ]
     },
     {
       "label": "726.1",
@@ -18616,8 +18707,17 @@
       "heading": "Relevant information",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-hearing-rights",
+          "path": "content/sentencing/sentencing-hearing-rights.md",
+          "title": "Can the offender speak and must the judge explain the sentence?",
+          "provisions": [
+            "726.1"
+          ]
+        }
+      ]
     },
     {
       "label": "726.11",
@@ -18638,8 +18738,17 @@
       "heading": "Reasons for sentence",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-hearing-rights",
+          "path": "content/sentencing/sentencing-hearing-rights.md",
+          "title": "Can the offender speak and must the judge explain the sentence?",
+          "provisions": [
+            "726.2"
+          ]
+        }
+      ]
     },
     {
       "label": "726.21",
@@ -18671,8 +18780,17 @@
       "heading": "Inquiry by court",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-sentencing-hearing-rights",
+          "path": "content/sentencing/sentencing-hearing-rights.md",
+          "title": "Can the offender speak and must the judge explain the sentence?",
+          "provisions": [
+            "726.3"
+          ]
+        }
+      ]
     },
     {
       "label": "727",
@@ -18876,8 +18994,18 @@
       "heading": "Power of court to impose fine",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-orders",
+          "path": "content/sentencing/fine-orders.md",
+          "title": "Must a court consider whether someone can afford a criminal fine?",
+          "provisions": [
+            "734(1)",
+            "734(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "734.1",
@@ -18887,8 +19015,17 @@
       "heading": "Terms of order imposing fine",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-orders",
+          "path": "content/sentencing/fine-orders.md",
+          "title": "Must a court consider whether someone can afford a criminal fine?",
+          "provisions": [
+            "734.1"
+          ]
+        }
+      ]
     },
     {
       "label": "734.2",
@@ -18898,8 +19035,18 @@
       "heading": "Obligations of court",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-orders",
+          "path": "content/sentencing/fine-orders.md",
+          "title": "Must a court consider whether someone can afford a criminal fine?",
+          "provisions": [
+            "734.2(1)",
+            "734.2(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "734.3",
@@ -18909,8 +19056,17 @@
       "heading": "Change in terms of order",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-orders",
+          "path": "content/sentencing/fine-orders.md",
+          "title": "Must a court consider whether someone can afford a criminal fine?",
+          "provisions": [
+            "734.3"
+          ]
+        }
+      ]
     },
     {
       "label": "734.4",
@@ -18931,8 +19087,18 @@
       "heading": "Licences, permits, etc.",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-enforcement",
+          "path": "content/sentencing/fine-enforcement.md",
+          "title": "Can someone be imprisoned or lose a licence because they cannot pay a fine?",
+          "provisions": [
+            "734.5(a)",
+            "734.5(b)"
+          ]
+        }
+      ]
     },
     {
       "label": "734.51",
@@ -18953,8 +19119,18 @@
       "heading": "Civil enforcement of fines, forfeiture",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-enforcement",
+          "path": "content/sentencing/fine-enforcement.md",
+          "title": "Can someone be imprisoned or lose a licence because they cannot pay a fine?",
+          "provisions": [
+            "734.6(1)",
+            "734.6(2)"
+          ]
+        }
+      ]
     },
     {
       "label": "734.7",
@@ -18964,8 +19140,21 @@
       "heading": "Warrant of committal",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-enforcement",
+          "path": "content/sentencing/fine-enforcement.md",
+          "title": "Can someone be imprisoned or lose a licence because they cannot pay a fine?",
+          "provisions": [
+            "734.7(1)",
+            "734.7(2)",
+            "734.7(2.1)",
+            "734.7(3)",
+            "734.7(4)"
+          ]
+        }
+      ]
     },
     {
       "label": "734.8",
@@ -18997,8 +19186,20 @@
       "heading": "Fine option program",
       "part": "PART XXIII Sentencing",
       "record_type": "section_record",
-      "status": "unwritten",
-      "entries": []
+      "status": "selected_draft",
+      "entries": [
+        {
+          "id": "cc-integrated-fine-option-program",
+          "path": "content/sentencing/fine-option-program.md",
+          "title": "Can a criminal fine be discharged through an approved work program?",
+          "provisions": [
+            "736(1)",
+            "736(2)",
+            "736(3)",
+            "736(4)"
+          ]
+        }
+      ]
     },
     {
       "label": "737",

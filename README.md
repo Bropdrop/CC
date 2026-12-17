@@ -2,13 +2,23 @@
 
 An independent plain-language guide to Canada's Criminal Code. The aim is to make the rules, rights and defences understandable while keeping each explanation connected to its legal sources.
 
-**Integrated working draft — December 17, 2026.** 140 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
+**Integrated working draft — December 17, 2026.** 149 plain-language entries are available. All remain drafts awaiting professional legal review. This independent educational companion is not an official version of Canadian law.
 
 ## Find any Code section
 
-[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 215 records have selected draft references; 1354 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
+[**Complete provision index (all 1696 snapshot records)**](docs/provision-index.md) — 234 records have selected draft references; 1335 have no draft reference. Repeals and absent-number placeholders are separate. This is not a completion percentage or current-law certification.
 
 ## Additional explanations
+
+- [Does time already spent in jail count toward a sentence?](content/sentencing/custody-credit.md) — sections 719
+- [Can sentencing be delayed for treatment or restorative justice?](content/sentencing/sentencing-timing.md) — sections 720
+- [What is a presentence report, and who receives it?](content/sentencing/presentence-report.md) — sections 721
+- [How can victims explain the harm caused by an offence?](content/sentencing/victim-impact.md) — sections 722, 722.1
+- [Can the offender speak and must the judge explain the sentence?](content/sentencing/sentencing-hearing-rights.md) — sections 723, 726, 726.1, 726.2, 726.3
+- [Can other charges be considered when a court imposes sentence?](content/sentencing/other-offences-sentencing.md) — sections 725
+- [Must a court consider whether someone can afford a criminal fine?](content/sentencing/fine-orders.md) — sections 734, 734.1, 734.2, 734.3
+- [Can someone be imprisoned or lose a licence because they cannot pay a fine?](content/sentencing/fine-enforcement.md) — sections 734.5, 734.6, 734.7
+- [Can a criminal fine be discharged through an approved work program?](content/sentencing/fine-option-program.md) — sections 736
 
 - [Can a bail or detention order be reviewed before trial?](content/police/bail-review.md) — sections 520, 521
 - [When must prolonged pretrial detention be brought before a judge?](content/police/detention-review.md) — sections 525

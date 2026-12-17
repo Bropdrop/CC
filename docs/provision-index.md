@@ -2,7 +2,7 @@
 
 Generated from the pinned Justice Canada inventory current to 2026-07-21, and the integrated entry register prepared 2026-12-17. The inventory is not a declaration of present legal force. Each record appears once, including grouped repeals and absent-number placeholders. A draft link means some declared scope is explained, not that the entire section has been rewritten or reviewed.
 
-**1696 records indexed; 215 with selected draft references; 1354 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 140 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
+**1696 records indexed; 234 with selected draft references; 1335 without a draft reference; 126 repeal records; 1 absent-number placeholder.** The 149 reader entries include Charter explanations. Appendix containers are separately listed below and not counted as body sections. No professional legal review is claimed.
 
 [Official Code](https://laws-lois.justice.gc.ca/eng/acts/C-46/) · [Reader guide](../README.md) · [Machine-readable index](../data/provision-coverage.json)
 
@@ -47,7 +47,7 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | PART XXII.01 Remote Attendance by Certain Persons | 0 | 17 | 0 |
 | PART XXII.1 Remediation Agreements | 0 | 14 | 0 |
 | PART XXII.2 Alternative Measures and Restorative Justice Processes | 17 | 0 | 0 |
-| PART XXIII Sentencing | 12 | 98 | 7 |
+| PART XXIII Sentencing | 31 | 79 | 7 |
 | PART XXIV Dangerous Offenders and Long-term Offenders | 0 | 17 | 1 |
 | PART XXV Effect and Enforcement of Undertakings, Release Orders and Recognizances | 0 | 13 | 0 |
 | PART XXVI Extraordinary Remedies | 0 | 12 | 0 |
@@ -1722,22 +1722,22 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 718.21 | Additional factors | [What must courts consider when sentencing an organization?](../content/sentencing/organization-sentencing.md) (718.21(a), 718.21(b), 718.21(c), 718.21(d), 718.21(e), 718.21(f), 718.21(g), 718.21(h), 718.21(i), 718.21(j)) |
 | 718.3 | Degrees of punishment | Unwritten |
 | 718.4 | Shorter term of imprisonment than minimum punishment | [Can a court impose less than a mandatory minimum prison term?](../content/sentencing/minimum-sentence-exception.md) (718.4(1), 718.4(2), 718.4(3), 718.4(4), 718.4(5)) |
-| 719 | Commencement of sentence | Unwritten |
-| 720 | Sentencing proceedings | Unwritten |
-| 721 | Report by probation officer | Unwritten |
-| 722 | Victim impact statement | Unwritten |
-| 722.1 | Copy of statement | Unwritten |
+| 719 | Commencement of sentence | [Does time already spent in jail count toward a sentence?](../content/sentencing/custody-credit.md) (719(1), 719(2), 719(3), 719(3.1), 719(3.2)) |
+| 720 | Sentencing proceedings | [Can sentencing be delayed for treatment or restorative justice?](../content/sentencing/sentencing-timing.md) (720(1), 720(2)) |
+| 721 | Report by probation officer | [What is a presentence report, and who receives it?](../content/sentencing/presentence-report.md) (721(1), 721(2), 721(3), 721(4), 721(5)) |
+| 722 | Victim impact statement | [How can victims explain the harm caused by an offence?](../content/sentencing/victim-impact.md) (722(1), 722(2)) |
+| 722.1 | Copy of statement | [How can victims explain the harm caused by an offence?](../content/sentencing/victim-impact.md) (722.1) |
 | 722.2 | Community impact statement | Unwritten |
-| 723 | Submissions on facts | Unwritten |
+| 723 | Submissions on facts | [Can the offender speak and must the judge explain the sentence?](../content/sentencing/sentencing-hearing-rights.md) (723(1), 723(2), 723(3), 723(4), 723(5)) |
 | 724 | Information accepted | [Do aggravating facts have to be proven at sentencing?](../content/sentencing/sentencing-proof.md) (724(1), 724(2), 724(3)(a), 724(3)(b), 724(3)(c), 724(3)(d), 724(3)(e)) |
-| 725 | Other offences | Unwritten |
-| 726 | Offender may speak to sentence | Unwritten |
-| 726.1 | Relevant information | Unwritten |
+| 725 | Other offences | [Can other charges be considered when a court imposes sentence?](../content/sentencing/other-offences-sentencing.md) (725(1)(a), 725(1)(b), 725(1)(b.1), 725(1)(c), 725(1.1), 725(2)) |
+| 726 | Offender may speak to sentence | [Can the offender speak and must the judge explain the sentence?](../content/sentencing/sentencing-hearing-rights.md) (726) |
+| 726.1 | Relevant information | [Can the offender speak and must the judge explain the sentence?](../content/sentencing/sentencing-hearing-rights.md) (726.1) |
 | 726.11 | Endorsement — offence under subsection 263.1(1) | Unwritten |
-| 726.2 | Reasons for sentence | Unwritten |
+| 726.2 | Reasons for sentence | [Can the offender speak and must the judge explain the sentence?](../content/sentencing/sentencing-hearing-rights.md) (726.2) |
 | 726.21 | Endorsement — intimate partner violence | Unwritten |
 | 726.22 | Endorsement — offence under subsection 320.1001(1) | Unwritten |
-| 726.3 | Inquiry by court | Unwritten |
+| 726.3 | Inquiry by court | [Can the offender speak and must the judge explain the sentence?](../content/sentencing/sentencing-hearing-rights.md) (726.3) |
 | 727 | Previous conviction | Unwritten |
 | 728 | Sentence justified by any count | Unwritten |
 | 729 | Proof of certificate of analyst | Unwritten |
@@ -1752,18 +1752,18 @@ Generated from the pinned Justice Canada inventory current to 2026-07-21, and th
 | 732.2 | Coming into force of order | Unwritten |
 | 733 | Transfer of order | Unwritten |
 | 733.1 | Failure to comply with probation order | Unwritten |
-| 734 | Power of court to impose fine | Unwritten |
-| 734.1 | Terms of order imposing fine | Unwritten |
-| 734.2 | Obligations of court | Unwritten |
-| 734.3 | Change in terms of order | Unwritten |
+| 734 | Power of court to impose fine | [Must a court consider whether someone can afford a criminal fine?](../content/sentencing/fine-orders.md) (734(1), 734(2)) |
+| 734.1 | Terms of order imposing fine | [Must a court consider whether someone can afford a criminal fine?](../content/sentencing/fine-orders.md) (734.1) |
+| 734.2 | Obligations of court | [Must a court consider whether someone can afford a criminal fine?](../content/sentencing/fine-orders.md) (734.2(1), 734.2(2)) |
+| 734.3 | Change in terms of order | [Must a court consider whether someone can afford a criminal fine?](../content/sentencing/fine-orders.md) (734.3) |
 | 734.4 | Proceeds to go to provincial treasurer | Unwritten |
-| 734.5 | Licences, permits, etc. | Unwritten |
+| 734.5 | Licences, permits, etc. | [Can someone be imprisoned or lose a licence because they cannot pay a fine?](../content/sentencing/fine-enforcement.md) (734.5(a), 734.5(b)) |
 | 734.51 | Compensation agreements | Unwritten |
-| 734.6 | Civil enforcement of fines, forfeiture | Unwritten |
-| 734.7 | Warrant of committal | Unwritten |
+| 734.6 | Civil enforcement of fines, forfeiture | [Can someone be imprisoned or lose a licence because they cannot pay a fine?](../content/sentencing/fine-enforcement.md) (734.6(1), 734.6(2)) |
+| 734.7 | Warrant of committal | [Can someone be imprisoned or lose a licence because they cannot pay a fine?](../content/sentencing/fine-enforcement.md) (734.7(1), 734.7(2), 734.7(2.1), 734.7(3), 734.7(4)) |
 | 734.8 | Definition of penalty | Unwritten |
 | 735 | Fines on organizations | Unwritten |
-| 736 | Fine option program | Unwritten |
+| 736 | Fine option program | [Can a criminal fine be discharged through an approved work program?](../content/sentencing/fine-option-program.md) (736(1), 736(2), 736(3), 736(4)) |
 | 737 | Victim surcharge | Unwritten |
 | 737.1 | Court to consider restitution order | [Can a criminal court order repayment for a victim's losses?](../content/sentencing/restitution.md) (737.1(1), 737.1(2), 737.1(3)) |
 | 738 | Restitution to victims of offences | [Can a criminal court order repayment for a victim's losses?](../content/sentencing/restitution.md) (738(1)(a)) |
